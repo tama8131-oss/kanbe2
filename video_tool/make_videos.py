@@ -134,6 +134,10 @@ def text_w(draw, s, f):
 NO_LINE_START = set("、。，．・：；？！ー）」』】〉》〕｝’”ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ%％,.)]!?")
 
 
+# 数字のかたまりとして扱う文字（この中では折り返さない）
+NUM_CHARS = set("0123456789０１２３４５６７８９,，.万千百円約月")
+
+
 def wrap(draw, s, f, max_w):
     """日本語の折り返し（1文字ずつ詰めて、行頭禁則を少しだけ守る）"""
     lines = []
@@ -145,6 +149,16 @@ def wrap(draw, s, f, max_w):
             elif ch in NO_LINE_START:
                 # 句読点などは前の行にぶら下げる
                 cur += ch
+            elif ch in NUM_CHARS and cur[-1] in NUM_CHARS:
+                # 「月約10万6,000円」のような数字のかたまりは途中で折り返さず、まるごと次の行へ
+                k = len(cur)
+                while k > 0 and cur[k - 1] in NUM_CHARS:
+                    k -= 1
+                if k == 0:
+                    cur += ch
+                else:
+                    lines.append(cur[:k])
+                    cur = cur[k:] + ch
             else:
                 lines.append(cur)
                 cur = ch
