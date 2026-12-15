@@ -25,5 +25,5 @@ def c(t, y, f, col):
     d.text(((W - w) / 2 + 4, y + 4), t, font=f, fill=(0, 0, 0))
     d.text(((W - w) / 2, y), t, font=f, fill=col)
 c('Mt. Fuji Day Trip Guide', 230, f1, CREAM)
-c('8 languages  ·  prices & times checked by phone', 480, f2, GOLD)
+c('8 languages  ·  prices & times checked on official sites & by phone', 480, f2, GOLD)
 im.save(os.path.join(ROOT, 'photos', 'shop-banner.jpg'), quality=90)
