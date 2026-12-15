@@ -88,6 +88,7 @@
 - 1週目の動画7本（11/12〜11/18、毎日20時）。保存用ページ https://claude.ai/artifact/ScT9bBWdJjsRh3kBtRFudV （日付つき）。投稿済みの台本は `video_tool/scripts/posted/` に移す
 - 動画の見た目は毎回同じにせえへん（たまさんの指摘）。ひと息ごとの字幕、強調色、ポップアニメ、流れる背景、進捗バー、はこぶの口パク・まばたき・ジャンプ、自作BGMと効果音、音量の自動調整まで入れた
 - 自動化：毎週火曜14:17（日本時間）に、この会話（セッション）へ定期作業が届き、来週（木〜水）の7本と保存用ページを自動で作る（予定のID：trig_01XM58PyEKBzhdW4CST4Mcpj）
+  - **2026年12月15日、たまさんの指示で一時停止中**（投稿をしておらず活動休止のため）。たまさんから「再開する」と声がかかったら、update_trigger で enabled を true に戻す。消してはいない
 - たまさんから「①プロダクト②広告③顧客認知④顧客比較⑤LPやHP⑥商談⑦リマインド⑧成約⑨口コミ⑩紹介 を意識してプロとして作れ」と言われた。設計図は `video_tool/funnel/FUNNEL.md`
 - ⑤LP：`video_tool/make_lp.py` → `video_tool/lp/index.html`（確認済みの事実だけ、FAQは構造化データ入り、DMボタンは ig.me/m/hakobu_driver）。**tiiny.site は無料だと1サイトまでで、アニメみぃーで使用中のため使えない**（アップデートを押すとアニメみぃーが消える／お試しは自動課金）。代わりに Artifact で公開 https://claude.ai/artifact/WSXRKifViqxpTqKnWDsn6e 。たまさんに「誰でも見られる」設定にしてもらい、インスタのプロフィールのリンクに入れる
 - ⑥〜⑩：DM・コメント返信テンプレは `video_tool/funnel/dm_templates.md`。スマホ用のコピーボタン付きページ https://claude.ai/artifact/9kCYxghhVbChp6SmXW2Goj （LPのファイル保存ボタンもここ）
@@ -119,4 +120,5 @@
   - 5週目の台本は `scripts/posted/w1210_*` に移動済み。「○×」は「マル・バツ」と yomi で読ませる（そのままだと×が「かける」になる）
   - 5週目のストーリー告知の正しいURLは https://claude.ai/artifact/1bcJCNtV23g5Nmwkhp8FuR （報告で4週目のURLを間違えて貼っていた）
   - 新しいコンテナでは VOICEVOX とフォントが消えるので、`./setup_linux.sh` → `./start_voicevox.sh` から始める（2026年12月15日に動作確認済み、10分ほど）
-- 次の作業：6週目の7本を予約投稿（たまさん）→ TikTokのアカウント作り → YouTubeショート
+- **現在、案件は休止中**（2026年12月15日、たまさん「今は投稿していないので、再開したら声をかける。それまでストップ」）。作った1〜6週目の動画と保存用ページはそのまま残っている。再開時は、まずインスタの今の状況（投稿済みの本数・フォロワー・再生数）を確認してから、週ごとの制作を再開する
+- 再開後の作業：投稿の再開（たまさん）→ TikTokのアカウント作り → YouTubeショート
