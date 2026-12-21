@@ -1,0 +1,99 @@
+diff --git a/guides/mt-fuji/magazine.py b/guides/mt-fuji/magazine.py
+index 7c3d401..cf624fc 100644
+--- a/guides/mt-fuji/magazine.py
++++ b/guides/mt-fuji/magazine.py
+@@ -20,7 +20,7 @@ from links import BOOKING, PLACES, maps_url  # noqa: E402
+ 
+ DIST = HERE / "dist"
+ FONTS = HERE / "fonts"
+-CHROME = "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"
++CHROME = "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome"
+ 
+ RED, NAVY, GREEN, BLUE, ORANGE, GREY = "#c4473a", "#1f2a44", "#4c8c5a", "#3d6aa8", "#de8a3a", "#9b978f"
+ 
+diff --git a/guides/mt-fuji/text/en.py b/guides/mt-fuji/text/en.py
+index 3738ff1..dadb307 100644
+--- a/guides/mt-fuji/text/en.py
++++ b/guides/mt-fuji/text/en.py
+@@ -1,6 +1,6 @@
+ # English (sold version). Same facts as text/ja.py and en/*.md.
+ T = dict(
+-    cover=dict(kicker="First time? No worries!", h1="The Complete Yamanashi /<br>Mt. Fuji Area Guide Map", ed="Latest Edition: November 2026",
++    cover=dict(kicker="First time? No worries!", h1="The Complete Yamanashi /<br>Mt. Fuji Area Guide Map", ed="Winter 2026–27 Edition (checked Nov 2026)",
+                stats=[("8", "places worth your time"), ("3", "ready-made courses"), ("2h", "from Shinjuku"), ("11.2026", "fares &amp; times checked by phone &amp; official sites")]),
+     welcome=dict(h="Before you start",
+                  p1="Every fare, timetable and opening time in this guide was checked in November 2026 on official websites or by phone with the companies that run them. Where we used anything else, we say so.",
+diff --git a/guides/mt-fuji/text/ja.py b/guides/mt-fuji/text/ja.py
+index f682f98..9cdcf30 100644
+--- a/guides/mt-fuji/text/ja.py
++++ b/guides/mt-fuji/text/ja.py
+@@ -1,6 +1,6 @@
+ # Japanese: Tama's review copy (magazine.py --ja) and, since 2026-11-03, also a language in the sold book.
+ T = dict(
+-    cover=dict(kicker="初めての人でも安心！", h1="山梨／富士山周辺の<br>ガイドマップ完全版", ed="11月最新版（2026年）",
++    cover=dict(kicker="初めての人でも安心！", h1="山梨／富士山周辺の<br>ガイドマップ完全版", ed="2026–27年 冬版（2026年11月確認）",
+                stats=[("8", "行く価値のある場所"), ("3", "モデルコース"), ("2h", "新宿から"), ("11.2026", "料金・時間は公式と電話で確認済み")]),
+     welcome=dict(h="はじめに",
+                  p1="このガイドの料金・時刻表・営業時間は、すべて2026年11月に公式サイトか、運営している会社への電話で確かめたものです。それ以外の情報を使ったところは、そう書いています。",
+diff --git a/guides/mt-fuji/text/ko.py b/guides/mt-fuji/text/ko.py
+index 79ec6b0..9b1b34f 100644
+--- a/guides/mt-fuji/text/ko.py
++++ b/guides/mt-fuji/text/ko.py
+@@ -1,6 +1,6 @@
+ # Korean. Translated from text/en.py (same facts). Not yet checked by a native speaker.
+ T = dict(
+-    cover=dict(kicker="처음 가는 사람도 안심!", h1="야마나시／후지산 주변<br>가이드맵 완전판", ed="11월 최신판 (2026년)",
++    cover=dict(kicker="처음 가는 사람도 안심!", h1="야마나시／후지산 주변<br>가이드맵 완전판", ed="2026–27 겨울판 (2026년 11월 확인)",
+                stats=[("8", "가 볼 만한 곳"), ("3", "추천 코스"), ("2h", "신주쿠에서"), ("11.2026", "요금·시간은 공식 사이트와 전화로 확인")]),
+     welcome=dict(h="시작하기 전에",
+                  p1="이 가이드의 요금·시간표·영업시간은 모두 2026년 11월에 공식 사이트나 운영 회사에 전화로 확인한 것입니다. 그 밖의 정보를 쓴 곳은 그렇게 적어 두었습니다.",
+diff --git a/guides/mt-fuji/text/ms.py b/guides/mt-fuji/text/ms.py
+index 7f8f5ea..e7b21bf 100644
+--- a/guides/mt-fuji/text/ms.py
++++ b/guides/mt-fuji/text/ms.py
+@@ -1,7 +1,7 @@
+ # Malay. Translated from text/en.py (same facts). Not yet checked by a native speaker.
+ # Only in this language: the halal note on the food page (Hoto Kura Fujinari has a pork option).
+ T = dict(
+-    cover=dict(kicker="Kali pertama? Jangan risau!", h1="Peta Panduan Lengkap Yamanashi /<br>Sekitar Gunung Fuji", ed="Edisi Terkini November 2026",
++    cover=dict(kicker="Kali pertama? Jangan risau!", h1="Peta Panduan Lengkap Yamanashi /<br>Sekitar Gunung Fuji", ed="Edisi Musim Sejuk 2026–27 (disemak Nov 2026)",
+                stats=[("8", "tempat yang berbaloi"), ("3", "jadual sedia guna"), ("2h", "dari Shinjuku"), ("11.2026", "tambang &amp; masa disemak di laman rasmi &amp; telefon")]),
+     welcome=dict(h="Sebelum bermula",
+                  p1="Semua tambang, jadual dan waktu buka dalam panduan ini telah disemak pada November 2026 di laman web rasmi atau melalui telefon dengan syarikat yang mengendalikannya. Jika kami guna maklumat lain, kami nyatakan.",
+diff --git a/guides/mt-fuji/text/th.py b/guides/mt-fuji/text/th.py
+index 33a3905..4ab051c 100644
+--- a/guides/mt-fuji/text/th.py
++++ b/guides/mt-fuji/text/th.py
+@@ -1,6 +1,6 @@
+ # Thai. Translated from text/en.py (same facts). Not yet checked by a native speaker.
+ T = dict(
+-    cover=dict(kicker="มาครั้งแรกก็มั่นใจได้!", h1="แผนที่นำเที่ยวยามานาชิ／<br>รอบภูเขาไฟฟูจิ ฉบับสมบูรณ์", ed="ฉบับล่าสุด เดือนพฤศจิกายน 2026",
++    cover=dict(kicker="มาครั้งแรกก็มั่นใจได้!", h1="แผนที่นำเที่ยวยามานาชิ／<br>รอบภูเขาไฟฟูจิ ฉบับสมบูรณ์", ed="ฉบับฤดูหนาว 2026–27 (ตรวจสอบ พ.ย. 2026)",
+                stats=[("8", "สถานที่ที่คุ้มค่า"), ("3", "แผนเที่ยวสำเร็จรูป"), ("2h", "จากชินจูกุ"), ("11.2026", "ราคาและเวลาตรวจสอบจากเว็บทางการและโทรถาม")]),
+     welcome=dict(h="ก่อนเริ่มต้น",
+                  p1="ราคา ตารางเวลา และเวลาเปิดปิดทั้งหมดในคู่มือนี้ ตรวจสอบเมื่อเดือนพฤศจิกายน 2026 จากเว็บไซต์ทางการ หรือโทรถามบริษัทที่ดูแลโดยตรง ส่วนที่ใช้ข้อมูลอื่นจะเขียนบอกไว้",
+diff --git a/guides/mt-fuji/text/vi.py b/guides/mt-fuji/text/vi.py
+index b8aa795..338977e 100644
+--- a/guides/mt-fuji/text/vi.py
++++ b/guides/mt-fuji/text/vi.py
+@@ -1,6 +1,6 @@
+ # Vietnamese. Translated from text/en.py (same facts). Not yet checked by a native speaker.
+ T = dict(
+-    cover=dict(kicker="Lần đầu đến cũng yên tâm!", h1="Bản đồ hướng dẫn Yamanashi /<br>quanh núi Phú Sĩ – Bản đầy đủ", ed="Bản mới nhất tháng 11/2026",
++    cover=dict(kicker="Lần đầu đến cũng yên tâm!", h1="Bản đồ hướng dẫn Yamanashi /<br>quanh núi Phú Sĩ – Bản đầy đủ", ed="Bản mùa đông 2026–27 (kiểm tra 11/2026)",
+                stats=[("8", "điểm đáng đến"), ("3", "lịch trình mẫu"), ("2h", "từ Shinjuku"), ("11.2026", "giá vé và giờ đã kiểm tra qua trang chính thức và điện thoại")]),
+     welcome=dict(h="Trước khi bắt đầu",
+                  p1="Mọi giá vé, giờ tàu xe và giờ mở cửa trong cẩm nang này đều được kiểm tra vào tháng 11/2026 trên trang web chính thức hoặc gọi điện trực tiếp cho đơn vị vận hành. Chỗ nào dùng thông tin khác đều được ghi rõ.",
+diff --git a/guides/mt-fuji/text/zh_hans.py b/guides/mt-fuji/text/zh_hans.py
+index 95f533c..c85215e 100644
+--- a/guides/mt-fuji/text/zh_hans.py
++++ b/guides/mt-fuji/text/zh_hans.py
+@@ -1,7 +1,7 @@
+ # Simplified Chinese. Translated from text/en.py (same facts). Not yet checked by a native speaker.
+ # Traditional Chinese (text/zh_hant.py) is converted from this file.
+ T = dict(
+-    cover=dict(kicker="第一次去也放心！", h1="山梨／富士山周边<br>导览地图完全版", ed="11月最新版（2026年）",
++    cover=dict(kicker="第一次去也放心！", h1="山梨／富士山周边<br>导览地图完全版", ed="2026–27冬季版（2026年11月核实）",
+                stats=[("8", "值得去的地方"), ("3", "推荐行程"), ("2h", "从新宿出发"), ("11.2026", "票价和时间均经官网与电话确认")]),
+     welcome=dict(h="出发之前",
+                  p1="本指南中的票价、时刻表和营业时间，全部在2026年11月通过官方网站或致电运营公司确认过。使用其他信息的地方，都会特别注明。",
