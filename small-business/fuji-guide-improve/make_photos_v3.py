@@ -1,4 +1,4 @@
-"""Etsy listing photos v3 (2000x1500). Usage: python3 make_photos_v3.py <English.pdf> <8languages.pdf> <out_dir>"""
+"""Etsy listing photos v3 (2000x1500). Usage: python3 make_photos_v3.py <English.pdf> <8languages.pdf> <out_dir> <phone.pdf> <phone_screenshot.png>"""
 import subprocess, sys, os, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 EN, ALL, OUT, PHONE = sys.argv[1:5]
@@ -52,10 +52,10 @@ os.makedirs(OUT, exist_ok=True)
 c = Image.new('RGB', (W, H), NAVY); d = ImageDraw.Draw(c)
 import pymupdf
 LB = next(i + 1 for i, pg in enumerate(pymupdf.open(PHONE)) if 'Remember the last bus' in ' '.join(pg.get_text().split()))
-hp = fit(page(PHONE, LB), 1160); PX = W - hp.width - 50 - 90; pw = phone(c, d, hp, PX, 110, 1160); TW = PX - 160
+hp = fit(Image.open(sys.argv[5]).convert('RGB'), 1160); PX = W - hp.width - 50 - 90; pw = phone(c, d, hp, PX, 110, 1160); TW = PX - 160
 d.text((100, 120), 'MT. FUJI DAY TRIP', font=F(True, 50), fill=GOLD)
 y = wrap(d, 100, 200, 'From Tokyo, without the stress', F(True, 104), CREAM, TW, 10) + 50
-for b in ['Last bus times', 'Fares & times checked on official sites and by phone', 'Read on your phone or print']:
+for b in ['Last loop bus times', 'Fares & times checked on official sites and by phone', 'Read on your phone or print']:
     d.ellipse([100, y + 18, 136, y + 54], fill=RED); y = wrap(d, 170, y, b, F(True, 58), CREAM, TW - 70, 8) + 26
 d.text((100, H - 150), 'Winter 2026–27 · PDF · 8 languages', font=F(False, 46), fill=GOLD)
 c.save(os.path.join(OUT, '01-hero.jpg'), quality=92)
