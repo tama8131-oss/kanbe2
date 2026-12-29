@@ -1,6 +1,7 @@
 # Etsy 出品用（五重塔1日プラン・お試し商品）2026年12月29日 官兵衛
 
 価格：US$2.99（セール対象外）／数量 999／自動更新オフ
+商品ページ：https://www.etsy.com/listing/4650812152/chureito-pagoda-day-trip-from-tokyo-mt
 カテゴリー：今の富士山の商品と同じ（ガイド＆ハウツー・ダウンロード商品）
 制作方法：今の商品と同じ（I did／完成品／生成AIによる）
 ファイル：Chureito-Pagoda-Day-Plan.pdf（8ページ・約1.8MB）
