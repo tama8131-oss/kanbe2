@@ -187,7 +187,7 @@ T = dict(
                    ("13:30", "Về Kawaguchiko, rồi đến công viên Oishi (②)", "Tuyến Đỏ"), ("14:45", "Oishi → ga Kawaguchiko", "Tuyến Đỏ, khoảng 27 phút."),
                    ("15:40", "Tuyến Xanh lá đến Nenba (⑤)", "Đến 16:20. Vào lần cuối 16:30 — đừng lỡ chuyến này."),
                    ("17:10", "Tuyến Xanh lá từ Nenba về ga", "Đến 17:45. Chuyến cuối từ Nenba 17:40 (đến 18:15).")],
-            warn="T12–T2: Nenba vào lần cuối lúc 16:00. Hãy đi chuyến 15:10 (đến khoảng 15:50).",
+            warn="T12–T2: Nenba vào lần cuối lúc 16:00. Hãy đi chuyến 15:10 (đến khoảng 15:50). <b>Về Tokyo:</b> ngày thường, chuyến Fuji Excursion cuối rời Kawaguchiko lúc 17:41, xe buýt từ Nenba (đến 17:45) không kịp. Hãy đặt xe buýt cao tốc về Tokyo (xem giờ trên Highway Bus.com), hoặc bỏ Nenba và đi chuyến Fuji Excursion 16:48. Cuối tuần giờ khác.",
             pass_t="Vé cho lịch trình này", **{"pass": "Bạn đi tuyến Xanh lá nên vé 1 ngày xe buýt tham quan (1.500 yên) có lợi hơn."}),
     cc=dict(title="Ngày mưa: bảo tàng và suối nước nóng.",
             items=[("10:30", "Đến ga Kawaguchiko", ""), ("11:00", "Bảo tàng Âm nhạc và Rừng Kawaguchiko hoặc Bảo tàng Itchiku Kubota", "Trong nhà. Bảo tàng Âm nhạc nghỉ thứ Ba và thứ Tư."),

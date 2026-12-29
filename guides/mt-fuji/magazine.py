@@ -20,7 +20,7 @@ from links import BOOKING, PLACES, maps_url  # noqa: E402
 
 DIST = HERE / "dist"
 FONTS = HERE / "fonts"
-CHROME = "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"
+CHROME = "/opt/pw-browsers/chromium" if __import__("os").path.exists("/opt/pw-browsers/chromium") else "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"
 
 RED, NAVY, GREEN, BLUE, ORANGE, GREY = "#c4473a", "#1f2a44", "#4c8c5a", "#3d6aa8", "#de8a3a", "#9b978f"
 

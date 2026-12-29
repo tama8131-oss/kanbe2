@@ -189,7 +189,7 @@ T = dict(
                    ("13:30", "Balik ke Kawaguchiko, kemudian Taman Oishi (②)", "Laluan Merah"), ("14:45", "Taman Oishi → Stesen Kawaguchiko", "Laluan Merah, kira-kira 27 min."),
                    ("15:40", "Laluan Hijau ke Nenba (⑤)", "Tiba 16:20. Masuk terakhir 16:30 — jangan terlepas bas ini."),
                    ("17:10", "Laluan Hijau dari Nenba ke stesen", "Tiba 17:45. Bas terakhir dari Nenba 17:40 (tiba 18:15).")],
-            warn="Dis–Feb: masuk terakhir Nenba 16:00. Naik bas 15:10 (tiba kira-kira 15:50).",
+            warn="Dis–Feb: masuk terakhir Nenba 16:00. Naik bas 15:10 (tiba kira-kira 15:50). <b>Pulang:</b> pada hari biasa, Fuji Excursion terakhir bertolak dari Kawaguchiko pukul 17:41, sebelum bas dari Nenba tiba (17:45). Tempah bas lebuh raya ke Tokyo (semak masa di Highway Bus.com), atau langkau Nenba dan naik Fuji Excursion 16:48. Masa hujung minggu berbeza.",
             pass_t="Tiket untuk pelan ini", **{"pass": "Anda naik Laluan Hijau, jadi Pas 1 Hari bas pelancongan (¥1,500) lebih jimat."}),
     cc=dict(title="Hari hujan: muzium dan onsen.",
             items=[("10:30", "Tiba di Stesen Kawaguchiko", ""), ("11:00", "Muzium Muzik &amp; Hutan Kawaguchiko atau Muzium Seni Itchiku Kubota", "Dalam bangunan. Muzium Muzik &amp; Hutan tutup Selasa &amp; Rabu."),

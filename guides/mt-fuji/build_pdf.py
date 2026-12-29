@@ -24,7 +24,7 @@ SRC = [HERE / "en" / "00_know-before.md", HERE / "en" / "01-02_intro-access.md",
 DIST = HERE / "dist"
 HTML = DIST / "mt-fuji-day-trip-guide.html"
 PDF = DIST / "mt-fuji-day-trip-guide.pdf"
-CHROME = "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"
+CHROME = "/opt/pw-browsers/chromium" if __import__("os").path.exists("/opt/pw-browsers/chromium") else "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"
 
 CSS = """
 @page { size: A5; margin: 14mm 12mm 16mm 12mm; background: #f7f3ec;

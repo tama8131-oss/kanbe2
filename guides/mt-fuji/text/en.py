@@ -188,7 +188,7 @@ T = dict(
                    ("13:30", "Back to Kawaguchiko, then Oishi Park (②)", "Red Line"), ("14:45", "Oishi Park → Kawaguchiko Station", "Red Line, about 27 min."),
                    ("15:40", "Green Line to Nenba (⑤)", "Arrives 16:20. Last entry 16:30 — don't miss this bus."),
                    ("17:10", "Green Line from Nenba to the station", "Arrives 17:45. Last bus from Nenba 17:40 (arrives 18:15).")],
-            warn="Dec–Feb: Nenba's last entry is 16:00. Take the 15:10 bus instead (arrives about 15:50).",
+            warn="Dec–Feb: Nenba's last entry is 16:00. Take the 15:10 bus instead (arrives about 15:50). <b>Going home:</b> on weekdays the last Fuji Excursion leaves Kawaguchiko at 17:41, before the Nenba bus gets back (17:45). Book a highway bus to Tokyo (check times on Highway Bus.com), or skip Nenba and take the 16:48 Fuji Excursion. Weekend times differ.",
             pass_t="Ticket for this course", **{"pass": "You ride the Green Line, so the loop-bus 1-Day Pass (¥1,500) saves money."}),
     cc=dict(title="Rainy day: museums and a hot spring.",
             items=[("10:30", "Arrive at Kawaguchiko Station", ""), ("11:00", "Kawaguchiko Music Forest Museum or Itchiku Kubota Art Museum", "Indoors. The Music Forest Museum is closed Tue &amp; Wed."),
