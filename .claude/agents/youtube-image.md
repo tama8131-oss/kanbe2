@@ -24,6 +24,7 @@ tools: Bash, Read, Write, Edit, Glob, Grep
 ## 成果物 `04_画像.md` と `images/`
 
 - 絵柄の決まり
+- `images/timeline.json`（file・scene・start・duration・cue。cueは台本の読点や句点の直後から始まる言葉にする。声に合わせて時間を自動で直すのに使う）
 - 一覧（ファイル名・場面番号・表示秒数・中身・できた／未作成）
 - 未作成分の指示文（1枚ずつコードブロックで囲む）
 - ファイル名は `001.png` のように出る順の番号にする

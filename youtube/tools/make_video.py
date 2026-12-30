@@ -13,7 +13,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ENGINE, SPEAKER, SPEED, SR = 'http://127.0.0.1:50121', 10000, 1.0, 48000   # 10000 = 男声2
-GAP, SCENE_GAP, HEAD, TAIL, FPS, FADE, MAXLEN = .38, .95, .4, 2.0, 30, 8, 26
+GAP, SCENE_GAP, HEAD, TAIL, FPS, FADE, MAXLEN = .38, .95, .4, 2.0, 30, 8, 30
 P = Path(sys.argv[1]).resolve() if len(sys.argv) == 3 else sys.exit(__doc__)
 CACHE = Path('/tmp/voice_cache'); CACHE.mkdir(exist_ok=True)   # 作った声の一時置き場
 FONT = Path(__file__).resolve().parents[1] / '素材/書体/NotoSansJP_700Bold.ttf'
@@ -100,7 +100,7 @@ def voice():
     st = [round(max(0, s) * FPS) / FPS for s in st]; st[0] = 0; total = round(t * FPS) / FPS
     for x, a, b in zip(tl, st, st[1:] + [total]): x['start'], x['duration'] = round(a, 3), round(b - a, 3)
     (P / 'images/timeline.json').write_text(json.dumps(tl, ensure_ascii=False, indent=1))
-    ts = lambda s: f'{int(s // 3600):02}:{int(s // 60 % 60):02}:{int(s % 60):02},{int(round(s % 1 * 1000)) % 1000:03}'
+    def ts(s): m = round(s * 1000); return f'{m // 3600000:02}:{m // 60000 % 60:02}:{m // 1000 % 60:02},{m % 1000:03}'
     (P / 'subtitles.srt').write_text('\n'.join(f'{i}\n{ts(a)} --> {ts(b)}\n{c}\n' for i, (c, a, b) in enumerate(subs, 1)))
     (P / 'audio').mkdir(exist_ok=True)
     raw = np.clip(np.concatenate(buf), -32768, 32767).astype(np.int16)
