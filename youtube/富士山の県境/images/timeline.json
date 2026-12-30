@@ -1,0 +1,520 @@
+[
+ {
+  "file": "001.png",
+  "scene": 1,
+  "start": 0.0,
+  "duration": 3.1,
+  "cue": "富士山の頂上は、何県でしょう"
+ },
+ {
+  "file": "002.png",
+  "scene": 1,
+  "start": 3.1,
+  "duration": 4.5,
+  "cue": "静岡か、山梨か"
+ },
+ {
+  "file": "003.png",
+  "scene": 1,
+  "start": 7.6,
+  "duration": 8.8,
+  "cue": "頂上には、郵便局があります"
+ },
+ {
+  "file": "004.png",
+  "scene": 1,
+  "start": 16.4,
+  "duration": 9.3,
+  "cue": "ところが、頂上あたりの県境は"
+ },
+ {
+  "file": "005.png",
+  "scene": 1,
+  "start": 25.7,
+  "duration": 4.3,
+  "cue": "なぜ、そんなことに"
+ },
+ {
+  "file": "006.png",
+  "scene": 2,
+  "start": 30.0,
+  "duration": 4.5,
+  "cue": "決まっていないのは、富士山の全部"
+ },
+ {
+  "file": "007.png",
+  "scene": 2,
+  "start": 34.5,
+  "duration": 7.1,
+  "cue": "頂上のあたりから、東側の斜面"
+ },
+ {
+  "file": "008.png",
+  "scene": 2,
+  "start": 41.6,
+  "duration": 2.1,
+  "cue": "山梨県の富士吉田市"
+ },
+ {
+  "file": "009.png",
+  "scene": 2,
+  "start": 43.7,
+  "duration": 1.5,
+  "cue": "静岡県の小山町"
+ },
+ {
+  "file": "010.png",
+  "scene": 2,
+  "start": 45.2,
+  "duration": 1.6,
+  "cue": "山梨県の鳴沢村"
+ },
+ {
+  "file": "011.png",
+  "scene": 2,
+  "start": 46.8,
+  "duration": 2.1,
+  "cue": "静岡県の富士宮市"
+ },
+ {
+  "file": "012.png",
+  "scene": 2,
+  "start": 48.9,
+  "duration": 5.1,
+  "cue": "2026年7月の国の資料でも"
+ },
+ {
+  "file": "013.png",
+  "scene": 2,
+  "start": 54.0,
+  "duration": 5.2,
+  "cue": "そのため、4つの市町村の面積"
+ },
+ {
+  "file": "014.png",
+  "scene": 2,
+  "start": 59.2,
+  "duration": 5.8,
+  "cue": "面積まで、参考あつかい"
+ },
+ {
+  "file": "015.png",
+  "scene": 3,
+  "start": 65.0,
+  "duration": 7.8,
+  "cue": "よく聞くのが、こんな説明"
+ },
+ {
+  "file": "016.png",
+  "scene": 3,
+  "start": 72.8,
+  "duration": 7.3,
+  "cue": "たしかに、山頂の土地には"
+ },
+ {
+  "file": "017.png",
+  "scene": 3,
+  "start": 80.1,
+  "duration": 7.2,
+  "cue": "1974年、最高裁の判決で"
+ },
+ {
+  "file": "018.png",
+  "scene": 3,
+  "start": 87.3,
+  "duration": 7.9,
+  "cue": "では、これで県境の説明"
+ },
+ {
+  "file": "019.png",
+  "scene": 3,
+  "start": 95.2,
+  "duration": 4.8,
+  "cue": "でも、隣の「何県か」の欄"
+ },
+ {
+  "file": "020.png",
+  "scene": 4,
+  "start": 100.0,
+  "duration": 7.9,
+  "cue": "少し、昔の記録を"
+ },
+ {
+  "file": "021.png",
+  "scene": 4,
+  "start": 107.9,
+  "duration": 7.0,
+  "cue": "そこに、こんな一文が"
+ },
+ {
+  "file": "022.png",
+  "scene": 4,
+  "start": 114.9,
+  "duration": 5.1,
+  "cue": "8合目から上には、2つの国"
+ },
+ {
+  "file": "023.png",
+  "scene": 4,
+  "start": 120.0,
+  "duration": 5.3,
+  "cue": "境がはっきりしないのは"
+ },
+ {
+  "file": "024.png",
+  "scene": 4,
+  "start": 125.3,
+  "duration": 4.7,
+  "cue": "では、そのあと、誰も"
+ },
+ {
+  "file": "025.png",
+  "scene": 5,
+  "start": 130.0,
+  "duration": 5.6,
+  "cue": "調べた人たちはいました"
+ },
+ {
+  "file": "026.png",
+  "scene": 5,
+  "start": 135.6,
+  "duration": 4.2,
+  "cue": "宮内省の御料局という役所"
+ },
+ {
+  "file": "027.png",
+  "scene": 5,
+  "start": 139.8,
+  "duration": 6.5,
+  "cue": "国の役所が調べたのなら"
+ },
+ {
+  "file": "028.png",
+  "scene": 5,
+  "start": 146.3,
+  "duration": 2.2,
+  "cue": "声を上げたのは、山梨県"
+ },
+ {
+  "file": "029.png",
+  "scene": 5,
+  "start": 148.5,
+  "duration": 6.5,
+  "cue": "そして、静岡県もです"
+ },
+ {
+  "file": "030.png",
+  "scene": 5,
+  "start": 155.0,
+  "duration": 5.0,
+  "cue": "では、それぞれの言い分は"
+ },
+ {
+  "file": "031.png",
+  "scene": 6,
+  "start": 160.0,
+  "duration": 7.2,
+  "cue": "まず、静岡県側です"
+ },
+ {
+  "file": "032.png",
+  "scene": 6,
+  "start": 167.2,
+  "duration": 5.5,
+  "cue": "ただ、これがどういう中身"
+ },
+ {
+  "file": "033.png",
+  "scene": 6,
+  "start": 172.7,
+  "duration": 7.0,
+  "cue": "静岡県の担当者も"
+ },
+ {
+  "file": "034.png",
+  "scene": 6,
+  "start": 179.7,
+  "duration": 8.2,
+  "cue": "次に、山梨県側"
+ },
+ {
+  "file": "035.png",
+  "scene": 6,
+  "start": 187.9,
+  "duration": 4.1,
+  "cue": "今の富士吉田市にあたる村"
+ },
+ {
+  "file": "036.png",
+  "scene": 6,
+  "start": 192.0,
+  "duration": 7.3,
+  "cue": "その後、両県はそれぞれ測量"
+ },
+ {
+  "file": "037.png",
+  "scene": 6,
+  "start": 199.3,
+  "duration": 6.6,
+  "cue": "それでも、決まりませんでした"
+ },
+ {
+  "file": "038.png",
+  "scene": 6,
+  "start": 205.9,
+  "duration": 4.1,
+  "cue": "この話は、最後にどうなった"
+ },
+ {
+  "file": "039.png",
+  "scene": 7,
+  "start": 210.0,
+  "duration": 5.9,
+  "cue": "ここで、さっきの空欄に"
+ },
+ {
+  "file": "040.png",
+  "scene": 7,
+  "start": 215.9,
+  "duration": 3.2,
+  "cue": "この2つは、別の話です"
+ },
+ {
+  "file": "041.png",
+  "scene": 7,
+  "start": 219.1,
+  "duration": 5.7,
+  "cue": "たとえば、あなたが土地を"
+ },
+ {
+  "file": "042.png",
+  "scene": 7,
+  "start": 224.8,
+  "duration": 3.3,
+  "cue": "でも、そこが何県かは"
+ },
+ {
+  "file": "043.png",
+  "scene": 7,
+  "start": 228.1,
+  "duration": 6.8,
+  "cue": "神社の土地だから県が決まらない"
+ },
+ {
+  "file": "044.png",
+  "scene": 7,
+  "start": 234.9,
+  "duration": 3.2,
+  "cue": "では、本当の理由は何か"
+ },
+ {
+  "file": "045.png",
+  "scene": 7,
+  "start": 238.1,
+  "duration": 2.6,
+  "cue": "両方の県に、言い分があった"
+ },
+ {
+  "file": "046.png",
+  "scene": 7,
+  "start": 240.7,
+  "duration": 1.8,
+  "cue": "それが、ぶつかった"
+ },
+ {
+  "file": "047.png",
+  "scene": 7,
+  "start": 242.5,
+  "duration": 4.4,
+  "cue": "測っても、決まらなかった"
+ },
+ {
+  "file": "048.png",
+  "scene": 7,
+  "start": 246.9,
+  "duration": 1.9,
+  "cue": "そして、1951年"
+ },
+ {
+  "file": "049.png",
+  "scene": 7,
+  "start": 248.8,
+  "duration": 7.1,
+  "cue": "当時の両県の知事が会談し"
+ },
+ {
+  "file": "050.png",
+  "scene": 7,
+  "start": 255.9,
+  "duration": 5.4,
+  "cue": "境界をめぐって、争わない"
+ },
+ {
+  "file": "051.png",
+  "scene": 7,
+  "start": 261.3,
+  "duration": 5.4,
+  "cue": "静岡県が勝ったのではありません"
+ },
+ {
+  "file": "052.png",
+  "scene": 7,
+  "start": 266.7,
+  "duration": 8.7,
+  "cue": "県境の線は、引かれないまま"
+ },
+ {
+  "file": "053.png",
+  "scene": 7,
+  "start": 275.4,
+  "duration": 4.6,
+  "cue": "争わないと決めて"
+ },
+ {
+  "file": "054.png",
+  "scene": 8,
+  "start": 280.0,
+  "duration": 6.2,
+  "cue": "それから60年あまり"
+ },
+ {
+  "file": "055.png",
+  "scene": 8,
+  "start": 286.2,
+  "duration": 5.5,
+  "cue": "県境は定めず、富士山の保全"
+ },
+ {
+  "file": "056.png",
+  "scene": 8,
+  "start": 291.7,
+  "duration": 5.8,
+  "cue": "ところが同じ年の6月"
+ },
+ {
+  "file": "057.png",
+  "scene": 8,
+  "start": 297.5,
+  "duration": 7.4,
+  "cue": "最高地点の剣が峰が"
+ },
+ {
+  "file": "058.png",
+  "scene": 8,
+  "start": 304.9,
+  "duration": 9.2,
+  "cue": "山梨県の知事は、不適切だ"
+ },
+ {
+  "file": "059.png",
+  "scene": 8,
+  "start": 314.1,
+  "duration": 7.3,
+  "cue": "国土地理院の説明は、こう"
+ },
+ {
+  "file": "060.png",
+  "scene": 8,
+  "start": 321.4,
+  "duration": 2.7,
+  "cue": "県境が確定したわけではない"
+ },
+ {
+  "file": "061.png",
+  "scene": 8,
+  "start": 324.1,
+  "duration": 5.4,
+  "cue": "地図に出る住所と"
+ },
+ {
+  "file": "062.png",
+  "scene": 8,
+  "start": 329.5,
+  "duration": 5.5,
+  "cue": "地図も困ってしまう場所"
+ },
+ {
+  "file": "063.png",
+  "scene": 9,
+  "start": 335.0,
+  "duration": 7.8,
+  "cue": "富士山だけではありません"
+ },
+ {
+  "file": "064.png",
+  "scene": 9,
+  "start": 342.8,
+  "duration": 8.5,
+  "cue": "2026年7月時点の"
+ },
+ {
+  "file": "065.png",
+  "scene": 9,
+  "start": 351.3,
+  "duration": 2.3,
+  "cue": "ほかには、宮城と山形"
+ },
+ {
+  "file": "066.png",
+  "scene": 9,
+  "start": 353.6,
+  "duration": 1.8,
+  "cue": "宮崎と鹿児島の境"
+ },
+ {
+  "file": "067.png",
+  "scene": 9,
+  "start": 355.4,
+  "duration": 1.2,
+  "cue": "東京と千葉"
+ },
+ {
+  "file": "068.png",
+  "scene": 9,
+  "start": 356.6,
+  "duration": 5.1,
+  "cue": "東京と埼玉の境"
+ },
+ {
+  "file": "069.png",
+  "scene": 9,
+  "start": 361.7,
+  "duration": 3.3,
+  "cue": "では、最初の問いに"
+ },
+ {
+  "file": "070.png",
+  "scene": 10,
+  "start": 365.0,
+  "duration": 2.3,
+  "cue": "富士山の頂上は、何県か"
+ },
+ {
+  "file": "071.png",
+  "scene": 10,
+  "start": 367.3,
+  "duration": 3.2,
+  "cue": "答えは、「決まっていない」"
+ },
+ {
+  "file": "072.png",
+  "scene": 10,
+  "start": 370.5,
+  "duration": 3.7,
+  "cue": "両県の主張がぶつかり"
+ },
+ {
+  "file": "073.png",
+  "scene": 10,
+  "start": 374.2,
+  "duration": 8.4,
+  "cue": "そのあと、争わない道を"
+ },
+ {
+  "file": "074.png",
+  "scene": 10,
+  "start": 382.6,
+  "duration": 7.4,
+  "cue": "地図の「なぜ」が気になる"
+ }
+]
