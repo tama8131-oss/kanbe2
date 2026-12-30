@@ -526,7 +526,7 @@ def s9(n):
 def s10(n):
     c = C()
     if n == 4:
-        f = fuji(c); c.rr(460, 90, 1460, 290, 100, fill=RED); c.text(960, 190, "チャンネル登録", 116, PAPER); return c
+        f = fuji(c); c.rr(460, 90, 1460, 290, 100, fill=RED); c.text(960, 190, "チャンネル登録", 116, PAPER); c.text(960, 770, "音声：VOICEVOX Nemo", 40, PAPER, w="b"); c.text(960, 830, "地図：国土地理院「地球地図日本」を加工して作成", 34, PAPER, w="b"); return c
     if n >= 2:
         prefs(c, 150, 620); c.text(960, 330, "主張がぶつかり、決着せず", 120)
         if n == 3: c.text(960, 560, "争わない道を選んだ", 150, RED); c.text(960, 700, "とされる", 64)
