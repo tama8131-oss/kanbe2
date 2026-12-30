@@ -317,7 +317,7 @@ def undecided(c, f, label=True):
         k = i*.042; c.line([q(k+j*.005) for j in range(6)], mix(PAPER, NAVY2, min(1, max(0, (k-.10)/.19))), 10)
     if label:
         c.text(985, 800, "県境の線", 40, PAPER, a="l"); c.text(1390, 640, "範囲はイメージ", 34, NAVY, "b", "l")
-        c.line([(1376, 640), (1090, 600)], NAVY, 3)
+        c.line([(1376, 640), (1040, 598)], PAPER, 11); c.line([(1376, 640), (1040, 598)], NAVY, 4); c.circ(1040, 598, 11, PAPER); c.circ(1040, 598, 7, NAVY)
 
 def s2(n):
     if n <= 6:
@@ -448,7 +448,7 @@ def s7(n):
     if n == 10:
         prefs(c, 270, 560, 84, 340, 132); person(c, 400, 760, 380, SHIZ); person(c, 1520, 760, 380, YAMA)
         c.rr(660, 640, 1260, 690, 10, fill=NAVY); c.rr(720, 690, 760, 800, 4, fill=NAVY); c.rr(1160, 690, 1200, 800, 4, fill=NAVY)
-        c.text(960, 120, "1951年", 100); c.text(960, 380, "両県の", 80); c.text(960, 500, "知事が会談", 100); return c
+        c.text(960, 120, "1951年", 100); c.text(960, 380, "両県の", 80); c.text(960, 485, "知事が会談", 100); c.text(960, 590, "したとされる", 50); return c
     if n == 11: c.text(960, 450, "争わない", 380); return c
     if n == 12: prefs(c, 270, 460, 130, 620, 220); c.text(960, 600, "どちらの勝ちでもない", 140); return c
     if n == 13: near(c); c.rr(360, 40, 1560, 190, 24, fill=PAPER, ol=NAVY, w=5); c.text(960, 115, "線は、引かれないまま", 100, RED); return c
@@ -507,8 +507,7 @@ def s9(n):
     c = C()
     if n < 2:
         m = japan(c); x, y = m.xy(138.74, 35.363)
-        c.circ(x, y, 13, RED)
-        if n == 1: c.circ(x, y, 26, None, RED, 5); c.line([(x+22, y+22), (x+90, y+90)], RED, 5); c.text(x+100, y+112, "富士山も", 58, RED, a="l", sw=5, sc=PAPER)
+        if n == 1: c.circ(x, y, 13, RED); c.circ(x, y, 26, None, RED, 5); c.line([(x+22, y+22), (x+90, y+90)], RED, 5); c.text(x+100, y+112, "富士山も", 58, RED, a="l", sw=5, sc=PAPER)
         c.text(415, 200, "県境が決まって", 80); c.text(415, 310, "いない所", 80); c.text(415, 520, "14か所", 200, RED)
     else:
         i = n-2; pair, _ = PAIRS[i]; k = i >= 2
