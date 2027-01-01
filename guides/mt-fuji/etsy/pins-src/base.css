@@ -1,0 +1,17 @@
+body{margin:0;width:1000px;height:1500px;background:#f7f3ec;font-family:"Noto Sans","Noto Sans CJK JP",sans-serif;color:#26231f;position:relative}
+.top{background:#1f2a44;color:#fff;padding:50px 70px 36px}
+.k{letter-spacing:.25em;font-size:22px;color:#e9c9a8}
+h1{font-family:"Noto Serif","Noto Serif CJK JP",serif;font-size:68px;line-height:1.08;margin:14px 0 10px}
+.sub{font-size:28px;opacity:.9}
+.wrap{padding:30px 70px 0}
+.card{background:#fffdf8;border:4px solid #1f2a44;border-radius:26px;padding:22px 34px;margin-bottom:20px}
+.card h2{margin:0 0 10px;font-size:34px}
+table{width:100%;border-collapse:collapse;font-size:28px}
+td{padding:7px 0;border-top:2px solid #e3dccf}
+td.r{text-align:right;font-weight:800;font-size:36px}
+.f{font-size:23px;color:#6d6457;margin-top:8px;line-height:1.35}
+.warn{background:#fbe9e5;border-color:#c4473a}
+.warn h2{color:#c4473a}
+.src{font-size:18px;color:#7d7466;margin:6px 0 0}
+.cta{position:absolute;left:70px;right:70px;bottom:50px;background:#c4473a;color:#fff;border-radius:22px;padding:26px 34px;font-size:28px}
+.cta b{font-size:34px}

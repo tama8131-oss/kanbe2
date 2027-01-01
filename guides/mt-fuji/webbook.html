@@ -1,0 +1,318 @@
+<title>Mt. Fuji Guide Book</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="read/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Shippori+Mincho:wght@600;800&display=swap">
+<style>
+/* Layout: one-screen reader. A language picker over the cover photo, then one page at a time,
+   fitted to the screen, with the page counter counting only the chosen language. */
+:root {
+  --ground: #e7e2d9;      /* behind the page */
+  --bar: #f6f2ea;         /* top and bottom bars */
+  --ink: #23211d;
+  --muted: #7c7366;
+  --accent: #c4473a;      /* vermilion, as in the book */
+  --line: #d9d1c4;
+  --shadow: rgba(35, 33, 29, .22);
+  --display: "Shippori Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+  --italic: "Cormorant Garamond", Georgia, serif;
+  --body: -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --ground: #15171b; --bar: #1e2126; --ink: #ece7de; --muted: #a59d90; --accent: #e0705f; --line: #33363c; --shadow: rgba(0,0,0,.55); color-scheme: dark; }
+}
+:root[data-theme="dark"] { --ground: #15171b; --bar: #1e2126; --ink: #ece7de; --muted: #a59d90; --accent: #e0705f; --line: #33363c; --shadow: rgba(0,0,0,.55); color-scheme: dark; }
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body { background: var(--ground); color: var(--ink); font-family: var(--body); overflow: hidden; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- language picker ---------- */
+#pick { position: fixed; inset: 0; overflow-y: auto; color: #fff; }
+#pick .bg { position: fixed; inset: 0; background-size: cover; background-position: center; }
+#pick .bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,14,24,.35), rgba(10,14,24,.78) 55%, rgba(10,14,24,.92)); }
+#pick .in { position: relative; max-width: 520px; margin: 0 auto; padding-block: calc(28px + env(safe-area-inset-top, 0px)) calc(28px + env(safe-area-inset-bottom, 0px));
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 10px; }
+#pick .eb { font-family: var(--italic); font-style: italic; font-weight: 600; color: #f0b3a8; font-size: 15px; margin: 18vh 0 0; }
+#pick h1 { font-family: var(--display); font-weight: 800; font-size: clamp(26px, 7vw, 34px); line-height: 1.25; margin: 0; text-wrap: balance; letter-spacing: .02em; }
+#pick .sub { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.78); margin: 0 0 8px; }
+.lang { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; padding: 13px 16px; border-radius: 12px;
+  background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(6px); }
+.lang:hover { background: rgba(255,255,255,.18); }
+.lang .fl { font-size: 20px; min-width: 64px; letter-spacing: 1px; }
+.lang .nm { flex: 1; font-family: var(--display); font-weight: 800; font-size: 19px; }
+.lang .go { font-size: 12px; color: #f0b3a8; white-space: nowrap; }
+
+/* ---------- reader ---------- */
+#read { position: fixed; inset: 0; display: flex; flex-direction: column; }
+.bar { background: var(--bar); display: flex; align-items: center; gap: 8px; border-color: var(--line); border-style: solid; border-width: 0;
+  padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px)); }
+.top { padding-top: calc(8px + env(safe-area-inset-top, 0px)); padding-bottom: 8px; border-bottom-width: 1px; }
+.bottom { padding-top: 8px; padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px)); border-top-width: 1px; }
+.tbtn { display: inline-flex; align-items: center; gap: 6px; background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; font-size: 13px; min-height: 36px; }
+.tbtn .fl { font-size: 15px; }
+.count { margin-left: auto; font-family: var(--display); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.count small { color: var(--muted); font-size: 12px; margin: 0 2px; }
+.nav { flex: none; width: 46px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: transparent; font-size: 20px; line-height: 1; }
+.nav:disabled { opacity: .3; cursor: default; }
+.track { flex: 1; min-width: 0; height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.track i { display: block; height: 100%; background: var(--accent); width: 0; transition: width .2s ease; }
+#stage { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px; overflow: hidden; touch-action: none; }
+.sheet { position: relative; box-shadow: 0 6px 24px var(--shadow); background: #f6f2ea; transform-origin: 0 0; will-change: transform; }
+.sheet img { display: block; width: 100%; height: 100%; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+.sheet a { position: absolute; display: block; border-radius: 4px; }
+.sheet a:hover { background: rgba(196,71,58,.12); }
+@media (prefers-reduced-motion: no-preference) { .sheet.turn { animation: turn .22s ease; } }
+@keyframes turn { from { opacity: .35; } to { opacity: 1; } }
+/* phone reading view: the book's pages reflowed to the screen (read/*.html, built by webread.py) */
+#readview { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--ground); }
+#readview .read { box-shadow: 0 0 18px var(--shadow); }
+.mode { font-size: 12px; }
+/* a short hint on how to zoom, in the reader's language, shown when a language opens */
+.hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); background: rgba(31,42,68,.88); color: #fff; font-size: 13px;
+  padding: 8px 14px; border-radius: 999px; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .4s ease; }
+.hint.on { opacity: 1; }
+</style>
+
+<section id="pick" aria-label="Choose your language">
+  <div class="bg" id="pickbg"></div>
+  <div class="in">
+    <p class="eb">Mt. Fuji Day Trip from Tokyo · 2026</p>
+    <h1>Choose your language</h1>
+    <p class="sub">언어를 선택하세요 · 選擇語言 · 选择语言 · เลือกภาษา · Chọn ngôn ngữ · Pilih bahasa · 言語を選んでください</p>
+    <div id="langs" style="display:flex;flex-direction:column;gap:10px"></div>
+  </div>
+</section>
+
+<section id="read" hidden aria-label="Guide book">
+  <div class="bar top">
+    <button class="tbtn" id="back" aria-label="Change language"><span class="fl" id="curflag"></span><span id="curname"></span></button>
+    <button class="tbtn" id="toc" aria-label="Contents">☰</button>
+    <button class="tbtn mode" id="mode"></button>
+    <div class="count" id="count" aria-live="polite"><span id="pn">1</span><small>/</small><span id="pt">35</span></div>
+  </div>
+  <div id="stage"><div class="sheet" id="sheet"><img id="pic" alt=""><div id="hot"></div></div><div class="hint" id="hint"></div></div>
+  <div id="readview" hidden></div>
+  <div class="bar bottom" id="pagebar">
+    <button class="nav" id="prev" aria-label="Previous page">‹</button>
+    <div class="track"><i id="prog"></i></div>
+    <button class="nav" id="next" aria-label="Next page">›</button>
+  </div>
+</section>
+
+
+
+<script>
+const BOOK = /*DATA*/null;
+const RATIO = 148 / 210;
+const $ = id => document.getElementById(id);
+let lang = null, page = 0;
+
+function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+// language picker
+$('pickbg').style.backgroundImage = `url(${BOOK.cover})`;
+for (const L of BOOK.langs) {
+  const b = document.createElement('button');
+  b.className = 'lang';
+  b.innerHTML = `<span class="fl">${L.flags}</span><span class="nm">${L.name}</span><span class="go">${L.go}</span>`;
+  b.onclick = () => { location.hash = L.code; };
+  $('langs').appendChild(b);
+}
+
+function fit() {
+  const st = $('stage'), w = st.clientWidth - 24, h = st.clientHeight - 24;
+  let pw = Math.min(w, h * RATIO);
+  $('sheet').style.width = pw + 'px';
+  $('sheet').style.height = (pw / RATIO) + 'px';
+}
+
+// tappable areas from the PDF (contents rows, QR codes, booking links) laid over a page picture
+function links(box, list) {
+  box.innerHTML = '';
+  for (const l of list) {
+    const a = document.createElement('a');
+    a.style.left = l.b[0] * 100 + '%'; a.style.top = l.b[1] * 100 + '%';
+    a.style.width = l.b[2] * 100 + '%'; a.style.height = l.b[3] * 100 + '%';
+    if (l.u) { a.href = l.u; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', l.u); }
+    else { a.href = '#' + lang.code; a.setAttribute('aria-label', 'Page ' + (l.p + 1)); a.onclick = e => { e.preventDefault(); show(l.p, l.p > page ? 1 : -1); }; }
+    box.appendChild(a);
+  }
+}
+
+function show(n, dir) {
+  const P = lang.pages;
+  page = Math.max(0, Math.min(P.length - 1, n));
+  const sheet = $('sheet');
+  resetZoom(false);
+  sheet.classList.remove('turn'); void sheet.offsetWidth;
+  if (dir !== undefined) sheet.classList.add('turn');
+  $('pic').src = P[page].i;
+  $('pic').alt = `${lang.name} ${page + 1}/${P.length}`;
+  links($('hot'), P[page].l);
+  $('pn').textContent = page + 1; $('pt').textContent = P.length;
+  $('prog').style.width = ((page + 1) / P.length * 100) + '%';
+  $('prev').disabled = page === 0; $('next').disabled = page === P.length - 1;
+  store('fuji-page-' + lang.code, page);
+  for (const k of [page + 1, page + 2, page - 1]) if (P[k]) { const im = new Image(); im.src = P[k].i; }
+}
+
+function route() {
+  const code = location.hash.slice(1);
+  const L = BOOK.langs.find(x => x.code === code);
+  if (!L) { lang = null; $('read').hidden = true; $('pick').hidden = false; document.title = 'Mt. Fuji Guide Book'; return; }
+  lang = L;
+  $('pick').hidden = true; $('read').hidden = false;
+  $('curflag').textContent = L.flags.split(' ')[0]; $('curname').textContent = L.name;
+  fit();
+  show(+(store('fuji-page-' + L.code) || 0));
+  applyMode();
+}
+
+$('back').onclick = () => { location.hash = ''; };
+$('toc').onclick = () => {   // page 2 of every language is the welcome page with the contents
+  if (mode === 'read') { const el = $('readview').querySelector('#' + lang.code + '-p2'); if (el) el.scrollIntoView(); }
+  else show(1, -1);
+};
+$('prev').onclick = () => show(page - 1, -1);
+$('next').onclick = () => show(page + 1, 1);
+addEventListener('keydown', e => {
+  if (!lang) return;
+  if (e.key === 'ArrowRight') show(page + 1, 1);
+  if (e.key === 'ArrowLeft') show(page - 1, -1);
+});
+// ---- zoom with the fingers, like any photo on a phone:
+// two fingers to zoom in and out, one finger to move around while zoomed, double-tap to zoom in / back.
+// At normal size a sideways swipe turns the page. Ctrl + mouse wheel (or a trackpad pinch) works on a computer.
+let S = 1, TX = 0, TY = 0;
+const MAXS = 4, pts = new Map();
+let g = null, moved = false, lastTap = 0;
+function box() {  // the page's normal position inside the stage, and the stage size
+  const sh = $('sheet'), st = $('stage');
+  return { bx: sh.offsetLeft, by: sh.offsetTop, w: sh.offsetWidth, h: sh.offsetHeight, sw: st.clientWidth, sh: st.clientHeight };
+}
+function clampView() {
+  if (S <= 1.01) { S = 1; TX = 0; TY = 0; return; }
+  const b = box(), W = b.w * S, H = b.h * S;
+  TX = W <= b.sw ? (b.sw - W) / 2 - b.bx : Math.min(-b.bx, Math.max(b.sw - W - b.bx, TX));
+  TY = H <= b.sh ? (b.sh - H) / 2 - b.by : Math.min(-b.by, Math.max(b.sh - H - b.by, TY));
+}
+function paint(anim) {
+  const sh = $('sheet');
+  sh.style.transition = anim ? 'transform .22s ease' : 'none';
+  sh.style.transform = S === 1 ? '' : `translate(${TX}px, ${TY}px) scale(${S})`;
+}
+function zoomTo(px, py, ns, anim) {  // keep the point under (px, py) in place while the size changes
+  const b = box();
+  const cx = (px - b.bx - TX) / S, cy = (py - b.by - TY) / S;
+  S = Math.max(1, Math.min(MAXS, ns));
+  TX = px - b.bx - cx * S; TY = py - b.by - cy * S;
+  clampView(); paint(anim);
+}
+function resetZoom(anim) { S = 1; TX = 0; TY = 0; paint(anim); }
+function local(e) { const r = $('stage').getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+function two() { const [a, b] = [...pts.values()]; return { d: Math.hypot(a.x - b.x, a.y - b.y), x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; }
+function startPan(p) { g = { t: 'pan', x0: p.x, y0: p.y, tx: TX, ty: TY }; }
+
+const stage = $('stage');
+stage.addEventListener('pointerdown', e => {
+  const p = local(e); pts.set(e.pointerId, p);
+  if (pts.size === 1) { moved = false; startPan(p); }
+  if (pts.size === 2) {
+    const m = two(), b = box();
+    g = { t: 'pinch', d0: m.d, s0: S, cx: (m.x - b.bx - TX) / S, cy: (m.y - b.by - TY) / S };
+    moved = true;
+  }
+});
+stage.addEventListener('pointermove', e => {
+  if (!pts.has(e.pointerId) || !g) return;
+  const p = local(e); pts.set(e.pointerId, p);
+  if (g.t === 'pinch' && pts.size === 2) {
+    const m = two(), b = box();
+    S = Math.max(1, Math.min(MAXS, g.s0 * m.d / g.d0));
+    TX = m.x - b.bx - g.cx * S; TY = m.y - b.by - g.cy * S;
+    clampView(); paint(false);
+  } else if (g.t === 'pan') {
+    const dx = p.x - g.x0, dy = p.y - g.y0;
+    if (Math.abs(dx) > 8 || Math.abs(dy) > 8) moved = true;
+    if (S > 1) { TX = g.tx + dx; TY = g.ty + dy; clampView(); paint(false); }
+  }
+});
+function lift(e) {
+  if (!pts.has(e.pointerId)) return;
+  const p = local(e); pts.delete(e.pointerId);
+  if (g && g.t === 'pinch') {
+    if (S < 1.05) resetZoom(true); else { clampView(); paint(true); }
+    if (pts.size === 1) startPan([...pts.values()][0]); else g = null;
+    return;
+  }
+  if (!g || pts.size) return;
+  const dx = p.x - g.x0, dy = p.y - g.y0; g = null;
+  if (S === 1 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) { show(page + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); return; }
+  if (!moved && !e.target.closest('a')) {
+    const now = Date.now();
+    if (now - lastTap < 320) { lastTap = 0; if (S > 1) resetZoom(true); else zoomTo(p.x, p.y, 2.5, true); }
+    else lastTap = now;
+  }
+}
+stage.addEventListener('pointerup', lift);
+stage.addEventListener('pointercancel', lift);
+// after moving or zooming, don't let the finger lift count as a tap on a link
+stage.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+stage.addEventListener('wheel', e => {
+  if (!lang) return;
+  if (e.ctrlKey) { e.preventDefault(); const p = local(e); zoomTo(p.x, p.y, S * Math.exp(-e.deltaY * 0.01), false); }
+  else if (S > 1) { e.preventDefault(); TX -= e.deltaX; TY -= e.deltaY; clampView(); paint(false); }
+}, { passive: false });
+
+const HINTS = { ko: '두 손가락으로 확대 · 두 번 탭해도 확대', 'zh-hant': '雙指放大・點兩下也能放大', 'zh-hans': '双指放大・双击也能放大',
+  en: 'Pinch to zoom · or double-tap', th: 'ใช้สองนิ้วซูม · หรือแตะสองครั้ง', vi: 'Dùng hai ngón để phóng to · hoặc chạm hai lần',
+  ms: 'Cubit untuk zum · atau ketik dua kali', ja: '2本指で拡大・ダブルタップでも拡大' };
+let hintTimer = null;
+function showHint(code) {
+  const h = $('hint'); h.textContent = '🤏 ' + (HINTS[code] || HINTS.en);
+  h.classList.add('on'); clearTimeout(hintTimer); hintTimer = setTimeout(() => h.classList.remove('on'), 3500);
+}
+// ---- two ways to read: the phone view (default, text reflows to the screen) and the page view (the printed pages)
+const VIEW = { ja: ['📖 ページで見る', '📱 スマホで読む'], en: ['📖 Page view', '📱 Phone view'], ko: ['📖 페이지로 보기', '📱 휴대폰으로 읽기'],
+  'zh-hant': ['📖 頁面檢視', '📱 手機閱讀'], 'zh-hans': ['📖 页面查看', '📱 手机阅读'], th: ['📖 ดูแบบหน้า', '📱 อ่านบนมือถือ'],
+  vi: ['📖 Xem theo trang', '📱 Đọc trên điện thoại'], ms: ['📖 Paparan halaman', '📱 Baca di telefon'] };
+let mode = store('fuji-mode') || 'read';
+const readCache = {};
+function sizeRead() {
+  const rv = $('readview'), r = rv.querySelector('.read');
+  if (!r) return;
+  const cw = rv.clientWidth;
+  const z = cw < 700 ? Math.max(1.35, Math.min(1.7, cw / 250)) : 1.3;   // about 15px text on a phone
+  r.style.zoom = z; r.style.width = (Math.min(cw, 760) / z) + 'px';
+}
+async function loadRead(code) {
+  const rv = $('readview');
+  if (rv.dataset.lang === code) return;
+  if (!readCache[code]) readCache[code] = await (await fetch('read/' + code + '.html')).text();
+  rv.innerHTML = '<div class="read">' + readCache[code] + '</div>';
+  rv.dataset.lang = code; sizeRead(); rv.scrollTop = 0;
+}
+function applyMode() {
+  const read = mode === 'read';
+  $('readview').hidden = !read; $('stage').hidden = read; $('pagebar').hidden = read; $('count').hidden = read;
+  $('mode').textContent = (VIEW[lang.code] || VIEW.en)[read ? 0 : 1];
+  if (read) loadRead(lang.code); else { fit(); showHint(lang.code); }
+}
+$('mode').onclick = () => { mode = mode === 'read' ? 'page' : 'read'; store('fuji-mode', mode); applyMode(); };
+$('readview').addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (a) { e.preventDefault(); const el = $('readview').querySelector('#' + CSS.escape(a.getAttribute('href').slice(1))); if (el) el.scrollIntoView({ behavior: 'smooth' }); return; }
+  const qa = e.target.closest('.qa'), qr = e.target.closest('.qreset');
+  if (qa || qr) {
+    const box = (qa || qr).closest('.qbox');
+    box.querySelectorAll('.qs').forEach(x => { x.hidden = true; });
+    box.querySelector('[data-step="' + (qa ? qa.dataset.go : 'q1') + '"]').hidden = false;
+    box.querySelector('.qreset').hidden = !qa;
+  }
+});
+addEventListener('resize', () => { if (lang) { fit(); resetZoom(false); sizeRead(); } });
+addEventListener('hashchange', route);
+route();
+</script>

@@ -1,0 +1,971 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<title>初めての人でも安心！山梨/富士山周辺のガイドマップ完全版（11月最新版）</title><style>
+@page { size: A5; margin: 14mm 12mm 16mm 12mm; background: #f7f3ec;
+  @bottom-left { content: "MT. FUJI GUIDE  ·  NOVEMBER 2026"; font-family: "Noto Serif CJK JP", serif; font-size: 6.5pt; letter-spacing: .22em; color: #9a8f80; }
+  @bottom-right { content: counter(page, decimal-leading-zero); font-family: "Noto Serif CJK JP", serif; font-size: 7pt; color: #9a8f80; } }
+@page cover { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+:root { --ink:#26231f; --muted:#7d7466; --red:#c0392b; --navy:#2c3e5c; --line:#e3dccf; --card:#fffdf8; --soft:#f1ebe0; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Noto Sans CJK JP", "Noto Sans", sans-serif; color: var(--ink); font-size: 8.8pt; line-height: 1.5; margin: 0; }
+h1, h2, h3, .serif { font-family: "Noto Serif CJK JP", serif; }
+a { color: var(--navy); text-decoration: none; border-bottom: 1px dotted var(--navy); }
+
+/* cover */
+.coverslot { page: cover; break-before: page; break-after: page; height: 20px; }
+body > .coverslot:first-child, section > .coverslot:first-child { break-before: auto; }
+.cmark { font-size: 3px; color: #f7f3ec; }
+.cover { page: cover; width: 148mm; height: 210mm; position: relative; overflow: hidden; page-break-before: always; page-break-after: always; color: #fff; }
+body > .cover:first-child { page-break-before: auto; }
+.cover .langs { position: absolute; left: 10mm; right: 10mm; top: 26mm; font-size: 8pt; letter-spacing: .04em; text-shadow: 0 1px 4px rgba(0,0,0,.4); }
+section.L-zh-hans { font-family: "Noto Sans CJK SC", sans-serif; }
+section.L-zh-hans h1, section.L-zh-hans h2, section.L-zh-hans h3, section.L-zh-hans .serif { font-family: "Noto Serif CJK SC", serif; }
+section.L-zh-hant { font-family: "Noto Sans CJK TC", sans-serif; }
+section.L-zh-hant h1, section.L-zh-hant h2, section.L-zh-hant h3, section.L-zh-hant .serif { font-family: "Noto Serif CJK TC", serif; }
+section.L-th { font-family: "Noto Sans Thai", "Noto Sans", sans-serif; }
+section.L-th h1, section.L-th h2, section.L-th h3, section.L-th .serif { font-family: "Noto Serif Thai", "Noto Serif", serif; }
+section.L-vi h1, section.L-vi h2, section.L-vi h3, section.L-vi .serif, section.L-ms h1, section.L-ms h2, section.L-ms h3 { font-family: "Noto Serif", serif; }
+section.L-ms { font-size: 8.6pt; }
+section.L-ko { font-family: "Noto Sans CJK KR", sans-serif; }
+section.L-ko h1, section.L-ko h2, section.L-ko h3, section.L-ko .serif { font-family: "Noto Serif CJK KR", serif; }
+.picker { page-break-before: always; page-break-after: always; }
+.picker h2 { font-size: 18pt; margin: 4mm 0 1mm; }
+.picker .sub { color: var(--muted); font-size: 8.5pt; margin-bottom: 6mm; }
+.picker a.lang { display: flex; align-items: center; gap: 10px; border: 1.5px solid var(--line); background: var(--card); border-radius: 14px;
+  padding: 8px 12px; margin: 0 0 6px; color: var(--ink); text-decoration: none; }
+.picker .flag { font-size: 12.5pt; line-height: 1; font-family: "Noto Color Emoji"; width: 150px; flex: none; text-align: center; letter-spacing: 0; white-space: nowrap; }
+.picker .nm { font-size: 13pt; font-weight: 700; flex: 1; }
+.picker .go { color: var(--red); font-weight: 700; font-size: 9pt; }
+a.change { display: inline-block; margin-top: 4px; font-size: 8pt; }
+.cover svg.bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cover .top { position: absolute; top: 10mm; left: 10mm; right: 10mm; display: flex; justify-content: space-between;
+  font-family: "Noto Serif CJK JP", serif; font-size: 7pt; letter-spacing: .3em; color: #fff; }
+.cover .tag { position: absolute; top: 17mm; left: 10mm; background: rgba(38,35,31,.55); padding: 2px 7px; font-size: 6.5pt; letter-spacing: .05em; }
+.cover .titles { position: absolute; left: 10mm; right: 10mm; bottom: 31mm; }
+.cover .big { font-family: "Noto Serif CJK JP", serif; font-size: 22pt; line-height: 1; font-weight: 300; letter-spacing: .06em; text-shadow: 0 2px 8px rgba(0,0,0,.35); margin-bottom: 2mm; }
+.cover .kicker { font-weight: 800; font-size: 15pt; line-height: 1.25; text-shadow: 0 1px 6px rgba(0,0,0,.55); }
+.cover h1 { font-size: 20pt; line-height: 1.28; margin: 1.5mm 0 2.5mm; text-shadow: 0 1px 8px rgba(0,0,0,.55); }
+.cover .ed { display: inline-block; background: var(--red); color: #fff; font-weight: 700; font-size: 10pt; padding: 3px 10px; border-radius: 2px; letter-spacing: .04em; }
+.cover .stats { position: absolute; left: 10mm; right: 10mm; bottom: 10mm; display: grid; grid-template-columns: 1fr 1fr 1fr 1.6fr;
+  border-top: 1px solid rgba(255,255,255,.7); padding-top: 3mm; }
+.cover .stats b { display: block; font-family: "Noto Serif CJK JP", serif; font-size: 14pt; font-weight: 400; }
+.cover .stats span { font-size: 6.5pt; letter-spacing: .03em; }
+
+/* photos */
+img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.shade { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,.30), rgba(0,0,0,0) 32%, rgba(0,0,0,.05) 55%, rgba(0,0,0,.62)); }
+.place { position: relative; height: 36mm; border-radius: 10px; overflow: hidden; margin: 14px 0 8px; color: #fff; break-inside: avoid; break-after: avoid; }
+.place.course { height: 25mm; }
+.place.small { height: 22mm; }
+.place .ph { position: absolute; inset: 0; display: flex; gap: 2px; }
+.place .ph img { flex: 1; min-width: 0; height: 100%; object-fit: cover; }
+.place .pn { position: absolute; left: 9px; bottom: 5px; font-family: "Noto Serif CJK JP", serif; font-size: 30pt; line-height: 1; font-weight: 300; }
+.place h3 { position: absolute; left: 9px; right: 9px; bottom: 7px; margin: 0; color: #fff; font-size: 13pt; line-height: 1.25; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.place .pn + h3 { left: 52px; }
+.place h3::after { background: #fff; }
+.place a.nav { position: absolute; right: 7px; top: 7px; background: #fff; border-radius: 6px; padding: 3px 3px 1px; border: 0; text-align: center; line-height: 1; }
+.place a.nav img { width: 15mm; height: 15mm; display: block; }
+.place a.nav span { font-size: 5.5pt; font-weight: 700; letter-spacing: .15em; color: var(--red); }
+.credits { page-break-before: always; }
+.credits table { font-size: 7.6pt; }
+.credits td { padding: 3px 6px; }
+
+/* chapter opener */
+.opener { page-break-before: always; margin: -14mm -12mm 6mm -12mm; height: 48mm; position: relative; overflow: hidden; color: #fff; }
+.opener.first { page-break-before: auto; }
+.opener .ph { position: absolute; inset: 0; display: flex; gap: 2px; }
+.opener .ph img { flex: 1; min-width: 0; height: 100%; object-fit: cover; }
+.opener .lbl { position: absolute; left: 12mm; bottom: 19mm; font-family: "Noto Serif CJK JP", serif; font-size: 7pt; letter-spacing: .35em; }
+.opener .num { position: absolute; left: 11mm; bottom: 8mm; font-family: "Noto Serif CJK JP", serif; font-size: 34pt; line-height: 1; font-weight: 300; }
+.opener h2 { position: absolute; left: 36mm; bottom: 8mm; right: 10mm; margin: 0; font-size: 17pt; line-height: 1.2; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
+.opener.nonum h2 { left: 12mm; }
+.eyebrow { font-family: "Noto Serif CJK JP", serif; font-style: italic; color: var(--red); font-size: 8.5pt; margin: 0; }
+h3 { font-size: 12.5pt; color: var(--ink); margin: 15px 0 6px; page-break-after: avoid; }
+h3::after { content: ""; display: block; width: 18px; height: 2px; background: var(--red); margin-top: 4px; }
+h3.newpage { page-break-before: always; margin-top: 0; }
+.keepnext { break-inside: avoid; }
+p { margin: 5px 0; }
+ul, ol { margin: 5px 0; padding-left: 16px; }
+li { margin: 2px 0; }
+li::marker { color: var(--red); }
+strong { color: #111; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 8px 0 10px; font-size: 8.4pt; background: var(--card);
+  border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+tr { break-inside: avoid; }
+table.keep { break-inside: avoid; }
+table.ess { font-size: 7.7pt; line-height: 1.35; }
+table.ess td { padding: 3px 6px; }
+thead { display: table-header-group; }
+th { background: var(--ink); color: #fff; text-align: left; padding: 5px 7px; font-weight: 600; font-size: 7.8pt; letter-spacing: .02em; }
+td { border-bottom: 1px solid var(--line); padding: 5px 7px; vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+hr { display: none; }
+.src { color: var(--muted); font-size: 7.2pt; }
+.foot { color: var(--muted); font-size: 7.5pt; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; margin: 8px 0; }
+.alert { background: #f6dcd6; border-radius: 10px; padding: 8px 10px; margin: 8px 0; font-size: 8.4pt; }
+.toc ol { padding-left: 0; list-style: none; counter-reset: c; margin: 0; }
+.toc ol { columns: 2; column-gap: 12px; }
+.toc li { counter-increment: c; display: flex; gap: 8px; align-items: baseline; border-bottom: 1px solid var(--line); padding: 3px 0; margin: 0; font-size: 8.2pt; break-inside: avoid; }
+.toc li::before { content: counter(c); font-family: "Noto Serif CJK JP", serif; color: var(--red); font-size: 13pt; width: 16px; }
+.note { page-break-after: always; }
+
+/* course finder */
+.finder { font-size: 8.2pt; display: grid; grid-template-columns: 1fr 22px 1fr; gap: 0 0; align-items: stretch; margin-top: 6px; }
+.q { background: var(--ink); color: #fff; border-radius: 10px; padding: 6px 9px; font-size: 8.2pt; line-height: 1.4; }
+.q b { display: block; font-family: "Noto Serif CJK JP", serif; font-size: 7pt; letter-spacing: .2em; color: #e8b3aa; }
+.arrow { display: flex; align-items: center; justify-content: center; color: var(--red); font-weight: 700; font-size: 7pt; writing-mode: vertical-rl; }
+.res { border-radius: 10px; padding: 6px 9px; font-size: 7.9pt; line-height: 1.4; border: 1.5px solid var(--red); background: var(--card); }
+.res .t { font-family: "Noto Serif CJK JP", serif; font-weight: 700; font-size: 10pt; color: var(--red); }
+.down { grid-column: 1; text-align: center; color: var(--muted); font-size: 7pt; padding: 1px 0; font-weight: 700; }
+.gap { grid-column: 2 / 4; }
+.tips { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+.tips .card { margin: 0; font-size: 7.6pt; padding: 5px 8px; line-height: 1.4; }
+
+/* QR pages */
+.qrgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.qr { display: flex; gap: 8px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 6px 8px; break-inside: avoid; }
+.qr img { width: 17mm; height: 17mm; flex: none; }
+.qr .n { font-weight: 700; font-size: 8.4pt; line-height: 1.3; }
+.qr .d { font-size: 7.2pt; color: var(--muted); line-height: 1.35; }
+.qr .u { font-size: 6.4pt; color: var(--navy); word-break: break-all; line-height: 1.25; margin-top: 2px; }
+.check { background: #fff3c4; border: 1px solid #e0c34a; border-radius: 8px; padding: 6px 8px; font-size: 8pt; margin: 6px 0; }
+
+.chart { page-break-before: always; page-break-after: always; }
+.chead { display: flex; gap: 10px; align-items: flex-end; margin-bottom: 3mm; }
+.chead .start { font-family: "Noto Serif", serif; font-style: italic; font-weight: 700; color: var(--red); font-size: 20pt; transform: rotate(-8deg); }
+.chead h2 { margin: 0; font-size: 15pt; line-height: 1.2; }
+.chead .lead { margin: 1px 0 0; font-size: 7.4pt; color: var(--muted); line-height: 1.35; }
+.cwrap { position: relative; width: 124mm; }
+.cwrap .cl { position: absolute; left: 0; top: 0; }
+.cq { position: absolute; display: flex; align-items: center; gap: 4px; background: #fff; border: 1px solid #b7bfd0; border-radius: 6mm;
+  padding: 0 8px; font-size: 7.4pt; line-height: 1.2; box-shadow: 0 1px 2px rgba(44,62,92,.18); }
+.cq .ck { color: var(--red); font-size: 9pt; font-weight: 700; flex: none; }
+.cc { position: absolute; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; text-align: center;
+  font-size: 7pt; line-height: 1.15; font-weight: 700; padding: 0 3px 0 9px; }
+.cc i { position: absolute; left: -2px; top: -2.5mm; background: #fff; color: var(--navy); border: 1px solid var(--navy);
+  font-style: italic; font-family: "Noto Serif", serif; font-size: 6.5pt; padding: 0 3px; line-height: 1.3; }
+.cr { position: absolute; background: #fff; border: 1px solid #b7bfd0; box-shadow: 0 1.5px 3px rgba(44,62,92,.2); overflow: hidden; }
+.cr img { display: block; width: 100%; object-fit: cover; }
+.cr .cb { padding: 3px 5px; line-height: 1.22; }
+.cr b { display: block; font-size: 5.8pt; letter-spacing: .1em; color: var(--red); }
+.cr strong { display: block; font-family: "Noto Serif CJK JP", serif; font-size: 8.2pt; color: var(--navy); }
+.cr span { display: block; font-size: 6.4pt; color: var(--ink); margin-top: 1px; }
+.cr em { display: block; font-style: normal; font-weight: 700; font-size: 6.2pt; color: var(--red); margin-top: 2px; }
+.ctips { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 8px; margin-top: 3mm; font-size: 6.6pt; line-height: 1.3; color: var(--ink); }
+.ctips div { border-left: 2px solid var(--red); padding-left: 5px; }
+</style></head>
+<body><section class="L-ja" lang="ja"><section class="coverslot" id="lang-ja"><span class="cmark">COVERSLOT</span></section><section class="note"><p class="eyebrow">Welcome</p>
+<h3 style="font-size:16pt;margin-top:2px">はじめに</h3>
+<p>このガイドの料金・時刻表・営業時間はすべて、<strong>2026年11月</strong>に公式サイトか、運営している会社への電話で確かめたものです。それ以外の情報を使ったところは、そう書いています。</p><div class="alert">日本の料金や時刻は変わることがあります（特に時刻表が変わる春）。<strong>出かける前に公式サイトを見てください</strong>（「予約とナビ」のQRコードから開けます）。特に電車・バス・営業日。</div>
+<h3>作った人より</h3><p>富士山への行き方の情報は、たくさんの日本語のサイトにバラバラに載っていて、ネットのかんたんな答えは古かったり、まちがっていたりすることがよくあります。それでこのガイドを作りました。文章はAIの力を借りて書きましたが、料金・時刻表・営業時間はすべて、2026年11月に私自身が公式サイトで確かめ、鉄道やバスの会社、美術館、温泉、観光案内所に電話で確認しました。みなさんの時間の節約になって、富士山を楽しんでもらえたらうれしいです。<strong>― たま</strong></p>
+<div class="toc"><h3>目次</h3><ol><li>出かける前に知っておくこと</li><li>あなたに合うコース診断</li><li>出かける前に</li><li>東京からの行き方</li><li>行く価値のある8か所</li><li>そのまま使えるモデルコース</li><li>ご当地グルメ</li><li>知っておくと便利なこと（持ち物チェックリスト付き）</li><li>予約とナビ（QRコード）</li><li>乗り換え案内図</li></ol></div>
+<p class="foot">このガイドは個人が作った旅行ガイドで、出てくる会社や施設とは関係ありません。</p></section><div class="opener nonum"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/motosu.jpg"></div><div class="shade"></div><div class="lbl">ESSENTIALS</div><h2>出かける前に知っておくこと</h2></div>
+<p>旅行者がよくつまずくポイントで、ネットのかんたんな答えではまちがえていたり、抜けていたりすることが多いものです。どれも2026年11月に、運営している会社などに直接確かめました。くわしくは右の章を見てください。</p>
+<table class="ess">
+<thead>
+<tr>
+<th></th>
+<th>知っておくこと</th>
+<th>章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>富士回遊は1〜3号車だけに乗る。</strong> ほかの車両は別の場所へ行く。</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>JRパスで乗れるのは新宿〜大月だけ。</strong> 大月〜河口湖は1,770円（運賃＋特急料金）が別にかかる。この区間のこどもの特急料金は400円。</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>高速バスに乗り遅れたら切符は無効。</strong> 次のバスにも乗れず、払い戻しもなし。出発前に変更かキャンセルを。</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>周遊バスに大きなスーツケースは持ちこめない。</strong> 河口湖駅の改札を出てすぐのコインロッカー（700〜1,200円）へ。</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>レッドラインだけなら1日券は買わない。</strong> 普通に払う方が安い。グリーンかブルーに乗るなら買う。</td>
+<td>2</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>五重塔は下吉田駅から歩いて約25分。</strong> 398段の階段を含む。</td>
+<td>3</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>忍野八海の池は、さわってもいいけど、お金は投げこまない。</strong></td>
+<td>3</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>本栖湖の千円札の景色は、バス停から歩いて約1時間。</strong> バスは約1時間に1本、帰りの最終は16:45。</td>
+<td>3</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>富士急ハイランドは休園日があり、観覧車は2027年1月31日まで運休。</strong></td>
+<td>3</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>夏の富士山は隠れがち。</strong> 2025年の6月、朝8時に全体が見えたのは2日だけ。</td>
+<td>1</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>タトゥー：</strong> 富士眺望の湯ゆらりはNG、ロイヤルホテル河口湖はOK。</td>
+<td>4</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>河口湖音楽と森の美術館は火曜・水曜休み。</strong></td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<section class="chart"><div class="chead"><span class="start">Start!</span><div><p class="eyebrow">COURSE FINDER</p><h2>あなたに合うコース診断</h2><p class="lead">上から質問に答えて、矢印をたどってください。あなたに合う1日がわかります。</p></div></div><div class="cwrap" style="height:152mm"><svg class="cl" viewBox="0 0 124 152" style="width:124mm;height:152mm"><defs><marker id="ah" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#2c3e5c" stroke="none"/></marker></defs><g fill="none" stroke="#2c3e5c" stroke-width=".35" stroke-dasharray="1.2 .9"><path d="M43.5 23 V34" marker-end="url(#ah)"/><path d="M84.5 23 V29 H108 V32" marker-end="url(#ah)"/><path d="M13.65 55 V70" marker-end="url(#ah)"/><path d="M72.35 55 V70" marker-end="url(#ah)"/><path d="M42.95 55 V59 H62 V100 H44 V104" marker-end="url(#ah)"/><path d="M14 91 V104" marker-end="url(#ah)"/><path d="M44 91 V104" marker-end="url(#ah)"/><path d="M80 91 V104" marker-end="url(#ah)"/><path d="M110 91 V104" marker-end="url(#ah)"/></g></svg><div class="cq" style="left:24mm;top:2mm;width:80mm;height:10mm"><span class="ck">✔</span><span>前の晩、ライブカメラ（第1章）を見ると…</span></div><div class="cc" style="left:24mm;top:14mm;width:39mm;height:9mm"><i>A.</i><span>富士山が見えそう</span></div><div class="cc" style="left:65mm;top:14mm;width:39mm;height:9mm"><i>B.</i><span>雲・雨っぽい</span></div><div class="cq" style="left:0mm;top:34mm;width:86mm;height:10mm"><span class="ck">✔</span><span>いちばんしたいのは…</span></div><div class="cc" style="left:0mm;top:46mm;width:27.3mm;height:9mm"><i>A.</i><span>有名な写真を撮る</span></div><div class="cc" style="left:29.3mm;top:46mm;width:27.3mm;height:9mm"><i>B.</i><span>のんびり景色とごはん</span></div><div class="cc" style="left:58.7mm;top:46mm;width:27.3mm;height:9mm"><i>C.</i><span>特別な富士山を見る</span></div><div class="cq" style="left:0mm;top:70mm;width:58mm;height:10mm"><span class="ck">✔</span><span>新宿7:30発の富士回遊に…</span></div><div class="cc" style="left:0mm;top:82mm;width:28mm;height:9mm"><i>A.</i><span>乗れる</span></div><div class="cc" style="left:30mm;top:82mm;width:28mm;height:9mm"><i>B.</i><span>朝は苦手</span></div><div class="cq" style="left:66mm;top:70mm;width:58mm;height:10mm"><span class="ck">✔</span><span>バス停から片道約1時間歩くのは…</span></div><div class="cc" style="left:66mm;top:82mm;width:28mm;height:9mm"><i>A.</i><span>平気</span></div><div class="cc" style="left:96mm;top:82mm;width:28mm;height:9mm"><i>B.</i><span>歩きたくない</span></div><div class="cr" style="left:92mm;top:32mm;width:32mm;height:36mm"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/museum-itchiku.jpg" style="height:14mm"><div class="cb"><b>コースC</b><strong>雨の日</strong><span>美術館・ほうとう・日帰り温泉</span><em>→ 第4章</em></div></div><div class="cr" style="left:0mm;top:104mm;width:28mm;height:48mm"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/chureito.jpg" style="height:22mm"><div class="cb"><b>コースB</b><strong>写真好きの1日</strong><span>混む前の五重塔・大石公園・根場</span><em>→ 第4章</em></div></div><div class="cr" style="left:30mm;top:104mm;width:28mm;height:48mm"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/ropeway.jpg" style="height:22mm"><div class="cb"><b>コースA</b><strong>のんびり1日</strong><span>ロープウェイ・ほうとう・大石公園</span><em>→ 第4章</em></div></div><div class="cr" style="left:66mm;top:104mm;width:28mm;height:48mm"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/motosu.jpg" style="height:22mm"><div class="cb"><b>本栖湖</b><strong>千円札の景色</strong><span>バスと歩きで約3時間</span><em>→ 第3章 ⑧</em></div></div><div class="cr" style="left:96mm;top:104mm;width:28mm;height:48mm"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/fifth-station.jpg" style="height:22mm"><div class="cb"><b>五合目</b><strong>富士山の中腹へ</strong><span>直行バス約1時間。道路が開いている日だけ</span><em>→ 第3章 ⑥</em></div></div></div><div class="ctips"><div><strong>タトゥーがある？</strong> 温泉はロイヤルホテル河口湖（タトゥーOK）へ。</div><div><strong>6〜8月に行く？</strong> 富士山は隠れがち。コースCも用意しておく。</div><div><strong>JRパスを持ってる？</strong> 使えるのは新宿〜大月だけ。第2章へ。</div><div><strong>大きなスーツケース？</strong> 河口湖駅の改札を出てすぐのロッカーへ。</div></div></section><div class="opener"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/lake-dusk.jpg"></div><div class="shade"></div><div class="lbl">CHAPTER</div><div class="num">01</div><h2>出かける前に</h2></div>
+<div class="keepnext"><h3>このガイドの使い方</h3>
+<p>このガイドの目的はひとつ。東京から日帰りで富士山を見に行くときに、ややこしい乗り物や悪いタイミングで時間をムダにしないようにすることです。</p></div>
+<ul>
+<li><strong>第2章</strong>：行き方と帰り方</li>
+<li><strong>第3章</strong>：行く価値のある8か所</li>
+<li><strong>第4章</strong>：そのまま使えるモデルコース</li>
+<li><strong>第5〜6章</strong>：食べ物、マナー、1日をスムーズにする小さなコツ</li>
+</ul>
+<p>このガイドの場所はすべて、東京から一番行きやすい「富士五湖」エリア（山梨県）にあります。</p>
+<h3>富士山が隠れていたら？</h3>
+<ol>
+<li><strong>前の晩と当日の朝に、ライブカメラを見る。</strong> たとえば富士本栖湖リゾート（本栖湖の近く）は、公式サイトからYouTubeの無料ライブカメラが見られる。登録不要。「Fuji Motosuko Resort live camera」で検索。</li>
+<li><strong>日にちに余裕を持つ。</strong> 東京に何日かいるなら、富士山の日は動かせるようにして、一番晴れそうな日を選ぶ。</li>
+<li><strong>第4章の雨の日コースを使う。</strong> 食べ物・温泉・美術館もある。</li>
+</ol>
+<div class="keepnext"><h3 class="newpage">富士山はいつ見えるの？</h3>
+<p>富士山は、多くの人が思っているより雲に隠れていることが多い山なので、タイミングが大事です。静岡県の富士市が毎朝8時に富士山を観察しています。2025年の記録はこちら：</p></div>
+<table>
+<thead>
+<tr>
+<th>月</th>
+<th>全体が見えた</th>
+<th>一部が見えた</th>
+<th>見えない</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1月</td>
+<td>19日</td>
+<td>9</td>
+<td>3</td>
+</tr>
+<tr>
+<td>2月</td>
+<td><strong>22日</strong></td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3月</td>
+<td>13日</td>
+<td>7</td>
+<td>11</td>
+</tr>
+<tr>
+<td>4月</td>
+<td>9日</td>
+<td>9</td>
+<td>12</td>
+</tr>
+<tr>
+<td>5月</td>
+<td>9日</td>
+<td>10</td>
+<td>12</td>
+</tr>
+<tr>
+<td>6月</td>
+<td><strong>2日</strong></td>
+<td>9</td>
+<td>19</td>
+</tr>
+<tr>
+<td>7月</td>
+<td>5日</td>
+<td>4</td>
+<td>22</td>
+</tr>
+<tr>
+<td>8月</td>
+<td>3日</td>
+<td>8</td>
+<td>20</td>
+</tr>
+<tr>
+<td>9月</td>
+<td>6日</td>
+<td>11</td>
+<td>13</td>
+</tr>
+<tr>
+<td>10月</td>
+<td>10日</td>
+<td>8</td>
+<td>13</td>
+</tr>
+<tr>
+<td>11月</td>
+<td>19日</td>
+<td>9</td>
+<td>2</td>
+</tr>
+<tr>
+<td>12月</td>
+<td>19日</td>
+<td>7</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<p><span class="src">（富士市公式「富士山観測の記録」2025年、市役所から朝8時に観測）</span></p>
+<p><strong>まとめ：</strong> 11月〜2月は、だいたい3日に2日は富士山の全体が見えた。6月〜8月は、全体が見えたのは月に数日だけ。これは1年分の記録で、しかも静岡県側から見たものなので、富士五湖のあたりではちがうこともある。出かける前に必ずライブカメラを見ること。</p>
+<div class="opener"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/fuji-excursion.jpg"></div><div class="shade"></div><div class="lbl">CHAPTER</div><div class="num">02</div><h2>東京からの行き方</h2></div>
+<div class="keepnext"><h3>A：電車で行く</h3>
+<p>特急<strong>「富士回遊」</strong>が、<strong>新宿駅</strong>から<strong>河口湖駅</strong>まで乗り換えなしで走っています。</p></div>
+<ul>
+<li>かかる時間：約1時間54〜58分、乗り換えなし</li>
+<li>料金：大人片道4,200円（乗車券2,580円＋特急券1,620円）。下吉田駅（五重塔の最寄り）までは4,010円。<span class="src">（富士急行線・JR東日本の公式サイトで2026年11月に確認）</span></li>
+<li>停車駅：新宿→立川→八王子→大月→都留文科大学前→<strong>下吉田（五重塔）</strong>→富士山→<strong>富士急ハイランド</strong>→河口湖</li>
+<li><strong>1日4往復だけ</strong>（日によって＋1本）。自由席はなし。指定席か「座席未指定券」を買う</li>
+<li>切符は<strong>乗る日の1か月前の朝10時</strong>から発売。外国人向けの英語の予約サイト<strong>「JR-EAST Train Reservation」</strong>かえきねっとで予約。朝の便は平日でもほぼ満席のことがある</li>
+<li><strong>大事：</strong> 富士回遊は3両だけ。新宿〜大月の間は別の特急（「あずさ」か「かいじ」）とつながって走る。<strong>必ず1〜3号車に乗る</strong>こと。ちがう車両に乗ると別の場所に行ってしまう</li>
+</ul>
+<p><strong>平日の時刻表<span class="src">（2026年3月14日から・富士急行線公式）</span></strong></p>
+<table class="keep">
+<thead>
+<tr>
+<th>河口湖行き</th>
+<th>新宿発</th>
+<th>河口湖着</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>富士回遊3号</td>
+<td>7:30</td>
+<td>9:28</td>
+</tr>
+<tr>
+<td>富士回遊7号</td>
+<td>8:30</td>
+<td>10:26</td>
+</tr>
+<tr>
+<td>富士回遊11号</td>
+<td>9:30</td>
+<td>11:28</td>
+</tr>
+<tr>
+<td>富士回遊15号</td>
+<td>10:30</td>
+<td>12:24</td>
+</tr>
+</tbody>
+</table>
+<table class="keep">
+<thead>
+<tr>
+<th>東京行き</th>
+<th>河口湖発</th>
+<th>新宿着</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>富士回遊32号</td>
+<td>14:08</td>
+<td>16:08</td>
+</tr>
+<tr>
+<td>富士回遊36号</td>
+<td>14:58</td>
+<td>16:59</td>
+</tr>
+<tr>
+<td>富士回遊44号</td>
+<td>16:48</td>
+<td>18:48</td>
+</tr>
+<tr>
+<td>富士回遊48号</td>
+<td>17:41</td>
+<td>19:48</td>
+</tr>
+</tbody>
+</table>
+<p>土日は時刻がちがう。予約の前に必ず最新の時刻表を見ること。</p>
+<p><strong>JRパスの人：</strong> 全国用のジャパン・レール・パスで乗れるのは新宿〜大月だけ。大月〜河口湖（富士急行線）は別料金：運賃1,170円＋特急料金600円（こども400円）＝片道1,770円。下吉田で降りて五重塔に行くなら、運賃980円＋特急料金600円＝1,580円。<span class="src">（富士急行線の公式運賃表・料金表で2026年11月に確認）</span>こどもの運賃は半額（大月〜河口湖590円）。富士急行線はSuica・PASMOが使え、ICカードの方が少し安い（大月〜河口湖1,161円）。富士急区間の特急券は、乗る前でも車内でも同じ600円。買う時間がなければ、降りる駅で差額を払えばOK。<span class="src">（2026年11月2日 富士急コールセンターに電話で確認）</span></p>
+<p><strong>JR東京ワイドパスの人：</strong> この3日間パス（日本以外のパスポートを持つ人だけ）は<strong>富士急行線の全線</strong>に乗れるので、富士回遊は新宿から河口湖まで全部カバーされる。<strong>乗る前に</strong>JRの券売機か窓口で無料の指定席を取ること。取らない場合は空いている席にだけ座れる。富士急自社の「フジサン特急」「富士山ビュー特急」の指定席と「富士登山電車」は別料金。パスを使う間はパスポートの原本を持ち歩くこと。<span class="src">（JR東日本公式の運送条件、2026年3月現在）</span></p>
+<p><strong>満席のときの別ルート：</strong> 富士回遊が満席なら、新宿から特急「かいじ」で<strong>大月</strong>まで行き、富士急行線の電車に乗り換えて河口湖へ。約20分長くかかり、富士急区間はえきねっとでは予約できない。富士急区間は運賃1,170円＋、富士急自社の特急に乗るなら特急料金400円（大月〜河口湖）。「富士山ビュー特急」は2号車の指定席＋200円、1号車の特別車両＋900円。「フジサン特急」は1・2号車の指定席＋200円。この特急料金は富士回遊の600円とはちがうので注意。<span class="src">（富士急行線公式の料金表で2026年11月に確認）</span></p>
+<p><strong>富士山が見える側（富士急区間・大月→河口湖）：</strong> 区間によって左右が入れかわるので、「こっち側が一番」はない。</p>
+<table class="keep">
+<thead>
+<tr>
+<th>区間</th>
+<th>富士山が見える側</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大月→月江寺</td>
+<td>左側（進行方向に向かって）</td>
+</tr>
+<tr>
+<td>月江寺→富士山駅</td>
+<td>右側</td>
+</tr>
+<tr>
+<td>富士山駅→河口湖</td>
+<td>左側</td>
+</tr>
+</tbody>
+</table>
+<p>東京へ戻るときは逆。<span class="src">（富士急行線公式Q&amp;Aで2026年11月に確認）</span></p>
+<div class="place small"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/highway-bus.jpg"></div><div class="shade"></div><h3>B：高速バスで行く</h3></div>
+<p><strong>バスタ新宿</strong>から出発し、<strong>河口湖駅</strong>に着きます。</p>
+<ul>
+<li>かかる時間：河口湖駅まで約1時間45分（富士急ハイランドまで約1時間40分）。道が混むと長くなる</li>
+<li>料金：大人片道2,000〜2,200円。安い方はネット割。通常2,200円。往復割引なし。<span class="src">（ハイウェイバスドットコム公式で2026年11月に確認）</span></li>
+<li>同じバスが<strong>富士急ハイランド</strong>にも止まり（同じ料金）、その先の忍野八海・山中湖まで行く。夏は富士山五合目まで行く便もある</li>
+<li>本数：10分〜1時間に1本</li>
+<li><strong>途中休憩なし</strong>、でも<strong>車内にトイレあり</strong>。<span class="src">（富士急バス公式FAQで2026年11月に確認）</span></li>
+<li><strong>キャンセル：</strong> バスが出るまでならキャンセルできる。手数料は片道1枚110円（路線や券の種類で変わることあり）。ネットで買ったらネットで、窓口で買ったら窓口で。往復で予約した場合、片道だけのキャンセルもOK。<span class="src">（富士急バス公式FAQ）</span></li>
+<li><strong>乗り遅れたら：</strong> 高速バスは時間ぴったりに出発。出発したら切符は<strong>無効</strong>。次のバスにも乗れず、払い戻しもなし。遅れそうなら<strong>出発前に</strong>変更かキャンセルすること。<span class="src">（富士急バス公式FAQ）</span></li>
+<li><strong>荷物：</strong> スーツケースは1人1個まで、バスの床下のトランクに無料で預けられる。<span class="src">（富士急バス公式FAQ）</span></li>
+<li><strong>こども：</strong> 小学生以下は大人の半額。小学校に入る前の子は、大人1人につき1人までひざの上なら無料。席を使うならこども料金。<span class="src">（富士急バス公式FAQ）</span></li>
+<li>予約のときに窓側か通路側を選べる。女性専用席もある</li>
+<li>ネットでクレジットカード払い、またはバスタ新宿・富士急ハイランド・河口湖駅・富士山駅の窓口で買える</li>
+<li>全席指定。切符は<strong>1か月前の朝10時から</strong>発売。ネットで予約したら、表示された期限までに払わないと自動でキャンセルになる。<span class="src">（富士急バス公式FAQ）</span></li>
+<li><strong>英語の案内：</strong> 主な予約サイト（フジヤマコネクトなど）は英語・中国語・韓国語対応。河口湖駅と富士山駅のバスの窓口には英語・中国語ができるスタッフがいることもある。富士急コールセンター：0570-022956。<span class="src">（富士急バス公式FAQ）</span></li>
+</ul>
+<h3>電車とバス、どっちがいい？</h3>
+<table class="keep">
+<thead>
+<tr>
+<th></th>
+<th>電車（富士回遊）</th>
+<th>高速バス</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>時間</td>
+<td>約2時間、遅れにくい</td>
+<td>約2時間、道路の混み具合しだい</td>
+</tr>
+<tr>
+<td>値段</td>
+<td>高め</td>
+<td>安め</td>
+</tr>
+<tr>
+<td>乗り心地</td>
+<td>足元が広い、車内を歩ける</td>
+<td>シートベルトあり。途中休憩なし、トイレあり</td>
+</tr>
+<tr>
+<td>向いている人</td>
+<td>予定がつまっている人、混む日の帰り</td>
+<td>安く行きたい人、平日の旅</td>
+</tr>
+</tbody>
+</table>
+<p><strong>おすすめ：</strong> 高速バスは道が混むと遅れることがある。東京に決まった時間までに戻りたいなら、帰りは電車が安心。</p>
+<div class="keepnext"><h3>現地での移動：周遊バス</h3>
+<p>河口湖駅から、湖のまわりを回る周遊バスが出ています。</p></div>
+<table class="keep">
+<thead>
+<tr>
+<th>ライン</th>
+<th>主な停留所</th>
+<th>使える場所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>レッドライン（河口湖）</td>
+<td>ロープウェイ（「遊覧船・ロープウェイ入口」）、河口湖音楽と森の美術館、久保田一竹美術館、大石公園（「河口湖自然生活館」）</td>
+<td>第3章の②と④</td>
+</tr>
+<tr>
+<td>グリーンライン（西湖）</td>
+<td>西湖、西湖いやしの里根場、西湖コウモリ穴、富岳風穴（終点）</td>
+<td>第3章の⑤</td>
+</tr>
+<tr>
+<td>ブルーライン（鳴沢・精進湖・本栖湖）</td>
+<td>富士山世界遺産センター、鳴沢氷穴、富岳風穴、精進湖（「子抱き富士ビューポイント」）、本栖湖</td>
+<td>第3章の⑧</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>乗り放題券</strong>（河口湖・西湖・本栖湖周遊クーポン）：3つのライン全部と、エリア内の普通の路線バス（富士芝桜シャトルバスは除く）が乗り放題</li>
+</ul>
+<table class="keep">
+<thead>
+<tr>
+<th>券</th>
+<th>大人（中学生以上）</th>
+<th>こども（小学生）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1日券</td>
+<td>1,500円</td>
+<td>750円</td>
+</tr>
+<tr>
+<td>2日券</td>
+<td>2,000円</td>
+<td>1,000円</td>
+</tr>
+<tr>
+<td>2日券＋ロープウェイ往復＋遊覧船（または大石公園行きの船の片道）</td>
+<td>3,300円</td>
+<td>1,650円</td>
+</tr>
+</tbody>
+</table>
+<p>河口湖駅のバスきっぷ売り場か、ネット（富士急バスの「フジヤマコネクト」、当日の昼12時まで）で買える。2日券は選んだ日から2日間有効。ネットで買った分は前日までならキャンセル無料、当日は全額かかる。<span class="src">（富士急バス公式サイト・フジヤマコネクトで2026年11月に確認）</span></p>
+<ul>
+<li><strong>レッドラインの運賃（大人）：</strong> 河口湖駅→ロープウェイ180円、→久保田一竹美術館440円、→大石公園（河口湖自然生活館）570円。ロープウェイ→大石公園470円。<span class="src">（富士急バス公式運賃表で2026年11月に確認）</span></li>
+<li><strong>グリーンラインの運賃（大人）：</strong> 河口湖駅→西湖いやしの里根場810円。（同上）</li>
+<li><strong>ブルーラインの運賃（大人）：</strong> 河口湖駅→鳴沢氷穴740円、→富岳風穴770円、→本栖湖観光案内所1,470円。（同上）「本栖湖」バス停も1,470円。<span class="src">（2026年11月2日 富士急バスに電話で確認）</span></li>
+<li><strong>乗り放題券は得？</strong> レッドラインだけ（例：駅→ロープウェイ→大石公園→駅＝1,220円）なら、1日券（1,500円）より普通に払う方が安い。でもグリーンラインで根場を往復するだけで1,620円、本栖湖往復なら2,940円なので、<strong>グリーンかブルーに乗るなら1日券を買う</strong>。</li>
+<li><strong>富士山・富士五湖パスポート（2日間）：</strong> 2日間、レッド・グリーン・ブルーライン、「ふじっ湖号」（富士吉田・忍野八海・山中湖）、富士山世界遺産ループバス、五湖エリアの路線バス、<strong>さらに富士急行線</strong>が乗り放題。観光地の割引もある。2種類：</li>
+</ul>
+<table class="keep">
+<thead>
+<tr>
+<th>パス</th>
+<th>乗れる富士急行線の区間</th>
+<th>大人</th>
+<th>こども</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>富士山・富士五湖パスポート</td>
+<td>下吉田〜河口湖</td>
+<td>3,300円</td>
+<td>1,660円</td>
+</tr>
+<tr>
+<td>同「富士急電車セット」</td>
+<td>大月〜河口湖（全線）</td>
+<td>4,700円</td>
+<td>2,360円</td>
+</tr>
+</tbody>
+</table>
+<p>特急に乗るなら特急券が別にいる。「富士登山電車」は着席券がいる。高速バスと富士山五合目行きのバスは<strong>入っていない</strong>。富士山駅・河口湖駅の富士急バス窓口（電車セットは大月駅の富士急行線窓口でも）とスマホのモバイルチケットで販売。使い始めたら払い戻しなし。<span class="src">（富士急行線公式サイトで2026年11月に確認）</span></p>
+<ul>
+<li><strong>JRパスの人へのヒント：</strong> 大月〜河口湖は片道1,170円（往復2,340円）。周遊バスにも乗るなら「富士急電車セット」（4,700円）で両方カバーできる。</li>
+<li><strong>ICカード：</strong> Suica・PASMO・ICOCAなど全国のICカードが周遊バスで使える。<strong>乗るときと降りるとき</strong>にタッチ。<span class="src">（富士急バス公式FAQで2026年11月に確認）</span></li>
+<li><strong>こども：</strong> 小学生（6〜12歳）はこども料金（大人の半額くらい）。小学校に入る前（1〜5歳）は、料金を払う人1人につき1人まで無料（自分の席を使うなら有料）。中学生からは大人料金。<span class="src">（富士急バス公式FAQ）</span></li>
+<li><strong>荷物：</strong> 網棚かひざの上に置ける荷物を1人1個まで。大きなスーツケースはこのバスでは困る（床下のトランクは高速バスだけ）。先に河口湖駅のコインロッカーに預けること。<span class="src">（富士急バス公式FAQ）</span>ロッカーは改札を出てすぐ：小700円、中1,000円、大1,200円。<span class="src">（2026年11月3日 富士急コールセンターに電話で確認）</span></li>
+<li><strong>レッドラインの時刻：</strong> 河口湖駅発 始発9:00、約15分おき、最終17:45。大石公園発 始発9:27、最終18:27（駅着18:54）。大石公園→駅は約27分。<span class="src">（富士急バス公式時刻表で2026年11月に確認）</span></li>
+<li><strong>グリーンラインの時刻：</strong> 河口湖駅発 始発9:10、30分おき、最終16:40。駅→西湖いやしの里根場は約40分、→富岳風穴は約49分。（同上）帰り：根場発の最終17:40（河口湖駅着18:15）。根場→駅は約35分。</li>
+<li><strong>ブルーラインの時刻：</strong> 本数がかなり少ない（約1時間に1本、抜けている時間もある）。河口湖駅発 始発9:35、最終15:35。駅から：鳴沢氷穴約28分、富岳風穴約39分、本栖湖約57分。本栖湖観光案内所発 始発10:45、最終16:45。（同上）本栖湖発の最終16:45は河口湖駅着17:45。帰りは約1時間。</li>
+</ul>
+<p><strong>ヒント：</strong> 五重塔（①）と忍野八海（③）は、この周遊バスでは行けない。行き方は第3章を見ること。</p>
+<div class="opener"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/lake-spring.jpg"></div><div class="shade"></div><div class="lbl">CHAPTER</div><div class="num">03</div><h2>行く価値のある8か所</h2></div>
+<p>それぞれの場所に、行き方・かかる時間・料金をまとめています。</p>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/chureito.jpg"></div><div class="shade"></div><div class="pn">01</div><h3>新倉山浅間公園（五重塔）</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92%20%E5%BF%A0%E9%9C%8A%E5%A1%94&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m3%200h1m1%200h1m6%200h2m1%200h2m1%200h1m2%200h1m1%200h1m1%200h3m2%200h2m2%200h2m3%200h7m-53%201h1m5%200h1m2%200h1m1%200h1m2%200h3m1%200h2m3%200h2m1%200h1m1%200h3m2%200h1m2%200h1m1%200h3m1%200h2m2%200h1m5%200h1m-53%201h1m1%200h3m1%200h1m2%200h1m2%200h4m3%200h3m3%200h6m1%200h7m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m6%200h1m6%200h1m3%200h2m4%200h1m4%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m6%200h3m1%200h1m4%200h1m1%200h5m1%200h1m1%200h1m3%200h1m1%200h2m1%200h2m3%200h1m1%200h3m1%200h1m-53%201h1m5%200h1m1%200h5m1%200h1m4%200h4m1%200h1m3%200h1m1%200h1m3%200h2m1%200h1m4%200h1m3%200h1m5%200h1m-53%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-42%201h5m1%200h1m4%200h1m1%200h1m3%200h2m1%200h1m2%200h5m4%200h2m-45%201h1m2%200h1m1%200h2m1%200h2m2%200h4m1%200h3m2%200h7m4%200h4m1%200h1m1%200h1m2%200h3m1%200h1m-48%201h1m3%200h2m2%200h1m3%200h2m2%200h1m1%200h2m1%200h3m4%200h2m3%200h1m1%200h1m1%200h1m5%200h1m1%200h1m2%200h1m1%200h1m1%200h1m-53%201h1m1%200h1m1%200h3m3%200h4m1%200h1m2%200h1m5%200h3m4%200h4m1%200h1m2%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h2m-44%201h2m3%200h6m1%200h1m1%200h2m2%200h1m2%200h4m3%200h2m1%200h6m3%200h4m-52%201h1m1%200h2m2%200h2m3%200h1m3%200h1m1%200h4m1%200h3m2%200h2m2%200h4m1%200h1m1%200h3m2%200h1m1%200h5m-48%201h1m4%200h1m2%200h2m3%200h1m2%200h1m2%200h1m1%200h1m2%200h1m3%200h2m2%200h1m11%200h4m-50%201h4m2%200h3m1%200h2m1%200h3m2%200h2m2%200h1m5%200h3m1%200h1m1%200h2m1%200h3m1%200h1m1%200h1m1%200h1m2%200h2m1%200h2m-53%201h2m1%200h3m2%200h2m4%200h4m5%200h1m1%200h1m3%200h1m2%200h2m1%200h3m1%200h2m4%200h1m2%200h1m2%200h2m-53%201h1m1%200h5m2%200h2m1%200h2m1%200h2m3%200h1m3%200h1m2%200h1m1%200h4m3%200h2m1%200h1m3%200h1m2%200h1m1%200h4m-52%201h2m1%200h1m3%200h3m1%200h4m1%200h7m1%200h2m1%200h3m2%200h2m2%200h1m1%200h1m1%200h1m3%200h2m1%200h1m2%200h3m-52%201h3m2%200h1m1%200h1m1%200h1m3%200h1m2%200h1m1%200h2m1%200h2m2%200h4m4%200h3m1%200h3m2%200h3m1%200h4m1%200h1m-52%201h2m1%200h1m2%200h1m3%200h1m1%200h2m3%200h3m1%200h2m7%200h6m4%200h1m2%200h2m1%200h1m4%200h1m-52%201h3m1%200h2m1%200h1m1%200h1m1%200h1m2%200h1m1%200h3m2%200h1m2%200h3m2%200h1m2%200h1m1%200h3m1%200h8m1%200h5m-52%201h1m1%200h1m1%200h1m9%200h1m2%200h3m3%200h1m6%200h2m6%200h1m1%200h1m3%200h1m5%200h2m-53%201h7m3%200h2m1%200h1m6%200h1m2%200h2m1%200h1m3%200h3m1%200h4m1%200h1m5%200h6m-51%201h1m1%200h2m1%200h1m1%200h1m3%200h1m4%200h1m1%200h1m6%200h2m2%200h1m1%200h1m1%200h4m2%200h3m6%200h1m1%200h1m-48%201h8m2%200h1m2%200h2m2%200h18m2%200h1m1%200h1m1%200h6m1%200h2m-51%201h1m1%200h1m3%200h1m1%200h1m2%200h3m1%200h1m1%200h2m2%200h2m3%200h1m2%200h4m2%200h1m2%200h1m2%200h2m3%200h2m-47%201h2m1%200h1m1%200h1m2%200h2m2%200h1m1%200h1m2%200h5m1%200h1m1%200h6m1%200h1m2%200h4m1%200h2m1%200h1m1%200h1m3%200h1m-53%201h1m3%200h1m3%200h1m2%200h1m2%200h6m3%200h2m3%200h1m2%200h1m1%200h2m1%200h1m1%200h3m2%200h2m3%200h1m-49%201h2m1%200h8m1%200h2m7%200h1m2%200h7m2%200h1m2%200h1m1%200h1m2%200h1m2%200h5m3%200h1m-52%201h2m6%200h3m1%200h1m3%200h1m1%200h1m1%200h1m2%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h2m2%200h1m1%200h1m3%200h1m1%200h4m-52%201h1m1%200h2m1%200h1m1%200h2m1%200h1m3%200h1m1%200h3m1%200h2m3%200h1m2%200h1m1%200h1m1%200h1m2%200h1m2%200h3m1%200h1m1%200h2m1%200h5m-52%201h1m1%200h1m1%200h1m3%200h1m1%200h2m1%200h3m1%200h1m3%200h4m1%200h3m1%200h2m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m-45%201h3m1%200h4m12%200h4m2%200h2m1%200h1m2%200h5m1%200h2m1%200h1m1%200h1m5%200h1m1%200h1m-53%201h1m1%200h1m8%200h1m1%200h2m1%200h1m3%200h2m1%200h2m2%200h1m1%200h1m3%200h1m3%200h1m5%200h4m2%200h1m1%200h2m-53%201h2m1%200h5m1%200h1m1%200h1m1%200h1m3%200h2m2%200h1m3%200h1m2%200h3m1%200h6m2%200h2m1%200h2m3%200h2m-47%201h3m2%200h2m1%200h1m2%200h1m5%200h1m3%200h1m1%200h2m6%200h3m1%200h4m1%200h1m1%200h2m2%200h3m-50%201h1m2%200h3m1%200h2m2%200h1m3%200h2m3%200h1m2%200h4m1%200h1m1%200h1m3%200h1m2%200h4m3%200h2m1%200h1m1%200h2m-45%201h1m1%200h5m1%200h1m2%200h1m5%200h2m1%200h1m2%200h1m7%200h1m4%200h1m5%200h1m-51%201h1m4%200h5m1%200h2m1%200h2m2%200h2m1%200h1m1%200h1m7%200h1m2%200h1m1%200h1m1%200h2m1%200h2m2%200h2m1%200h2m2%200h1m-51%201h1m2%200h1m1%200h3m3%200h1m1%200h1m1%200h1m2%200h6m1%200h1m3%200h1m2%200h3m1%200h1m1%200h1m3%200h1m1%200h2m-48%201h3m3%200h4m2%200h1m1%200h1m1%200h7m1%200h4m1%200h2m1%200h6m1%200h1m1%200h4m4%200h3m-50%201h2m3%200h1m2%200h1m2%200h2m5%200h2m1%200h1m1%200h1m6%200h1m5%200h1m2%200h1m1%200h1m5%200h2m1%200h1m-53%201h2m1%200h5m1%200h3m1%200h2m2%200h1m1%200h1m4%200h3m2%200h1m1%200h2m2%200h1m1%200h1m1%200h1m2%200h1m1%200h1m1%200h2m4%200h1m-52%201h2m5%200h6m2%200h1m1%200h1m1%200h1m1%200h1m2%200h1m1%200h2m3%200h1m1%200h4m5%200h1m1%200h1m1%200h1m1%200h1m2%200h1m-50%201h1m2%200h1m1%200h5m4%200h3m2%200h7m1%200h1m5%200h3m1%200h1m1%200h1m1%200h5m1%200h3m-45%201h1m1%200h2m1%200h1m3%200h2m1%200h1m1%200h3m3%200h2m3%200h1m2%200h1m4%200h1m2%200h1m3%200h1m2%200h2m-53%201h7m3%200h2m1%200h4m1%200h2m4%200h1m1%200h1m1%200h2m4%200h1m1%200h2m1%200h1m1%200h1m2%200h1m1%200h1m1%200h4m-52%201h1m5%200h1m1%200h1m2%200h1m1%200h1m2%200h2m1%200h2m2%200h2m3%200h1m1%200h1m1%200h1m5%200h1m1%200h2m2%200h1m3%200h1m1%200h2m-52%201h1m1%200h3m1%200h1m3%200h1m3%200h2m1%200h1m4%200h7m1%200h1m1%200h1m2%200h4m1%200h2m1%200h7m2%200h1m-53%201h1m1%200h3m1%200h1m1%200h2m1%200h1m3%200h1m1%200h2m3%200h3m6%200h1m1%200h2m2%200h1m1%200h1m1%200h1m2%200h6m1%200h1m-52%201h1m1%200h3m1%200h1m2%200h6m1%200h7m3%200h1m1%200h3m5%200h1m3%200h2m1%200h1m3%200h2m1%200h1m-51%201h1m5%200h1m2%200h1m1%200h1m3%200h1m4%200h1m1%200h3m2%200h1m2%200h6m3%200h2m2%200h1m1%200h1m5%200h1m-52%201h7m1%200h6m1%200h3m3%200h1m2%200h1m1%200h3m2%200h3m1%200h2m1%200h2m2%200h1m3%200h1m1%200h2m1%200h1%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>有名な写真の場所：赤い五重塔のうしろに富士山。春は桜にかこまれます。桜は<strong>4月中旬</strong>、紅葉は<strong>11月中旬</strong>ごろが見ごろ（目安。毎年変わる）。<span class="src">（2026年11月3日 ふじよしだ観光振興サービスに電話で確認）</span></p>
+<ul>
+<li><strong>行き方：</strong> <strong>下吉田駅</strong>から、階段を含めて<strong>歩いて約25分</strong>で五重塔（忠霊塔）へ。<span class="src">（富士吉田市観光ガイド公式で2026年11月に確認）</span>新宿からの富士回遊が止まるので、東京から直接来られる。河口湖からは富士急行線ですぐ。</li>
+<li><strong>かかる時間：</strong> 1〜1.5時間</li>
+<li><strong>料金：</strong> 入場<strong>無料</strong>。お金がかかるのは駐車場だけ（一番近いP1駐車場は6時間まで1,500円）。<span class="src">（2026年11月3日 ふじよしだ観光振興サービスに電話で確認）</span></li>
+<li><strong>営業時間：</strong> 24時間。夜のライトアップ：1〜2月16:00〜21:50、3〜4月17:00〜21:50、5月18:00〜21:50、6〜9月19:00〜21:50、10〜11月17:00〜21:50、12月16:00〜21:50（変わることあり）</li>
+<li><strong>知っておくと便利：</strong> 展望デッキは<strong>398段</strong>の階段の上。<span class="src">（富士吉田市観光ガイド公式で2026年11月に確認）</span></li>
+<li><strong>トイレ：</strong> 公園にある。今は外国人観光客でとても混んでいて、五重塔の前の広場まで車で上がらないようお願いされているので、下吉田駅から歩くこと。<span class="src">（富士吉田市観光ガイド公式）</span></li>
+</ul>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/lake-dusk.jpg"></div><div class="shade"></div><div class="pn">02</div><h3>河口湖の北側（大石公園）</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E7%9F%B3%E5%85%AC%E5%9C%92%20%E6%B2%B3%E5%8F%A3%E6%B9%96%E8%87%AA%E7%84%B6%E7%94%9F%E6%B4%BB%E9%A4%A8&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27236%27%20height%3D%27236%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m2%200h2m6%200h3m4%200h1m1%200h2m2%200h1m3%200h1m2%200h1m4%200h1m1%200h1m1%200h2m2%200h7m-57%201h1m5%200h1m4%200h3m3%200h1m1%200h2m5%200h5m2%200h1m7%200h3m3%200h1m2%200h1m5%200h1m-57%201h1m1%200h3m1%200h1m3%200h1m1%200h1m9%200h4m3%200h1m1%200h1m1%200h2m5%200h1m1%200h1m1%200h1m1%200h2m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m2%200h1m1%200h1m2%200h2m1%200h1m5%200h1m5%200h1m1%200h1m3%200h1m2%200h1m8%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m2%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h1m1%200h9m1%200h2m4%200h2m1%200h2m2%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m5%200h1m1%200h1m1%200h1m5%200h2m1%200h1m1%200h1m1%200h1m1%200h2m3%200h4m3%200h1m8%200h1m3%200h1m5%200h1m-57%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-47%201h2m1%200h1m2%200h1m1%200h1m3%200h5m3%200h1m1%200h1m3%200h2m1%200h1m1%200h2m3%200h3m-49%201h1m2%200h1m1%200h2m1%200h1m1%200h1m1%200h4m4%200h1m1%200h2m1%200h6m5%200h3m1%200h1m1%200h4m3%200h1m1%200h1m-52%201h2m1%200h2m2%200h2m4%200h2m1%200h1m1%200h3m6%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h2m2%200h2m2%200h1m5%200h4m-56%201h2m3%200h1m2%200h4m1%200h1m1%200h2m1%200h4m1%200h3m2%200h1m2%200h1m3%200h2m1%200h1m2%200h1m2%200h7m1%200h2m1%200h1m-57%201h1m1%200h2m6%200h1m1%200h1m1%200h1m1%200h1m1%200h2m1%200h3m2%200h1m2%200h1m3%200h1m1%200h1m2%200h1m1%200h1m6%200h1m1%200h4m2%200h2m-57%201h1m2%200h5m5%200h1m5%200h1m1%200h1m2%200h2m2%200h1m3%200h1m1%200h1m1%200h3m1%200h3m1%200h3m1%200h1m3%200h2m1%200h2m-55%201h1m5%200h1m3%200h1m6%200h4m1%200h3m1%200h2m1%200h1m2%200h1m2%200h1m2%200h2m1%200h1m2%200h1m2%200h1m1%200h2m3%200h1m-55%201h2m1%200h2m1%200h2m1%200h1m5%200h1m1%200h2m2%200h1m2%200h1m1%200h2m2%200h2m1%200h2m2%200h2m1%200h2m2%200h1m1%200h1m1%200h1m1%200h1m2%200h1m-56%201h1m4%200h1m2%200h1m1%200h1m3%200h1m1%200h2m1%200h2m3%200h1m1%200h1m1%200h1m3%200h2m1%200h3m1%200h2m1%200h4m3%200h1m1%200h3m-54%201h2m1%200h4m1%200h1m1%200h3m3%200h1m1%200h1m1%200h2m3%200h3m1%200h6m1%200h2m1%200h1m1%200h1m1%200h2m1%200h1m4%200h1m4%200h1m-55%201h1m1%200h2m4%200h1m1%200h1m1%200h2m1%200h1m1%200h2m2%200h1m1%200h1m1%200h3m2%200h2m2%200h6m3%200h1m3%200h3m1%200h1m1%200h1m-55%201h1m2%200h3m1%200h1m2%200h3m2%200h2m2%200h2m1%200h6m1%200h3m3%200h2m1%200h1m4%200h2m1%200h3m1%200h2m1%200h3m-57%201h1m1%200h2m4%200h1m1%200h1m2%200h2m3%200h1m8%200h1m2%200h3m1%200h1m1%200h1m3%200h1m2%200h2m1%200h1m1%200h1m1%200h1m4%200h2m-56%201h2m1%200h5m2%200h1m1%200h1m3%200h1m1%200h1m1%200h6m1%200h2m1%200h1m1%200h5m2%200h1m1%200h1m2%200h1m3%200h1m1%200h3m1%200h2m-55%201h2m1%200h1m1%200h3m1%200h1m2%200h2m11%200h1m2%200h1m6%200h1m7%200h1m5%200h1m1%200h2m1%200h1m-57%201h7m3%200h1m1%200h1m3%200h3m2%200h1m1%200h2m1%200h1m1%200h1m1%200h2m3%200h2m1%200h1m3%200h3m1%200h2m1%200h1m4%200h3m-57%201h1m1%200h4m1%200h2m1%200h1m2%200h1m1%200h1m1%200h1m2%200h1m5%200h2m1%200h4m6%200h3m1%200h1m3%200h2m1%200h1m1%200h2m2%200h1m-57%201h1m3%200h1m1%200h4m2%200h1m1%200h1m1%200h1m1%200h2m2%200h2m2%200h4m1%200h1m1%200h5m2%200h5m1%200h1m2%200h5m1%200h2m-57%201h3m4%200h2m1%200h2m1%200h1m6%200h4m2%200h1m1%200h2m2%200h3m2%200h1m1%200h1m1%200h1m1%200h4m2%200h1m1%200h6m-55%201h1m1%200h9m1%200h2m6%200h1m1%200h1m1%200h8m2%200h1m1%200h3m2%200h1m2%200h1m1%200h5m1%200h1m-51%201h1m3%200h1m2%200h1m4%200h4m1%200h2m2%200h2m3%200h1m1%200h2m1%200h2m2%200h1m8%200h1m3%200h1m-49%201h1m1%200h1m1%200h2m2%200h2m2%200h2m7%200h2m1%200h1m1%200h4m1%200h2m1%200h2m3%200h4m1%200h1m1%200h1m1%200h1m3%200h1m-57%201h3m1%200h1m3%200h2m5%200h1m3%200h5m1%200h2m3%200h1m1%200h2m1%200h1m1%200h3m4%200h1m3%200h1m3%200h1m-53%201h1m3%200h7m2%200h1m1%200h4m1%200h2m3%200h6m1%200h4m1%200h1m6%200h2m2%200h5m2%200h2m-55%201h2m4%200h2m5%200h3m2%200h1m1%200h1m3%200h3m1%200h6m3%200h2m1%200h1m1%200h1m1%200h3m3%200h2m1%200h2m-56%201h2m1%200h7m1%200h2m3%200h3m4%200h2m1%200h1m2%200h1m2%200h1m3%200h1m1%200h3m3%200h3m5%200h1m-54%201h1m1%200h1m2%200h1m2%200h2m2%200h4m1%200h1m2%200h2m1%200h1m1%200h1m7%200h1m1%200h3m4%200h2m1%200h1m1%200h5m4%200h1m-57%201h2m1%200h1m2%200h2m1%200h2m2%200h1m3%200h1m1%200h3m1%200h2m2%200h1m2%200h1m1%200h1m1%200h2m3%200h1m2%200h1m1%200h3m1%200h3m2%200h3m-56%201h1m4%200h1m1%200h2m1%200h1m3%200h3m4%200h2m2%200h3m2%200h2m6%200h4m3%200h1m1%200h1m7%200h2m-54%201h2m1%200h4m1%200h1m3%200h1m1%200h1m1%200h3m4%200h1m1%200h3m1%200h5m1%200h1m1%200h2m2%200h1m3%200h1m1%200h2m1%200h1m2%200h1m-55%201h1m4%200h2m1%200h1m1%200h2m1%200h1m2%200h2m1%200h2m3%200h1m4%200h1m2%200h3m3%200h1m3%200h3m1%200h2m1%200h2m3%200h1m-57%201h3m2%200h5m2%200h1m2%200h4m1%200h2m1%200h1m6%200h2m2%200h3m1%200h4m5%200h1m1%200h1m4%200h2m-55%201h1m1%200h2m3%200h2m3%200h1m1%200h3m2%200h1m5%200h1m1%200h2m1%200h3m1%200h1m2%200h2m1%200h1m1%200h1m5%200h3m1%200h1m-54%201h1m3%200h1m1%200h2m2%200h1m1%200h3m3%200h4m2%200h2m2%200h1m1%200h1m1%200h1m1%200h4m1%200h4m1%200h2m2%200h2m1%200h3m-52%201h1m1%200h1m3%200h1m2%200h1m3%200h1m2%200h2m2%200h2m1%200h1m1%200h1m1%200h1m1%200h3m1%200h1m3%200h2m3%200h2m1%200h3m3%200h1m1%200h2m-57%201h2m1%200h1m2%200h2m1%200h3m6%200h1m1%200h1m2%200h4m1%200h1m1%200h4m1%200h2m1%200h2m1%200h1m1%200h3m1%200h2m1%200h3m1%200h3m-57%201h2m1%200h1m1%200h1m4%200h1m1%200h1m1%200h1m2%200h4m1%200h1m3%200h2m2%200h2m1%200h1m1%200h4m5%200h3m3%200h3m2%200h1m-53%201h2m1%200h1m3%200h2m7%200h1m1%200h1m1%200h1m2%200h2m1%200h2m2%200h5m2%200h1m1%200h2m2%200h2m1%200h3m3%200h1m-55%201h1m1%200h1m3%200h2m1%200h1m2%200h1m1%200h1m3%200h1m3%200h1m1%200h3m5%200h1m1%200h3m3%200h1m1%200h3m2%200h1m1%200h1m3%200h3m-57%201h1m1%200h1m2%200h4m4%200h3m1%200h1m1%200h1m1%200h4m1%200h2m2%200h3m1%200h4m1%200h1m7%200h1m2%200h1m4%200h2m-57%201h5m4%200h3m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m3%200h1m1%200h2m1%200h1m1%200h2m2%200h2m1%200h2m2%200h3m3%200h1m-48%201h1m1%200h1m4%200h2m3%200h1m1%200h1m4%200h8m2%200h4m1%200h4m1%200h1m2%200h5m3%200h1m-49%201h3m5%200h2m1%200h3m1%200h1m1%200h2m3%200h2m4%200h2m2%200h1m3%200h5m3%200h1m2%200h2m-57%201h7m2%200h2m1%200h1m1%200h3m3%200h2m2%200h3m1%200h1m1%200h2m2%200h1m4%200h6m3%200h1m1%200h1m1%200h1m1%200h2m-56%201h1m5%200h1m1%200h1m2%200h3m2%200h4m1%200h3m1%200h2m3%200h3m1%200h1m2%200h1m1%200h3m2%200h1m3%200h1m3%200h2m-54%201h1m1%200h3m1%200h1m4%200h2m1%200h1m1%200h3m3%200h1m1%200h11m1%200h1m4%200h5m1%200h7m2%200h1m-57%201h1m1%200h3m1%200h1m1%200h2m1%200h1m3%200h2m6%200h3m1%200h1m1%200h2m1%200h1m2%200h1m1%200h2m1%200h1m3%200h2m2%200h1m1%200h1m1%200h1m1%200h3m-57%201h1m1%200h3m1%200h1m4%200h3m2%200h1m1%200h5m3%200h4m6%200h1m2%200h4m5%200h5m1%200h1m1%200h1m-57%201h1m5%200h1m3%200h2m4%200h1m2%200h4m1%200h2m2%200h1m2%200h2m1%200h2m1%200h1m1%200h1m2%200h1m3%200h3m3%200h2m-54%201h7m1%200h1m2%200h2m4%200h3m1%200h1m3%200h1m1%200h3m3%200h2m1%200h2m1%200h5m1%200h2m1%200h4m3%200h1%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>「湖の向こうに富士山」の定番の景色。春から秋まで花が咲き、ラベンダーが有名。</p>
+<table class="keep">
+<thead>
+<tr>
+<th>花</th>
+<th>見ごろ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ネモフィラ（青）</td>
+<td>4月中旬〜5月下旬</td>
+</tr>
+<tr>
+<td>バラ</td>
+<td>5月下旬〜6月中旬</td>
+</tr>
+<tr>
+<td><strong>ラベンダー</strong></td>
+<td><strong>6月下旬〜7月中旬</strong></td>
+</tr>
+<tr>
+<td>カサブランカ</td>
+<td>7月上旬〜7月下旬</td>
+</tr>
+<tr>
+<td>コキア（緑）</td>
+<td>8月上旬〜10月中旬</td>
+</tr>
+<tr>
+<td><strong>コキア（赤）</strong></td>
+<td><strong>10月上旬〜10月下旬</strong></td>
+</tr>
+</tbody>
+</table>
+<p>日にちは毎年変わる。公式サイトに今の花の様子が出ている。<span class="src">（富士河口湖町ふるさと振興財団公式で2026年11月に確認）</span></p>
+<ul>
+<li><strong>行き方：</strong> レッドラインの周遊バス、<strong>「河口湖自然生活館（大石公園）」</strong>で降りる。終点。<span class="src">（富士急バス公式時刻表）</span></li>
+<li><strong>かかる時間：</strong> 1時間</li>
+<li><strong>料金：</strong> 河口湖自然生活館は入館無料、駐車場も無料。<span class="src">（財団公式）</span>公園自体も<strong>無料で、いつでも入れる</strong>。休みなし。<span class="src">（富士河口湖町観光連盟公式で2026年11月に確認）</span></li>
+<li><strong>施設：</strong> 河口湖自然生活館、「おおいし屋」（野菜などの直売所）、あずまや、遊具、大きな駐車場。<strong>トイレ（車いす対応）は河口湖自然生活館の中。</strong><span class="src">（富士河口湖町公式で2026年11月に確認）</span></li>
+<li><strong>注意：</strong> 公園に<strong>ゴミ箱はない</strong>ので、ゴミは持ち帰る。犬はリードをつける。<span class="src">（富士河口湖町公式）</span></li>
+<li><strong>食べ物：</strong> 「大石公園カフェ」のソフトクリーム（12種類、2026年11月時点で全部550円。<strong>ブルーベリーとラベンダー</strong>はいつもある味、ほかは季節で変わる）。「Mt.Fuji View Cafe」で地元・大石のブルーベリージュース800円。2階の「キッチン富士山ビュー」は富士山に面した大きな窓があり、クレミアソフト、富士山の形のアイス、焼き芋（500円）を売っている。値段とメニューは変わる。<span class="src">（財団公式で2026年11月に確認）</span></li>
+<li><strong>おみやげ：</strong> 富士山グッズ、山梨の工芸品、手作りのブルーベリージャム</li>
+<li><strong>河口湖自然生活館の営業時間：</strong> 年中無休。11〜2月：売店9:00〜17:15、カフェとソフトクリーム9:15〜16:15、キッチン富士山ビュー9:00〜16:30。それ以外の月は、カフェ〜16:45、キッチン〜17:00。電話0555-76-8230。<span class="src">（財団公式）</span></li>
+</ul>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/oshino.jpg"></div><div class="shade"></div><div class="pn">03</div><h3>忍野八海</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E5%BF%8D%E9%87%8E%E5%85%AB%E6%B5%B7&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27172%27%20height%3D%27172%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h1m1%200h1m1%200h1m2%200h5m2%200h1m1%200h1m3%200h2m2%200h1m1%200h7m-41%201h1m5%200h1m1%200h2m3%200h1m2%200h4m2%200h1m2%200h1m2%200h1m2%200h1m2%200h1m5%200h1m-41%201h1m1%200h3m1%200h1m1%200h1m6%200h1m3%200h1m1%200h1m3%200h1m1%200h1m2%200h3m1%200h1m1%200h3m1%200h1m-41%201h1m1%200h3m1%200h1m3%200h1m4%200h3m3%200h1m2%200h2m2%200h2m2%200h1m1%200h1m1%200h3m1%200h1m-41%201h1m1%200h3m1%200h1m1%200h2m1%200h1m3%200h1m2%200h3m1%200h1m2%200h2m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-41%201h1m5%200h1m3%200h1m1%200h2m2%200h2m3%200h1m1%200h4m1%200h1m5%200h1m5%200h1m-41%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-31%201h2m1%200h2m1%200h1m6%200h1m1%200h1m2%200h1m2%200h2m-33%201h1m2%200h6m6%200h1m1%200h1m5%200h2m1%200h4m1%200h3m2%200h1m1%200h3m-41%201h1m1%200h1m2%200h1m3%200h1m3%200h1m3%200h3m2%200h3m1%200h2m1%200h1m1%200h1m1%200h1m2%200h1m-36%201h4m1%200h2m1%200h1m4%200h4m3%200h1m1%200h1m3%200h4m5%200h1m1%200h2m-40%201h1m6%200h1m1%200h2m1%200h2m3%200h1m1%200h2m2%200h1m2%200h2m1%200h1m1%200h4m1%200h2m-34%201h3m3%200h3m1%200h3m1%200h1m4%200h1m3%200h2m1%200h1m3%200h2m4%200h1m-41%201h1m1%200h1m4%200h1m1%200h2m7%200h1m3%200h3m2%200h3m6%200h1m3%200h1m-41%201h1m2%200h1m2%200h1m7%200h1m2%200h3m1%200h1m3%200h1m1%200h1m2%200h2m1%200h2m3%200h3m-36%201h1m3%200h4m5%200h2m6%200h1m4%200h1m1%200h1m2%200h5m-40%201h1m4%200h1m1%200h1m1%200h1m1%200h2m1%200h2m1%200h3m2%200h1m3%200h1m2%200h1m1%200h2m-31%201h1m1%200h1m8%200h2m2%200h1m1%200h1m3%200h2m1%200h4m1%200h2m2%200h2m-38%201h1m1%200h2m2%200h1m1%200h1m2%200h1m1%200h7m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m3%200h2m1%200h3m-39%201h4m1%200h2m2%200h1m1%200h4m2%200h1m5%200h1m1%200h2m1%200h2m1%200h2m1%200h1m1%200h3m-40%201h3m1%200h4m2%200h3m2%200h2m1%200h1m4%200h1m1%200h4m1%200h4m2%200h1m1%200h2m-41%201h2m3%200h1m2%200h1m1%200h1m3%200h2m3%200h1m3%200h1m1%200h3m2%200h2m1%200h1m2%200h3m-38%201h2m1%200h3m2%200h1m5%200h1m1%200h2m4%200h1m1%200h1m1%200h1m5%200h2m1%200h3m-39%201h2m3%200h1m1%200h1m1%200h1m2%200h2m2%200h2m1%200h2m2%200h2m1%200h2m1%200h1m4%200h1m1%200h2m-38%201h1m1%200h1m3%200h1m1%200h1m1%200h1m1%200h1m2%200h2m3%200h1m3%200h1m2%200h2m2%200h2m1%200h2m1%200h3m-37%201h3m2%200h3m1%200h1m7%200h1m2%200h1m1%200h5m2%200h1m3%200h1m1%200h3m-41%201h3m1%200h1m1%200h1m2%200h2m1%200h2m2%200h1m2%200h3m2%200h1m2%200h2m2%200h4m2%200h1m1%200h2m-41%201h3m2%200h1m3%200h2m3%200h2m6%200h1m4%200h1m3%200h1m3%200h6m-40%201h1m1%200h2m1%200h4m3%200h3m1%200h1m1%200h2m1%200h1m1%200h2m4%200h4m3%200h1m-38%201h1m1%200h1m1%200h2m4%200h3m1%200h1m1%200h7m3%200h2m1%200h1m1%200h1m1%200h1m2%200h2m1%200h1m-40%201h2m1%200h1m1%200h4m1%200h1m4%200h3m1%200h1m1%200h5m1%200h3m1%200h1m1%200h1m2%200h5m-41%201h2m1%200h2m2%200h1m1%200h2m2%200h2m4%200h2m4%200h1m1%200h2m5%200h1m3%200h2m-40%201h2m1%200h1m1%200h2m1%200h2m1%200h2m3%200h1m2%200h1m2%200h1m1%200h1m2%200h1m1%200h10m1%200h1m-33%201h3m4%200h1m2%200h3m4%200h4m3%200h1m3%200h1m1%200h2m-40%201h7m1%200h1m1%200h2m2%200h2m1%200h1m5%200h1m1%200h1m1%200h1m1%200h4m1%200h1m1%200h1m-37%201h1m5%200h1m1%200h1m1%200h3m1%200h5m1%200h1m1%200h2m2%200h1m1%200h2m2%200h1m3%200h2m2%200h1m-41%201h1m1%200h3m1%200h1m1%200h1m2%200h4m1%200h5m2%200h2m3%200h1m2%200h10m-41%201h1m1%200h3m1%200h1m1%200h4m1%200h2m1%200h3m2%200h1m1%200h1m1%200h3m3%200h2m2%200h1m1%200h2m1%200h1m-41%201h1m1%200h3m1%200h1m2%200h2m2%200h1m4%200h3m3%200h1m1%200h2m1%200h1m3%200h1m1%200h4m1%200h1m-41%201h1m5%200h1m2%200h3m2%200h1m2%200h2m1%200h1m7%200h1m4%200h1m2%200h1m1%200h1m1%200h1m-41%201h7m1%200h2m1%200h1m2%200h1m4%200h2m1%200h4m1%200h1m2%200h3m1%200h1m1%200h2%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>すき通った湧き水の8つの池。富士山に降った雪が地面にしみこみ、溶岩の層で<strong>何十年も</strong>かけてこされてここに湧き出る。昔は聖地で、富士山に登る前にここで身を清めた。<strong>国の天然記念物</strong>（1934年）、<strong>名水百選</strong>（1985年）、<strong>富士山の世界文化遺産</strong>の一部（2013年）。<span class="src">（忍野村観光協会公式で2026年11月に確認）</span></p>
+<ul>
+<li><strong>行き方：</strong><ul>
+<li><strong>富士山駅</strong>（富士急行線）から：富士急の路線バスで約15〜25分。<span class="src">（忍野村観光協会公式のアクセスページ。ページの中に両方の時間が書いてある）</span>富士山・富士五湖パスポートで乗れる「ふじっ湖号」も忍野八海へ行く。</li>
+<li><strong>新宿から直通：</strong> 富士五湖行きの中央高速バスが、富士急ハイランドの先の忍野八海まで行く。合計約2時間20分。<span class="src">（公式アクセスページ）</span></li>
+<li><strong>河口湖駅</strong>から（ここが始発。<strong>「忍野八海」</strong>で降りる）：<ul>
+<li><strong>路線バス：</strong> A1・A2（御殿場行き）かF1・F2（山中湖平野行き）。1時間に1〜2本。河口湖駅の始発は<strong>6:50</strong>ごろ。</li>
+<li><strong>急行バス：</strong> 路線バスより約10分早く、200〜300円くらい高い。河口湖駅を9:40〜16:40に1時間に1本（<strong>12:40だけなし</strong>）。</li>
+<li><span class="src">（2026年11月3日 忍野村観光案内所に電話で確認）</span></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>かかる時間：</strong> 1時間</li>
+<li><strong>営業時間：</strong> 入口も営業時間もないので、いつでも行ける。ただ街灯が少ないので、<strong>暗くなってからの散歩はおすすめしない</strong>。<span class="src">（忍野村観光協会公式Q&amp;Aで2026年11月に確認）</span></li>
+<li><strong>料金：</strong> 歩いて回るのは無料。8つの池のうち<strong>底抜池</strong>だけは<strong>榛の木林資料館</strong>の中にあり、資料館が開いているときしか見られない（電話0555-84-2587）。資料館は昔の旧家の敷地にあり、18世紀ごろの<strong>かやぶき屋根の家</strong>（富士山のふもとで一番古い民家のひとつ）がある。ほうとうやそばの食事処もある。資料館9:00〜17:00、食事処10:30〜17:00（材料がなくなったら早く閉まる）。休みは不定（天気が悪い日・冠婚葬祭）。入館料（税込）：大人（中学生以上）300円、小学生150円、幼児（1歳〜幼稚園）100円。15人以上の団体は1人50円引き。中では18世紀後半の渡辺家のかやぶき民家、江戸時代のよろい・刀、昔の農具、1582年の北条氏の文書が見られる。言い伝えでは、底抜池（「底が抜けた池」）はお釜池と地下でつながっていて、ここで落としたものはお釜池に浮かんでくるという。<span class="src">（榛の木林公式で2026年11月に確認）</span></li>
+<li><strong>車いす：</strong> 観光案内所で無料で貸してくれる（3台だけなので予約がおすすめ：0555-84-4221）。ほとんどの池に車いすで行けるが、<strong>お釜池</strong>（階段）と<strong>菖蒲池</strong>（道が悪い）は無理。出口池はほかの池から遠い。<span class="src">（公式Q&amp;A）</span></li>
+<li><strong>ペット：</strong> リードをつければOK。お店の中では抱っこかケージで。<span class="src">（公式Q&amp;A）</span></li>
+<li><strong>冬：</strong> 11月下旬〜3月はたいてい雪。雪がなくても日かげは凍っていることがある。<span class="src">（公式Q&amp;A）</span></li>
+<li><strong>観光案内所：</strong> 0555-84-4222（平日9:00〜17:00、土日祝9:00〜16:00）。<span class="src">（忍野村観光協会公式）</span></li>
+<li><strong>ルール：</strong> 池の水にさわるのはOK。でも<strong>池にお金を投げ入れるのは禁止</strong>。</li>
+<li><strong>混む時間：</strong> <strong>10:30〜14:30</strong>ごろが一番混む。それ以外は空いている。<span class="src">（どちらも2026年11月3日 忍野村観光案内所に電話で確認）</span></li>
+</ul>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/ropeway.jpg"></div><div class="shade"></div><div class="pn">04</div><h3>富士山パノラマロープウェイ（天上山）</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27236%27%20height%3D%27236%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h2m3%200h1m1%200h1m1%200h2m3%200h1m1%200h4m2%200h2m3%200h1m4%200h1m1%200h2m2%200h2m2%200h7m-57%201h1m5%200h1m5%200h1m3%200h1m4%200h1m1%200h1m1%200h1m5%200h2m1%200h1m1%200h5m3%200h2m1%200h1m2%200h1m5%200h1m-57%201h1m1%200h3m1%200h1m4%200h3m2%200h1m3%200h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m3%200h2m3%200h4m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m1%200h1m1%200h5m1%200h2m4%200h1m1%200h2m2%200h3m3%200h1m2%200h2m1%200h1m2%200h1m3%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m1%200h2m1%200h2m1%200h1m1%200h1m2%200h4m1%200h7m1%200h1m2%200h2m1%200h2m2%200h1m2%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m5%200h1m1%200h2m1%200h2m3%200h4m4%200h1m1%200h1m3%200h5m1%200h2m1%200h1m1%200h1m3%200h2m3%200h1m5%200h1m-57%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-49%201h1m4%200h7m2%200h3m1%200h1m3%200h1m1%200h1m3%200h2m1%200h1m4%200h1m1%200h1m1%200h1m-49%201h1m3%200h1m1%200h3m2%200h3m3%200h3m5%200h8m1%200h3m1%200h1m2%200h2m1%200h4m1%200h5m2%200h1m-56%201h2m2%200h1m5%200h3m1%200h2m1%200h1m2%200h1m1%200h3m4%200h1m2%200h7m2%200h1m2%200h1m2%200h1m1%200h2m3%200h1m-52%201h1m1%200h3m4%200h5m2%200h1m2%200h1m3%200h2m1%200h2m1%200h3m2%200h2m2%200h1m4%200h1m4%200h1m2%200h1m-56%201h4m3%200h1m2%200h1m3%200h1m1%200h2m1%200h1m1%200h1m6%200h2m1%200h4m2%200h1m3%200h2m3%200h6m1%200h1m-53%201h3m2%200h3m1%200h1m1%200h1m3%200h2m3%200h2m1%200h1m4%200h1m1%200h2m3%200h1m1%200h1m2%200h2m1%200h2m1%200h1m2%200h1m2%200h1m2%200h1m-57%201h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h4m5%200h1m2%200h1m3%200h1m2%200h1m1%200h2m1%200h2m1%200h2m1%200h2m1%200h2m2%200h1m1%200h3m1%200h2m-55%201h1m2%200h3m4%200h2m1%200h3m1%200h2m1%200h1m1%200h2m1%200h6m3%200h1m4%200h1m1%200h2m1%200h2m3%200h3m1%200h2m-55%201h1m7%200h1m1%200h2m3%200h2m3%200h2m1%200h3m6%200h4m2%200h1m2%200h1m1%200h2m5%200h1m1%200h1m1%200h2m-56%201h3m1%200h3m2%200h2m4%200h2m2%200h2m3%200h2m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h2m6%200h1m3%200h1m-56%201h1m1%200h1m5%200h2m1%200h1m5%200h2m1%200h1m1%200h1m1%200h2m1%200h1m1%200h2m1%200h1m2%200h1m1%200h2m1%200h3m2%200h1m2%200h3m3%200h2m-56%201h2m3%200h5m1%200h3m1%200h2m1%200h1m3%200h2m1%200h1m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m2%200h2m2%200h2m2%200h2m1%200h1m2%200h1m-56%201h1m1%200h1m2%200h1m1%200h6m4%200h4m1%200h1m4%200h1m2%200h3m1%200h1m1%200h1m3%200h1m4%200h2m1%200h1m1%200h1m5%200h1m-56%201h2m3%200h1m4%200h1m2%200h1m1%200h2m2%200h2m1%200h1m8%200h2m2%200h1m1%200h1m2%200h2m1%200h4m2%200h2m1%200h1m1%200h2m-55%201h4m3%200h3m2%200h2m3%200h4m1%200h1m1%200h4m2%200h1m3%200h4m2%200h1m1%200h1m2%200h2m1%200h1m-50%201h2m1%200h1m1%200h3m1%200h1m4%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h3m2%200h1m2%200h3m1%200h2m1%200h1m2%200h1m2%200h1m1%200h4m-54%201h2m1%200h2m3%200h2m1%200h1m1%200h1m1%200h2m2%200h2m1%200h1m2%200h1m4%200h1m2%200h1m1%200h1m1%200h3m1%200h2m1%200h1m1%200h1m1%200h2m1%200h1m-50%201h1m1%200h3m1%200h1m1%200h3m1%200h1m2%200h2m1%200h1m1%200h2m1%200h2m2%200h1m5%200h2m5%200h1m1%200h1m2%200h1m2%200h2m1%200h1m1%200h1m-54%201h1m2%200h1m2%200h1m1%200h1m1%200h1m1%200h5m1%200h1m1%200h1m1%200h3m1%200h1m1%200h2m3%200h2m1%200h1m1%200h1m1%200h1m2%200h1m2%200h3m-51%201h2m2%200h6m1%200h2m1%200h4m1%200h4m3%200h7m5%200h3m1%200h2m4%200h5m-53%201h1m1%200h3m3%200h2m6%200h1m3%200h2m3%200h2m3%200h8m3%200h1m1%200h2m1%200h3m3%200h1m2%200h1m-54%201h3m1%200h1m1%200h3m2%200h1m1%200h2m2%200h4m2%200h2m1%200h1m1%200h4m1%200h2m1%200h1m2%200h1m2%200h5m1%200h1m1%200h1m3%200h1m-55%201h3m3%200h1m1%200h5m1%200h2m2%200h1m2%200h2m1%200h1m3%200h1m1%200h1m2%200h2m1%200h2m2%200h2m1%200h1m2%200h1m3%200h1m1%200h1m-55%201h1m1%200h1m1%200h5m1%200h1m4%200h2m4%200h4m1%200h5m3%200h1m1%200h1m2%200h6m3%200h5m2%200h1m-55%201h4m2%200h1m1%200h1m1%200h1m1%200h1m1%200h2m3%200h2m5%200h2m1%200h1m2%200h3m1%200h1m1%200h2m3%200h1m1%200h1m2%200h2m2%200h1m1%200h2m-56%201h7m1%200h2m2%200h1m3%200h2m1%200h2m1%200h2m1%200h3m1%200h1m1%200h4m2%200h2m2%200h4m4%200h1m1%200h1m2%200h2m-56%201h1m2%200h1m2%200h1m2%200h2m2%200h1m1%200h1m3%200h3m1%200h4m1%200h2m1%200h1m4%200h3m2%200h1m7%200h1m2%200h2m-55%201h2m4%200h1m1%200h1m1%200h2m1%200h1m1%200h4m1%200h1m4%200h1m2%200h2m1%200h1m1%200h1m2%200h3m1%200h2m1%200h1m3%200h1m8%200h1m-57%201h2m2%200h1m2%200h1m3%200h1m2%200h1m2%200h2m1%200h2m1%200h1m3%200h4m1%200h1m1%200h1m1%200h2m1%200h1m3%200h2m1%200h1m2%200h4m-53%201h1m2%200h2m1%200h1m2%200h1m1%200h3m1%200h2m1%200h1m1%200h1m1%200h2m1%200h2m2%200h5m2%200h2m3%200h1m1%200h3m5%200h2m1%200h3m-55%201h4m1%200h7m3%200h1m1%200h1m1%200h1m2%200h2m1%200h4m1%200h2m1%200h5m1%200h2m1%200h1m2%200h2m4%200h2m-49%201h5m1%200h2m2%200h4m7%200h1m1%200h1m1%200h1m1%200h2m3%200h1m1%200h4m1%200h1m1%200h3m2%200h4m-56%201h6m2%200h1m1%200h1m5%200h1m1%200h1m1%200h4m1%200h2m3%200h1m1%200h2m2%200h7m3%200h1m3%200h1m1%200h1m-53%201h2m1%200h1m1%200h2m4%200h3m1%200h1m1%200h1m3%200h2m1%200h2m2%200h3m1%200h2m2%200h2m1%200h2m1%200h1m1%200h2m2%200h2m1%200h2m3%200h1m-57%201h3m1%200h1m2%200h1m1%200h1m3%200h1m1%200h2m1%200h1m1%200h1m1%200h4m3%200h5m1%200h2m3%200h3m1%200h1m2%200h1m1%200h1m1%200h1m1%200h2m-53%201h1m1%200h1m1%200h1m1%200h2m2%200h3m1%200h4m1%200h2m2%200h1m3%200h1m1%200h1m1%200h2m6%200h1m1%200h1m8%200h2m-54%201h1m3%200h2m6%200h3m1%200h3m7%200h3m1%200h2m1%200h6m2%200h1m2%200h3m3%200h3m2%200h1m-55%201h2m2%200h4m1%200h2m1%200h1m2%200h2m1%200h1m5%200h1m1%200h2m1%200h3m1%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h1m4%200h3m2%200h1m-57%201h1m3%200h2m2%200h3m2%200h2m1%200h2m2%200h3m1%200h2m3%200h2m1%200h1m2%200h1m1%200h2m3%200h2m1%200h1m1%200h1m3%200h1m1%200h1m1%200h1m-56%201h1m1%200h1m2%200h2m1%200h1m1%200h2m2%200h1m1%200h1m1%200h3m3%200h2m1%200h3m3%200h1m1%200h1m2%200h2m1%200h5m3%200h1m1%200h4m-55%201h5m2%200h3m3%200h1m1%200h5m2%200h2m2%200h2m7%200h2m2%200h2m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m-51%201h5m1%200h3m1%200h3m2%200h1m4%200h5m1%200h1m1%200h3m1%200h2m1%200h2m1%200h3m1%200h5m2%200h2m-49%201h4m1%200h2m2%200h2m1%200h1m3%200h3m3%200h1m1%200h4m1%200h3m2%200h1m1%200h1m3%200h1m3%200h3m-55%201h7m1%200h1m2%200h2m2%200h8m3%200h1m1%200h1m1%200h2m1%200h2m1%200h3m1%200h1m1%200h1m2%200h1m1%200h2m1%200h1m1%200h1m2%200h1m-56%201h1m5%200h1m4%200h1m1%200h5m1%200h1m3%200h1m2%200h1m3%200h1m1%200h1m6%200h1m1%200h1m1%200h2m1%200h1m1%200h1m3%200h1m2%200h1m-56%201h1m1%200h3m1%200h1m1%200h1m2%200h1m1%200h5m1%200h2m3%200h11m1%200h1m5%200h4m2%200h5m1%200h1m1%200h1m-57%201h1m1%200h3m1%200h1m2%200h5m1%200h2m2%200h5m1%200h1m3%200h1m2%200h2m1%200h6m1%200h1m1%200h1m4%200h1m2%200h1m1%200h3m-57%201h1m1%200h3m1%200h1m4%200h1m1%200h2m1%200h1m1%200h2m1%200h1m1%200h3m2%200h1m1%200h2m1%200h1m1%200h1m2%200h4m2%200h2m1%200h1m4%200h3m-55%201h1m5%200h1m3%200h1m1%200h1m4%200h4m3%200h2m2%200h1m2%200h2m1%200h2m1%200h1m1%200h1m2%200h1m3%200h1m1%200h1m3%200h1m-53%201h7m1%200h2m1%200h1m1%200h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h2m3%200h3m1%200h2m1%200h2m2%200h1m1%200h2m2%200h1m2%200h1m2%200h1m1%200h1%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>河口湖のほとりから山の上へ。頂上からは富士山と湖が広く見える。</p>
+<ul>
+<li><strong>行き方：</strong> レッドラインの周遊バス、<strong>「遊覧船・ロープウェイ入口」</strong>で降りる。河口湖駅から約11分<span class="src">（富士急バス公式時刻表）</span>。または河口湖駅から<strong>歩いて約15分</strong>。</li>
+<li><strong>かかる時間：</strong> 1時間</li>
+<li><strong>料金：</strong> 往復 大人1,200円、こども600円。片道 大人800円、こども400円。</li>
+<li><strong>営業時間：</strong> 季節で変わる。だいたい<strong>8:30〜17:30</strong>。点検の日は短くなる。</li>
+<li><span class="src">（料金・営業時間・歩く時間は2026年11月3日 富士山パノラマロープウェイに電話で確認）</span></li>
+</ul>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/nenba.jpg"></div><div class="shade"></div><div class="pn">05</div><h3>西湖いやしの里根場</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E8%A5%BF%E6%B9%96%E3%81%84%E3%82%84%E3%81%97%E3%81%AE%E9%87%8C%E6%A0%B9%E5%A0%B4&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27204%27%20height%3D%27204%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h3m4%200h2m3%200h2m1%200h1m1%200h1m1%200h1m1%200h3m3%200h3m2%200h1m1%200h7m-49%201h1m5%200h1m1%200h2m1%200h1m2%200h9m1%200h1m2%200h1m2%200h1m1%200h1m4%200h4m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m5%200h1m2%200h2m3%200h3m1%200h1m1%200h1m1%200h4m1%200h5m1%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h3m1%200h2m6%200h4m2%200h3m2%200h1m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m2%200h1m1%200h1m6%200h1m1%200h1m1%200h6m1%200h1m1%200h3m3%200h1m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m5%200h1m1%200h3m1%200h2m1%200h2m3%200h3m1%200h1m4%200h1m2%200h1m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h4m1%200h1m3%200h1m2%200h1m1%200h1m3%200h3m3%200h1m1%200h1m1%200h1m2%200h1m-40%201h1m1%200h2m1%200h3m2%200h6m2%200h2m2%200h5m1%200h1m1%200h1m3%200h1m5%200h1m1%200h1m2%200h1m1%200h2m-49%201h1m3%200h2m1%200h2m1%200h1m3%200h1m2%200h3m1%200h2m2%200h1m1%200h2m1%200h1m1%200h2m1%200h3m4%200h1m2%200h2m-47%201h2m2%200h1m1%200h2m1%200h1m1%200h2m2%200h4m1%200h2m1%200h1m5%200h2m1%200h1m1%200h1m4%200h1m1%200h2m1%200h1m-45%201h1m1%200h1m1%200h1m3%200h2m1%200h1m2%200h3m1%200h3m1%200h5m2%200h1m1%200h2m3%200h5m1%200h3m1%200h1m1%200h1m-47%201h5m1%200h2m1%200h1m1%200h2m2%200h1m3%200h2m1%200h2m1%200h1m1%200h3m1%200h1m1%200h2m3%200h1m5%200h3m-49%201h2m3%200h1m4%200h8m2%200h1m5%200h4m1%200h1m4%200h1m1%200h1m2%200h1m1%200h1m1%200h1m2%200h1m-49%201h2m3%200h2m2%200h1m1%200h3m3%200h1m1%200h1m1%200h3m1%200h2m1%200h3m1%200h2m1%200h2m1%200h3m1%200h2m1%200h3m-47%201h1m6%200h2m3%200h1m1%200h2m1%200h2m7%200h4m1%200h2m3%200h1m6%200h2m2%200h1m-45%201h1m1%200h3m3%200h1m1%200h2m1%200h1m1%200h1m2%200h2m1%200h3m1%200h4m1%200h2m1%200h2m1%200h1m2%200h6m-46%201h3m2%200h1m1%200h1m2%200h2m1%200h1m1%200h2m1%200h1m2%200h1m2%200h1m1%200h1m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m1%200h2m-46%201h2m2%200h3m3%200h1m1%200h1m1%200h3m1%200h1m2%200h3m3%200h1m5%200h1m1%200h4m3%200h1m1%200h1m1%200h2m-49%201h1m1%200h2m5%200h1m1%200h2m1%200h3m1%200h4m1%200h4m1%200h1m1%200h1m2%200h7m3%200h1m1%200h1m-43%201h1m2%200h1m3%200h2m5%200h2m1%200h1m7%200h4m2%200h1m3%200h2m1%200h1m1%200h1m1%200h1m1%200h1m-41%201h1m1%200h1m3%200h3m2%200h1m10%200h4m2%200h1m6%200h3m2%200h1m-48%201h1m1%200h1m1%200h6m1%200h2m1%200h3m3%200h1m1%200h5m2%200h4m1%200h2m3%200h6m2%200h1m-48%201h1m3%200h1m3%200h1m3%200h2m1%200h2m1%200h5m3%200h1m1%200h2m1%200h1m1%200h2m3%200h3m3%200h4m-47%201h1m2%200h1m1%200h1m1%200h2m1%200h1m3%200h3m1%200h4m1%200h1m1%200h1m2%200h3m3%200h4m1%200h1m1%200h1m1%200h5m-47%201h3m3%200h1m1%200h1m1%200h1m1%200h1m2%200h2m1%200h1m1%200h1m3%200h2m3%200h3m3%200h2m1%200h1m3%200h2m1%200h2m-49%201h2m1%200h8m1%200h1m4%200h2m2%200h8m5%200h2m1%200h2m1%200h5m1%200h1m-43%201h2m1%200h1m1%200h1m3%200h3m2%200h1m1%200h3m1%200h3m1%200h1m1%200h1m1%200h2m3%200h1m3%200h1m3%200h1m1%200h2m-49%201h1m1%200h3m1%200h1m1%200h1m1%200h2m2%200h2m3%200h1m2%200h1m1%200h4m2%200h4m4%200h1m1%200h1m2%200h1m2%200h2m-47%201h3m5%200h1m1%200h1m2%200h2m7%200h1m1%200h1m2%200h1m3%200h1m1%200h4m2%200h2m1%200h1m1%200h2m1%200h1m-48%201h1m2%200h1m1%200h2m2%200h1m1%200h1m1%200h3m1%200h2m4%200h2m1%200h1m5%200h3m2%200h1m2%200h3m1%200h4m-49%201h1m1%200h3m5%200h2m1%200h2m2%200h2m2%200h2m5%200h1m2%200h1m1%200h1m2%200h4m1%200h1m2%200h1m3%200h1m-46%201h1m2%200h2m1%200h1m1%200h1m1%200h1m3%200h5m5%200h3m4%200h1m5%200h3m1%200h1m2%200h1m-48%201h4m3%200h1m1%200h2m2%200h2m1%200h3m2%200h1m1%200h3m3%200h2m2%200h1m1%200h2m4%200h1m-42%201h1m2%200h1m2%200h3m5%200h3m2%200h1m1%200h2m3%200h7m1%200h2m4%200h2m1%200h2m2%200h1m-48%201h1m2%200h3m1%200h1m1%200h2m2%200h4m6%200h1m2%200h2m1%200h2m1%200h5m1%200h2m2%200h1m2%200h4m-49%201h3m2%200h2m4%200h3m1%200h1m1%200h5m1%200h1m1%200h1m1%200h1m1%200h2m5%200h1m1%200h4m1%200h2m1%200h1m1%200h1m-48%201h1m3%200h1m1%200h4m2%200h2m2%200h1m2%200h1m1%200h2m1%200h2m4%200h2m4%200h2m2%200h5m1%200h2m-48%201h1m3%200h3m1%200h3m1%200h5m3%200h1m1%200h1m1%200h1m4%200h3m2%200h1m1%200h2m2%200h1m2%200h3m-46%201h3m5%200h1m1%200h1m1%200h1m1%200h1m1%200h3m1%200h2m3%200h5m1%200h2m3%200h2m1%200h1m6%200h2m-49%201h3m3%200h2m1%200h1m2%200h1m1%200h2m2%200h1m3%200h5m5%200h2m1%200h1m4%200h8m-40%201h1m2%200h2m1%200h3m4%200h2m3%200h1m7%200h2m1%200h1m1%200h2m3%200h5m-49%201h7m1%200h2m1%200h4m2%200h1m4%200h1m1%200h1m1%200h1m2%200h1m1%200h1m2%200h2m1%200h2m1%200h1m1%200h1m1%200h1m3%200h1m-49%201h1m5%200h1m1%200h1m1%200h2m1%200h2m5%200h1m1%200h1m3%200h3m4%200h1m1%200h6m3%200h2m-46%201h1m1%200h3m1%200h1m2%200h1m1%200h1m2%200h2m3%200h2m1%200h8m3%200h3m3%200h6m1%200h3m-49%201h1m1%200h3m1%200h1m1%200h1m1%200h3m1%200h1m1%200h4m1%200h3m1%200h2m3%200h1m1%200h2m1%200h1m1%200h1m2%200h1m2%200h2m2%200h2m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m3%200h3m2%200h1m2%200h2m3%200h2m1%200h2m3%200h1m2%200h1m1%200h3m1%200h2m-49%201h1m5%200h1m2%200h1m2%200h1m1%200h3m1%200h2m2%200h2m5%200h2m1%200h3m8%200h1m1%200h2m-47%201h7m1%200h4m1%200h1m2%200h2m1%200h3m3%200h2m3%200h2m1%200h5m1%200h1m1%200h1m3%200h1m1%200h2%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>富士山を背にした、かやぶき屋根の家が並ぶ村を再現した場所。</p>
+<ul>
+<li><strong>行き方：</strong> グリーンラインの周遊バス、<strong>「西湖いやしの里根場」</strong>で降りる。河口湖駅から約40分。30分おき。駅発の最終16:40。<span class="src">（富士急バス公式時刻表）</span></li>
+<li><strong>かかる時間：</strong> 1〜1.5時間</li>
+<li><strong>料金：</strong> 高校生以上500円、小中学生250円、小学校に入る前の子は無料。</li>
+<li><strong>営業時間：</strong> 11月まで9:00〜17:00（最終入場16:30）。12〜2月9:30〜16:30（最終入場16:00）。</li>
+<li><span class="src">（入場料と営業時間は2026年11月3日 西湖いやしの里根場に電話で確認）</span></li>
+</ul>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/fifth-station.jpg"></div><div class="shade"></div><div class="pn">06</div><h3>富士スバルライン五合目</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%8C%E5%A3%AB%E3%82%B9%E3%83%90%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%B3%E4%BA%94%E5%90%88%E7%9B%AE&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m3%200h2m2%200h2m1%200h2m1%200h2m1%200h1m1%200h2m1%200h1m1%200h3m4%200h1m3%200h2m3%200h7m-53%201h1m5%200h1m4%200h1m3%200h3m1%200h2m1%200h1m3%200h2m5%200h3m2%200h1m1%200h1m1%200h2m2%200h1m5%200h1m-53%201h1m1%200h3m1%200h1m1%200h3m2%200h1m2%200h1m3%200h1m1%200h2m1%200h2m3%200h1m1%200h1m2%200h1m1%200h3m3%200h1m2%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m1%200h1m1%200h6m2%200h3m2%200h1m7%200h1m3%200h4m2%200h2m1%200h1m1%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m3%200h1m3%200h2m1%200h5m1%200h2m4%200h2m3%200h2m3%200h1m1%200h3m1%200h1m-53%201h1m5%200h1m1%200h2m2%200h1m2%200h2m2%200h1m1%200h1m2%200h1m3%200h1m2%200h3m1%200h2m1%200h1m3%200h1m3%200h1m5%200h1m-53%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-45%201h1m1%200h1m4%200h2m4%200h2m1%200h1m3%200h5m4%200h2m1%200h3m-43%201h1m1%200h5m2%200h2m2%200h2m2%200h1m3%200h1m2%200h5m1%200h2m4%200h1m1%200h2m1%200h1m1%200h2m1%200h5m-49%201h4m1%200h16m2%200h1m2%200h1m1%200h2m1%200h1m2%200h1m4%200h2m2%200h1m1%200h1m1%200h2m1%200h1m-53%201h7m1%200h1m3%200h2m3%200h1m3%200h3m3%200h1m4%200h1m1%200h5m2%200h1m1%200h1m2%200h1m1%200h2m-50%201h2m1%200h1m3%200h1m3%200h2m2%200h4m5%200h2m3%200h4m5%200h4m1%200h1m4%200h1m2%200h1m-52%201h2m3%200h2m1%200h3m1%200h1m3%200h2m3%200h1m1%200h2m1%200h1m3%200h1m5%200h2m5%200h2m2%200h6m-53%201h1m1%200h3m3%200h1m1%200h1m2%200h3m1%200h2m1%200h3m1%200h1m2%200h1m2%200h2m3%200h1m4%200h3m4%200h3m2%200h1m-53%201h1m1%200h5m1%200h1m1%200h4m3%200h1m3%200h2m1%200h2m4%200h1m1%200h2m2%200h3m1%200h1m2%200h1m2%200h1m1%200h2m1%200h1m-45%201h1m1%200h1m1%200h2m3%200h1m1%200h4m1%200h2m5%200h1m2%200h1m5%200h2m1%200h2m1%200h1m2%200h1m-45%201h3m1%200h1m1%200h3m1%200h3m2%200h1m1%200h1m1%200h4m2%200h3m1%200h2m1%200h1m1%200h1m2%200h1m2%200h7m-50%201h1m1%200h2m4%200h4m3%200h1m2%200h1m1%200h2m1%200h1m1%200h6m3%200h2m3%200h1m1%200h2m1%200h1m1%200h3m1%200h2m-52%201h1m1%200h2m1%200h1m1%200h1m2%200h2m1%200h2m1%200h1m1%200h3m1%200h1m5%200h1m3%200h6m4%200h1m2%200h4m1%200h1m-50%201h3m2%200h2m1%200h1m2%200h1m1%200h2m1%200h1m5%200h1m3%200h3m2%200h1m3%200h4m1%200h1m1%200h2m2%200h1m3%200h1m-52%201h1m2%200h3m1%200h1m2%200h2m1%200h1m2%200h1m1%200h3m1%200h1m1%200h2m1%200h4m2%200h1m1%200h3m2%200h1m1%200h2m2%200h5m-51%201h3m5%200h1m2%200h2m1%200h1m4%200h1m2%200h1m2%200h1m2%200h2m4%200h3m1%200h1m2%200h2m1%200h1m1%200h2m1%200h3m-53%201h3m3%200h2m12%200h2m1%200h3m1%200h1m2%200h1m1%200h5m1%200h1m1%200h1m2%200h2m1%200h4m1%200h1m-51%201h2m4%200h1m1%200h1m1%200h1m2%200h1m2%200h1m2%200h1m3%200h1m4%200h2m1%200h2m1%200h1m1%200h4m1%200h3m4%200h1m2%200h1m-51%201h1m1%200h6m3%200h1m1%200h2m1%200h3m2%200h9m3%200h5m1%200h8m2%200h1m-50%201h1m1%200h1m3%200h1m1%200h1m2%200h1m1%200h1m4%200h1m1%200h1m1%200h1m3%200h5m2%200h3m2%200h5m3%200h2m2%200h1m-53%201h5m1%200h1m1%200h1m1%200h1m1%200h2m1%200h4m5%200h1m1%200h1m1%200h1m1%200h4m1%200h1m2%200h2m1%200h1m1%200h2m1%200h1m1%200h1m2%200h1m-48%201h1m3%200h1m1%200h1m1%200h1m2%200h3m2%200h1m3%200h1m3%200h3m1%200h4m1%200h6m1%200h1m3%200h2m-50%201h9m4%200h2m2%200h1m2%200h1m2%200h9m1%200h1m2%200h2m1%200h1m1%200h1m2%200h9m-53%201h2m2%200h1m2%200h2m5%200h1m3%200h4m1%200h5m1%200h5m1%200h2m3%200h3m1%200h1m2%200h2m2%200h2m-53%201h1m3%200h6m5%200h1m1%200h3m7%200h2m1%200h1m3%200h3m1%200h2m1%200h1m3%200h1m2%200h2m-50%201h1m2%200h3m3%200h2m2%200h3m3%200h1m5%200h1m1%200h1m2%200h4m1%200h1m3%200h2m1%200h1m1%200h5m-49%201h1m1%200h1m1%200h4m1%200h4m1%200h5m5%200h1m5%200h1m2%200h2m1%200h1m4%200h2m1%200h4m2%200h3m-53%201h1m1%200h4m1%200h2m2%200h4m4%200h1m1%200h1m3%200h1m4%200h2m3%200h2m4%200h2m1%200h5m1%200h3m-53%201h1m1%200h1m3%200h1m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m5%200h3m1%200h2m1%200h1m1%200h2m1%200h4m3%200h1m2%200h1m2%200h1m-51%201h1m1%200h1m1%200h1m2%200h1m2%200h2m2%200h2m1%200h2m5%200h1m1%200h1m2%200h1m2%200h1m1%200h1m3%200h4m1%200h3m1%200h1m3%200h1m-51%201h1m1%200h3m2%200h2m2%200h1m1%200h1m1%200h1m6%200h2m2%200h1m1%200h2m4%200h3m2%200h2m1%200h2m2%200h3m-51%201h1m1%200h3m2%200h2m2%200h1m5%200h3m1%200h1m3%200h3m1%200h3m3%200h2m2%200h2m1%200h1m1%200h1m1%200h3m1%200h1m1%200h1m-52%201h1m1%200h2m1%200h2m2%200h2m1%200h1m2%200h2m4%200h1m4%200h3m1%200h1m1%200h4m1%200h1m1%200h2m5%200h2m2%200h1m-52%201h3m1%200h1m2%200h1m1%200h1m1%200h1m3%200h1m1%200h3m1%200h2m2%200h3m1%200h4m1%200h1m2%200h1m1%200h6m1%200h3m-48%201h1m3%200h2m1%200h1m2%200h3m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m4%200h2m3%200h3m4%200h2m2%200h2m2%200h2m-51%201h2m1%200h1m1%200h1m1%200h4m4%200h1m2%200h1m1%200h2m1%200h2m1%200h1m3%200h2m4%200h2m4%200h1m1%200h1m3%200h1m3%200h1m-53%201h2m1%200h4m1%200h1m7%200h1m1%200h1m1%200h1m3%200h1m2%200h3m1%200h1m1%200h3m2%200h1m2%200h1m3%200h1m4%200h2m-51%201h2m4%200h1m3%200h3m6%200h1m2%200h5m1%200h2m1%200h1m2%200h1m1%200h1m2%200h4m1%200h2m1%200h1m-46%201h1m2%200h1m1%200h2m2%200h1m3%200h1m1%200h4m2%200h7m2%200h2m1%200h4m4%200h5m1%200h1m-43%201h2m2%200h2m5%200h1m2%200h1m1%200h1m3%200h1m1%200h2m1%200h1m1%200h3m1%200h1m1%200h4m3%200h2m1%200h2m-53%201h7m2%200h2m2%200h1m1%200h2m1%200h1m2%200h1m2%200h1m1%200h1m1%200h2m1%200h6m1%200h3m2%200h2m1%200h1m1%200h1m-49%201h1m5%200h1m1%200h1m1%200h1m2%200h1m1%200h2m2%200h2m2%200h2m3%200h6m2%200h2m2%200h5m3%200h2m1%200h1m-52%201h1m1%200h3m1%200h1m1%200h5m1%200h1m1%200h1m1%200h1m2%200h1m1%200h9m2%200h4m1%200h1m1%200h1m1%200h9m-52%201h1m1%200h3m1%200h1m1%200h2m1%200h3m4%200h1m9%200h1m1%200h1m1%200h2m1%200h3m1%200h1m2%200h3m4%200h1m1%200h2m-53%201h1m1%200h3m1%200h1m1%200h4m2%200h1m1%200h8m2%200h2m1%200h1m1%200h6m2%200h2m2%200h1m1%200h1m2%200h1m1%200h3m-53%201h1m5%200h1m2%200h1m3%200h1m2%200h2m9%200h1m1%200h1m2%200h2m2%200h2m1%200h4m1%200h2m3%200h1m1%200h1m-52%201h7m1%200h5m1%200h2m2%200h1m3%200h1m1%200h1m3%200h1m6%200h3m4%200h2m1%200h2m1%200h1m1%200h1%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>バスで富士山そのものの中腹まで上がる。</p>
+<ul>
+<li><strong>行き方：</strong> 河口湖駅から富士急の直行バスで片道<strong>約1時間</strong>。道路が開いていればバスは走る。山梨県が富士スバルラインを通行止めにしたとき（悪天候や雪など）は、バスも走らない。<span class="src">（2026年11月3日 富士急バスに電話で確認）</span></li>
+<li><strong>かかる時間：</strong> 1.5〜2時間</li>
+<li><strong>料金：</strong> バス大人<strong>片道2,000円</strong>。<span class="src">（2026年11月3日 富士急バスに電話で確認）</span></li>
+<li><strong>知っておくと便利：</strong> 行く前に道路が開いているか確かめること。</li>
+</ul>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/fujiq.jpg"></div><div class="shade"></div><div class="pn">07</div><h3>富士急ハイランド</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%8C%E5%A3%AB%E6%80%A5%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27204%27%20height%3D%27204%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h4m2%200h1m1%200h1m1%200h3m2%200h1m1%200h2m2%200h5m2%200h1m3%200h1m1%200h7m-49%201h1m5%200h1m2%200h1m1%200h4m1%200h1m3%200h4m1%200h3m1%200h1m2%200h1m1%200h2m2%200h3m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m3%200h1m4%200h1m1%200h1m1%200h1m2%200h2m1%200h4m1%200h1m3%200h1m1%200h1m2%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m2%200h2m1%200h4m3%200h1m1%200h3m1%200h1m2%200h1m3%200h1m1%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m2%200h3m3%200h6m2%200h1m1%200h2m1%200h2m5%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m1%200h1m1%200h2m1%200h2m3%200h2m1%200h2m3%200h2m4%200h1m1%200h3m1%200h1m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h5m1%200h1m1%200h7m3%200h1m2%200h1m4%200h1m1%200h1m1%200h1m1%200h1m-41%201h1m3%200h1m1%200h3m1%200h2m1%200h2m7%200h5m2%200h1m2%200h2m2%200h1m1%200h8m2%200h1m-48%201h1m1%200h3m1%200h3m1%200h1m1%200h4m2%200h2m5%200h2m2%200h3m2%200h2m1%200h2m2%200h1m-43%201h2m4%200h3m3%200h1m1%200h1m1%200h1m3%200h1m3%200h1m1%200h5m1%200h2m4%200h2m1%200h2m3%200h1m-47%201h1m1%200h2m3%200h2m1%200h5m1%200h3m2%200h2m1%200h1m2%200h1m4%200h2m1%200h2m1%200h1m1%200h3m1%200h5m-49%201h2m1%200h1m1%200h3m2%200h1m2%200h4m1%200h1m1%200h1m1%200h1m1%200h1m4%200h2m1%200h1m2%200h6m2%200h6m-49%201h3m4%200h1m1%200h4m1%200h4m1%200h2m2%200h6m1%200h1m4%200h1m2%200h1m3%200h1m2%200h1m1%200h1m-46%201h3m1%200h1m1%200h1m2%200h1m1%200h1m5%200h1m2%200h1m3%200h3m1%200h3m3%200h1m3%200h3m3%200h1m-47%201h1m3%200h2m1%200h2m2%200h2m3%200h1m1%200h1m2%200h4m4%200h1m1%200h2m2%200h3m2%200h3m1%200h4m-48%201h1m1%200h5m1%200h3m1%200h1m1%200h1m1%200h6m2%200h1m1%200h2m4%200h2m1%200h4m1%200h3m1%200h3m-47%201h1m1%200h2m1%200h1m1%200h3m2%200h4m1%200h1m2%200h3m2%200h3m1%200h2m1%200h2m1%200h2m1%200h2m1%200h5m2%200h1m-49%201h3m1%200h3m3%200h2m2%200h2m1%200h1m1%200h1m3%200h1m1%200h3m1%200h5m3%200h7m1%200h2m-47%201h3m1%200h2m1%200h1m1%200h1m1%200h1m5%200h3m2%200h3m2%200h1m2%200h1m1%200h1m2%200h3m2%200h1m2%200h2m1%200h1m-47%201h2m2%200h3m1%200h1m2%200h1m5%200h2m3%200h1m1%200h3m2%200h1m1%200h2m3%200h1m2%200h10m-48%201h2m1%200h2m2%200h7m1%200h1m1%200h4m3%200h9m1%200h1m1%200h3m2%200h1m2%200h1m2%200h1m-48%201h1m1%200h8m1%200h3m1%200h2m3%200h11m1%200h1m1%200h1m2%200h1m1%200h7m-46%201h4m3%200h1m1%200h2m3%200h1m4%200h1m1%200h1m3%200h3m2%200h2m1%200h2m1%200h2m1%200h1m3%200h1m1%200h1m-47%201h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h3m1%200h2m5%200h1m1%200h1m1%200h2m1%200h5m1%200h2m2%200h2m1%200h1m1%200h1m1%200h3m-48%201h2m1%200h1m3%200h1m1%200h1m1%200h2m1%200h1m2%200h3m1%200h1m3%200h2m1%200h2m1%200h2m1%200h2m1%200h1m1%200h1m3%200h2m-46%201h1m2%200h8m1%200h5m1%200h2m2%200h5m1%200h2m1%200h1m1%200h2m3%200h7m1%200h2m-48%201h1m4%200h1m2%200h1m1%200h1m5%200h1m1%200h1m1%200h2m1%200h1m5%200h1m2%200h6m2%200h1m1%200h1m2%200h2m-46%201h1m2%200h6m2%200h1m1%200h1m3%200h3m1%200h3m1%200h2m1%200h1m2%200h1m1%200h4m2%200h3m3%200h1m1%200h1m-49%201h1m1%200h3m2%200h3m1%200h1m2%200h2m6%200h1m1%200h3m3%200h1m4%200h1m1%200h2m2%200h4m-45%201h1m1%200h1m1%200h1m1%200h1m7%200h2m2%200h1m1%200h1m1%200h1m2%200h1m1%200h4m2%200h1m2%200h1m1%200h1m1%200h2m-42%201h1m1%200h2m1%200h1m3%200h1m1%200h1m3%200h6m2%200h1m2%200h2m1%200h1m1%200h2m2%200h2m3%200h1m1%200h1m1%200h5m-49%201h2m1%200h1m1%200h2m1%200h2m1%200h3m1%200h3m1%200h1m1%200h2m1%200h1m1%200h2m1%200h9m2%200h2m4%200h2m-43%201h1m2%200h3m1%200h1m1%200h1m3%200h4m1%200h2m1%200h5m1%200h2m4%200h2m1%200h1m1%200h3m-42%201h3m2%200h1m2%200h1m2%200h2m1%200h4m3%200h1m1%200h5m1%200h1m4%200h2m1%200h1m1%200h1m1%200h3m-47%201h2m2%200h1m1%200h1m2%200h1m2%200h2m1%200h2m3%200h2m7%200h3m1%200h1m1%200h3m2%200h3m2%200h1m1%200h1m-48%201h6m2%200h2m1%200h3m1%200h1m1%200h1m5%200h2m3%200h5m2%200h2m2%200h2m3%200h2m1%200h1m-48%201h1m2%200h2m1%200h1m1%200h2m4%200h6m1%200h3m1%200h1m2%200h2m1%200h1m2%200h2m1%200h1m5%200h2m-45%201h1m3%200h2m5%200h5m1%200h2m7%200h1m1%200h2m2%200h1m4%200h2m3%200h2m1%200h2m-47%201h3m3%200h2m2%200h2m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m4%200h7m2%200h2m3%200h2m-48%201h3m3%200h6m1%200h1m2%200h1m2%200h1m1%200h6m2%200h5m2%200h2m2%200h7m1%200h1m-41%201h1m3%200h1m3%200h1m3%200h3m3%200h2m2%200h2m1%200h1m1%200h6m3%200h2m1%200h1m-48%201h7m1%200h1m2%200h2m3%200h3m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m1%200h2m1%200h3m1%200h1m1%200h1m1%200h1m1%200h2m-48%201h1m5%200h1m2%200h1m1%200h4m1%200h2m3%200h2m3%200h1m5%200h1m1%200h4m2%200h1m3%200h1m1%200h1m-47%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m2%200h1m1%200h6m1%200h2m1%200h2m1%200h2m1%200h7m2%200h1m-48%201h1m1%200h3m1%200h1m3%200h3m4%200h1m1%200h2m1%200h2m3%200h1m2%200h2m1%200h1m1%200h1m2%200h3m4%200h1m2%200h1m-49%201h1m1%200h3m1%200h1m2%200h1m1%200h1m2%200h2m3%200h1m1%200h1m4%200h3m1%200h5m4%200h3m1%200h1m2%200h3m-49%201h1m5%200h1m2%200h1m4%200h1m2%200h2m2%200h2m2%200h2m3%200h1m1%200h1m1%200h1m1%200h1m2%200h3m3%200h3m-48%201h7m1%200h2m3%200h1m3%200h1m7%200h3m4%200h1m2%200h2m1%200h1m1%200h2m1%200h6%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>富士山のふもとの遊園地。ジェットコースターで有名。</p>
+<ul>
+<li><strong>行き方：</strong> 富士急行線<strong>「富士急ハイランド駅」</strong>（河口湖の1つ手前）。富士回遊も止まる。バスタ新宿からの高速バスも富士急ハイランドに止まる。<span class="src">（富士急行線・ハイウェイバスドットコム公式で2026年11月に確認）</span></li>
+<li><strong>かかる時間：</strong> 半日〜1日</li>
+<li><strong>料金：</strong> <strong>入園無料</strong>。乗り物は有料（園内の券売機で1回券、または乗り放題パス）。パスの値段は日によって変わる：</li>
+</ul>
+<table class="keep">
+<thead>
+<tr>
+<th>パス</th>
+<th>大人（18〜64歳）</th>
+<th>中高生</th>
+<th>小学生</th>
+<th>1歳以上の幼児・65歳以上</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ワンデイパス（1日乗り放題）</td>
+<td>6,000〜7,900円</td>
+<td>5,500〜7,400円</td>
+<td>4,400〜5,100円</td>
+<td>2,100〜2,600円</td>
+</tr>
+<tr>
+<td>アフタヌーンパス（13時から）</td>
+<td>4,100〜6,000円</td>
+<td>3,800〜5,700円</td>
+<td>3,500〜4,200円</td>
+<td>1,700〜2,100円</td>
+</tr>
+</tbody>
+</table>
+<p>ネットか園内で買える。買ったあとは払い戻しも変更もできない。パスで乗れない乗り物もある。行く前に公式サイトの月ごとの料金カレンダーを見ること。<span class="src">（富士急ハイランド公式で2026年11月に確認）</span></p>
+<ul>
+<li><strong>営業時間：</strong> 毎日変わり、<strong>休園日もある</strong>。たとえば2027年1月は、お正月は9:00〜19:00、ふだんは10:00〜17:00が多く、水曜・木曜にいくつか休園日がある（1月13・14・20・21・27・28日）。点検で止まる乗り物がある日も。<strong>行く前に必ず公式サイトの月ごとのカレンダーを見ること。</strong><span class="src">（富士急ハイランド公式、2027年1月のカレンダー、2026年11月に確認）</span></li>
+<li><strong>工事で運休中：</strong> 観覧車（2027年1月31日まで）、「テンテコマイ」（2027年7月下旬まで・予定）、「レッドタワー」（当分のあいだ）。<span class="src">（富士急ハイランド公式）</span></li>
+</ul>
+<div class="place"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/motosu.jpg"></div><div class="shade"></div><div class="pn">08</div><h3>本栖湖（千円札の景色）</h3><a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9C%AC%E6%A0%96%E6%B9%96%20%E6%B5%A9%E5%BA%B5%E8%8D%98&travelmode=transit"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27204%27%20height%3D%27204%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m2%200h1m1%200h2m2%200h2m2%200h1m1%200h1m1%200h1m6%200h2m1%200h1m1%200h3m2%200h1m1%200h7m-49%201h1m5%200h1m2%200h1m1%200h1m2%200h2m6%200h2m1%200h1m1%200h1m1%200h2m5%200h5m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m6%200h1m2%200h2m3%200h4m1%200h2m6%200h1m2%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m4%200h1m2%200h2m1%200h1m4%200h4m1%200h3m2%200h4m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h4m1%200h2m3%200h6m3%200h2m3%200h3m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m1%200h2m3%200h2m1%200h1m1%200h2m2%200h1m3%200h1m4%200h1m1%200h6m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h1m1%200h1m1%200h2m1%200h1m5%200h2m3%200h1m1%200h1m1%200h1m4%200h1m2%200h1m-39%201h1m1%200h5m2%200h1m1%200h1m3%200h3m2%200h8m1%200h1m1%200h1m1%200h2m1%200h2m2%200h1m1%200h5m-46%201h2m1%200h2m2%200h1m4%200h1m1%200h2m1%200h2m1%200h5m4%200h2m1%200h1m1%200h3m3%200h3m1%200h2m-47%201h1m1%200h2m2%200h2m2%200h1m2%200h2m5%200h2m2%200h1m1%200h2m5%200h4m1%200h4m1%200h2m2%200h2m-49%201h1m6%200h1m2%200h1m1%200h2m2%200h2m1%200h1m1%200h1m1%200h1m3%200h2m1%200h1m1%200h1m7%200h1m3%200h2m-45%201h4m1%200h1m1%200h2m1%200h1m2%200h2m1%200h2m2%200h2m1%200h1m2%200h1m3%200h1m3%200h2m1%200h2m6%200h3m-46%201h1m4%200h3m8%200h2m1%200h3m3%200h1m1%200h4m1%200h1m6%200h1m3%200h2m-48%201h2m1%200h2m1%200h3m2%200h3m1%200h1m2%200h1m1%200h3m3%200h2m1%200h1m1%200h2m1%200h2m1%200h2m8%200h2m-49%201h1m2%200h3m1%200h3m1%200h2m1%200h2m3%200h2m1%200h1m3%200h2m1%200h1m4%200h1m1%200h1m7%200h1m3%200h1m-49%201h1m3%200h1m1%200h2m1%200h2m1%200h2m1%200h3m1%200h3m2%200h1m3%200h1m2%200h5m1%200h7m1%200h2m-45%201h3m2%200h6m1%200h3m1%200h2m2%200h1m2%200h1m1%200h3m2%200h1m1%200h1m2%200h1m3%200h2m-40%201h1m1%200h6m1%200h3m1%200h4m2%200h3m3%200h1m1%200h4m1%200h1m2%200h2m3%200h1m1%200h1m1%200h2m-48%201h1m1%200h2m2%200h5m1%200h1m2%200h1m1%200h1m6%200h5m2%200h1m1%200h1m2%200h1m3%200h4m3%200h1m-48%201h1m2%200h5m4%200h4m2%200h4m1%200h1m1%200h2m1%200h1m3%200h1m2%200h3m1%200h3m3%200h2m-46%201h2m1%200h1m4%200h1m1%200h1m4%200h2m6%200h3m1%200h3m3%200h2m4%200h4m2%200h1m-48%201h1m1%200h1m1%200h9m3%200h1m1%200h1m1%200h9m4%200h2m3%200h1m1%200h6m2%200h1m-47%201h1m1%200h1m3%200h2m3%200h2m1%200h1m5%200h1m3%200h2m1%200h2m5%200h3m1%200h1m3%200h1m2%200h2m-48%201h4m1%200h1m1%200h2m3%200h3m1%200h1m1%200h4m1%200h1m1%200h1m2%200h3m3%200h4m1%200h1m1%200h1m1%200h5m-49%201h1m2%200h2m3%200h5m1%200h2m5%200h2m3%200h1m2%200h3m1%200h1m1%200h3m1%200h2m3%200h1m-45%201h1m1%200h7m2%200h1m1%200h1m1%200h1m2%200h2m2%200h5m3%200h2m2%200h3m1%200h9m1%200h1m-49%201h2m1%200h1m1%200h1m1%200h1m5%200h1m3%200h1m2%200h3m1%200h1m3%200h3m1%200h1m4%200h1m2%200h1m1%200h1m2%200h1m1%200h2m-49%201h1m1%200h1m2%200h8m2%200h2m1%200h2m2%200h1m1%200h2m3%200h3m3%200h3m1%200h8m1%200h1m-48%201h3m1%200h1m1%200h1m1%200h1m5%200h1m5%200h1m1%200h1m3%200h1m2%200h4m1%200h1m3%200h1m2%200h1m3%200h1m-46%201h4m1%200h2m3%200h4m2%200h3m2%200h1m2%200h1m1%200h1m5%200h3m2%200h2m1%200h3m2%200h3m-49%201h1m1%200h2m8%200h1m3%200h2m3%200h3m2%200h1m3%200h2m1%200h1m2%200h1m1%200h1m2%200h1m1%200h1m3%200h1m-48%201h1m2%200h1m2%200h1m1%200h1m3%200h1m2%200h1m1%200h1m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m5%200h2m1%200h1m1%200h1m1%200h5m-45%201h2m2%200h3m1%200h2m2%200h3m1%200h1m1%200h2m1%200h2m4%200h2m1%200h1m2%200h2m2%200h2m-42%201h1m5%200h1m1%200h1m3%200h1m1%200h1m1%200h3m1%200h2m1%200h2m2%200h1m1%200h2m5%200h5m1%200h1m1%200h2m1%200h2m-49%201h2m1%200h3m4%200h1m4%200h2m4%200h6m1%200h2m5%200h1m1%200h2m1%200h1m6%200h2m-49%201h3m1%200h1m1%200h3m1%200h2m1%200h1m7%200h1m1%200h1m1%200h1m1%200h1m1%200h3m4%200h1m1%200h4m1%200h2m1%200h3m-49%201h2m1%200h2m2%200h1m1%200h1m6%200h2m1%200h1m1%200h2m1%200h1m4%200h2m1%200h2m1%200h3m1%200h1m3%200h1m-43%201h1m3%200h4m2%200h1m4%200h4m2%200h3m8%200h2m1%200h1m1%200h7m3%200h1m-48%201h3m3%200h1m1%200h3m1%200h3m1%200h1m1%200h1m1%200h2m3%200h5m1%200h3m2%200h2m1%200h1m6%200h2m-49%201h3m3%200h1m1%200h1m1%200h2m3%200h1m2%200h1m1%200h1m1%200h6m1%200h2m5%200h1m1%200h7m1%200h1m-39%201h1m3%200h1m1%200h1m1%200h1m2%200h1m2%200h1m3%200h3m1%200h3m2%200h2m3%200h1m3%200h1m2%200h1m-48%201h7m2%200h1m2%200h1m1%200h2m1%200h2m2%200h2m1%200h1m1%200h1m2%200h1m3%200h1m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m3%200h1m-49%201h1m5%200h1m1%200h3m1%200h1m1%200h1m3%200h1m2%200h2m3%200h1m1%200h3m1%200h1m4%200h1m2%200h1m3%200h2m1%200h2m-49%201h1m1%200h3m1%200h1m1%200h2m2%200h1m5%200h1m2%200h6m2%200h3m3%200h3m2%200h5m1%200h2m-48%201h1m1%200h3m1%200h1m1%200h1m2%200h1m1%200h2m1%200h1m2%200h5m5%200h2m1%200h1m2%200h1m1%200h1m1%200h6m2%200h1m-48%201h1m1%200h3m1%200h1m1%200h3m1%200h2m2%200h2m2%200h1m2%200h3m1%200h1m2%200h4m1%200h2m4%200h3m1%200h1m1%200h2m-49%201h1m5%200h1m2%200h3m2%200h1m1%200h6m1%200h2m2%200h1m1%200h1m4%200h1m1%200h2m1%200h2m1%200h1m5%200h1m-49%201h7m1%200h1m4%200h1m3%200h1m1%200h2m4%200h1m2%200h1m2%200h4m1%200h1m2%200h1m1%200h1m3%200h4%27%2F%3E%3C%2Fsvg%3E"><span>NAVI</span></a></div>
+<p>旧千円札の裏に描かれた富士山の景色。</p>
+<ul>
+<li><strong>行き方：</strong> ブルーラインの周遊バスで<strong>「本栖湖観光案内所」</strong>へ（河口湖駅から約1時間、大人1,470円）。そこから<strong>歩いて約1時間</strong>で<strong>浩庵荘</strong>の近くの景色の場所へ。道に迷ったら、地元の人にこの漢字を見せること。<span class="src">（降りるバス停・料金・歩く時間は2026年11月2日 富士急バスに電話で確認）</span>バスは約1時間に1本。河口湖駅発の最終15:35、本栖湖観光案内所発の最終16:45。<span class="src">（富士急バス公式時刻表）</span></li>
+<li><strong>計画は慎重に：</strong> 往復それぞれ1時間歩くので、ここで約3時間かかる。朝のバスで行き、15:30ごろには景色の場所から歩いて戻り始めないと最終バスに乗り遅れる。</li>
+<li><strong>かかる時間：</strong> 歩きを入れて約3時間（＋バスの待ち時間）</li>
+<li><strong>料金：</strong> 無料</li>
+<li><strong>知っておくと便利：</strong> 毎年春、湖の近くの<strong>富士本栖湖リゾート</strong>で<strong>富士芝桜まつり</strong>がある。富士山の前に約50万株のピンクの芝桜。2026年は4月11日〜5月24日（花の具合で毎年変わる）。日にちと入園料は富士本栖湖リゾートの公式サイトで確かめること。<span class="src">（富士本栖湖リゾート公式で2026年11月に確認）</span></li>
+</ul>
+<div class="opener"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/museum-itchiku.jpg"></div><div class="shade"></div><div class="lbl">CHAPTER</div><div class="num">04</div><h2>そのまま使えるモデルコース</h2></div>
+<p>時間はすべて、河口湖駅に10:30ごろ着いて17時ごろ帰る前提です。</p>
+<div class="place course"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/ropeway.jpg"></div><div class="shade"></div><h3>コースA：のんびり1日（はじめての人向け）</h3></div>
+<table>
+<thead>
+<tr>
+<th>時間</th>
+<th>予定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10:30</td>
+<td>河口湖駅に着く。このコースはレッドラインだけなので、1日券より普通に払う方が安い（第2章）</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td>富士山パノラマロープウェイ（④）</td>
+</tr>
+<tr>
+<td>12:30</td>
+<td>お昼：駅の近くでほうとう（第5章）</td>
+</tr>
+<tr>
+<td>14:00</td>
+<td>レッドラインで大石公園へ（②）</td>
+</tr>
+<tr>
+<td>15:30</td>
+<td>バスで駅に戻る。おみやげ</td>
+</tr>
+<tr>
+<td>17:00</td>
+<td>電車かバスで東京へ</td>
+</tr>
+</tbody>
+</table>
+<div class="place course"><div class="ph n1"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/chureito.jpg"></div><div class="shade"></div><h3>コースB：写真好きの1日</h3></div>
+<table>
+<thead>
+<tr>
+<th>時間</th>
+<th>予定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7:30</td>
+<td>新宿から富士回遊3号、下吉田で降りる</td>
+</tr>
+<tr>
+<td>9:13</td>
+<td>下吉田駅に着く<span class="src">（平日・土日とも。富士急行線公式時刻表、2026年3月14日から）</span></td>
+</tr>
+<tr>
+<td>9:40</td>
+<td>五重塔（①）。駅から歩いて約25分</td>
+</tr>
+<tr>
+<td>12:00</td>
+<td>お昼：下吉田の近くで吉田のうどん（第5章）</td>
+</tr>
+<tr>
+<td>13:30</td>
+<td>河口湖に戻り、レッドラインで大石公園へ（②）</td>
+</tr>
+<tr>
+<td>14:45</td>
+<td>大石公園からレッドラインで河口湖駅へ（約27分）</td>
+</tr>
+<tr>
+<td>15:40</td>
+<td>河口湖駅からグリーンライン、16:20に西湖いやしの里根場（⑤）に着く。最終入場は16:30なので、このバスに乗り遅れないこと。<strong>12〜2月は最終入場16:00なので、1本前の15:10のバスに乗る（15:50ごろ着く）。</strong></td>
+</tr>
+<tr>
+<td>17:10</td>
+<td>根場からグリーンラインで、17:45に河口湖駅着。<strong>根場発の最終は17:40</strong>（18:15着）。</td>
+</tr>
+</tbody>
+</table>
+<div class="place course"><div class="ph n2"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/museum-itchiku.jpg"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/museum-music-forest.jpg"></div><div class="shade"></div><h3>コースC：雨の日</h3></div>
+<table>
+<thead>
+<tr>
+<th>時間</th>
+<th>予定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10:30</td>
+<td>河口湖駅に着く</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td>河口湖音楽と森の美術館か久保田一竹美術館（屋内。下を見ること。音楽と森の美術館は火曜・水曜休み）</td>
+</tr>
+<tr>
+<td>13:00</td>
+<td>お昼：ほうとう</td>
+</tr>
+<tr>
+<td>14:30</td>
+<td>日帰り温泉：富士眺望の湯ゆらり（<strong>タトゥーNG</strong>）か、ロイヤルホテル河口湖（<strong>タトゥーOK</strong>）。下を見ること</td>
+</tr>
+<tr>
+<td>16:30</td>
+<td>駅に戻る</td>
+</tr>
+</tbody>
+</table>
+<p><strong>雨の日の美術館</strong></p>
+<ul>
+<li><strong>久保田一竹美術館：</strong> 久保田一竹の着物の作品。大人1,500円、高校生・大学生900円、小中学生400円。10:00〜17:00（最終入館16:30）。休みは月ごとに変わるので、美術館の公式サイトのカレンダーを見ること。レッドライン「久保田一竹美術館」で降りる。河口湖駅から大人440円。<span class="src">（入館料と営業時間は2026年11月3日 美術館に電話で確認）</span></li>
+<li><strong>河口湖音楽と森の美術館：</strong> ヨーロッパ風の庭と建物、アンティークのオルゴールや自動演奏楽器。平日の入館料：大人1,800円、高校生・大学生1,300円、小中学生1,000円、小学校に入る前の子は無料。土日は大人と高校生・大学生が300円高くなり、小中学生は1,000円のまま。10:00〜17:30（最終入館17:00）。<strong>火曜・水曜休み</strong>。1〜3月は休みが増えるので、美術館の公式サイトを見ること。レッドライン「河口湖音楽と森の美術館」で降りる。<span class="src">（入館料・営業時間・休館日は2026年11月3日 美術館に電話で確認）</span></li>
+</ul>
+<p><strong>雨の日の温泉</strong></p>
+<ul>
+<li><strong>富士眺望の湯 ゆらり</strong>（鳴沢。ブルーラインの「道の駅なるさわ」の隣）：富士山が見える日帰り温泉。<ul>
+<li>入浴料：平日 大人1,400円、こども750円。土日祝 大人1,700円、こども800円。中学生からは大人料金。</li>
+<li>営業時間：平日10:00〜21:00（最終受付20:00）。土日祝は1時間長い（最終受付21:00）。休みは年2回だけ。</li>
+<li><strong>タトゥー：NG</strong>（隠してもダメ）。タトゥーがある人は、ロイヤルホテル河口湖（下）か美術館へ。</li>
+<li>河口湖駅から無料の送迎バス：公式サイトから予約。帰りはフロントで申し込む。</li>
+<li><span class="src">（すべて2026年11月3日 ゆらりに電話で確認）</span></li>
+</ul>
+</li>
+<li><strong>ロイヤルホテル河口湖 ― タトゥーOK：</strong> <strong>タトゥーがあっても</strong>日帰り入浴できる。<ul>
+<li>入浴料（2時間）：大人 バスタオル付き1,850円、タオルなし1,000円。こども タオル付き1,650円、タオルなし800円。</li>
+<li>営業時間：朝5:00〜夜中1:00。ただし<strong>9:30〜11:30は掃除で入れない</strong>。休みは基本なし。</li>
+<li>ホテルの送迎バスは<strong>泊まる人だけ</strong>。日帰りの人は、河口湖駅から<strong>歩いて約18分</strong>、またはレッドラインかグリーンラインの周遊バスで約8〜9分（180円）。<span class="src">（Googleマップ、2026年11月）</span></li>
+<li><span class="src">（すべて2026年11月3日 ロイヤルホテル河口湖に電話で確認）</span></li>
+</ul>
+</li>
+</ul>
+<div class="opener"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/hoto.jpg"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/yoshida-udon.jpg"></div><div class="shade"></div><div class="lbl">CHAPTER</div><div class="num">05</div><h2>ご当地グルメ</h2></div>
+<div class="keepnext"><h3>ほうとう</h3>
+<p>太くて平たい小麦の麺を、かぼちゃや野菜と一緒に味噌のスープで煮こんだ料理。鉄の鍋でグツグツの状態で出てくる。温まってお腹いっぱいになる、寒い日にぴったりの料理。</p></div>
+<ul>
+<li><strong>値段：</strong> お店によってちがい、値上がりすることもある。例：ほうとう蔵 歩成（河口湖）の名物「黄金ほうとう」（豚肉か鶏肉）は1,815円<span class="src">（お店が出しているGoogleのメニュー、2026年11月）</span>。お店でメニューを確かめること。ほうとう蔵 歩成：富士河口湖町船津6931。</li>
+<li><strong>食べ方：</strong> とても熱い状態で出てくる。小さいお椀に取り分けて冷ましながら食べる。</li>
+<li><strong>ベジタリアンの人：</strong> スープに魚のだしが入っていることがある。「出汁に魚は入っていますか？」と聞くこと。</li>
+</ul>
+<div class="keepnext"><h3>吉田のうどん</h3>
+<p>富士吉田の地元のうどん。とても太くて、とてもかたい。醤油と味噌のスープに、キャベツと味付けした馬肉か牛肉がのっている。</p></div>
+<ul>
+<li><strong>値段：</strong> 安い。例：<strong>みうらうどん</strong>（下吉田駅の近く、五重塔のあとに便利）は、ほとんどのメニューが約900円まで。一番人気の「肉うどん」（馬肉とキャベツ）は約700円。替え玉（麺のおかわり）は約300円。<span class="src">（Googleに載っていたメニュー、2026年11月。値段は変わることがある）</span></li>
+</ul>
+<h3>注文のしかた</h3>
+<ul>
+<li>入口に<strong>食券機</strong>があるお店が多い。先にお金を払って、食券を店員さんに渡す。</li>
+<li>メニューの写真を指さして注文してOK。</li>
+<li>日本ではチップはいらない。</li>
+</ul>
+<div class="opener"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/kawaguchiko-station.jpg"></div><div class="shade"></div><div class="lbl">CHAPTER</div><div class="num">06</div><h2>知っておくと便利なこと</h2></div>
+<h3>混雑をさけるには</h3>
+<ul>
+<li>9〜10時までに着く。ツアーバスは昼前に来る。</li>
+<li>五重塔に一番に行く。できれば9時前。</li>
+<li>平日は土日や祝日よりずっと空いている。</li>
+</ul>
+<div class="keepnext"><h3>写真のマナー</h3>
+<p>このあたりは観光客が多すぎる問題に悩んでいます。地元の人のために：</p></div>
+<ul>
+<li>写真のために道路に立ったり、車の邪魔をしたりしない。</li>
+<li>写真を撮るためだけに私有地やお店に入らない。</li>
+<li>住宅地では静かに。</li>
+<li>ゴミは持ち帰る。日本は公共のゴミ箱がとても少ない。</li>
+</ul>
+<h3>お金・トイレ・荷物</h3>
+<ul>
+<li><strong>現金とICカード：</strong> Suica・PASMOなどのICカードは富士急行線と周遊バスで使える（第2章）。現金しか使えない小さいお店や食堂もあるので、現金も少し持っていくこと。</li>
+<li><strong>トイレ：</strong> 駅・公園・コンビニに無料できれいなトイレがある。</li>
+<li><strong>荷物：</strong> 河口湖駅の<strong>改札を出てすぐ</strong>にコインロッカーがあり、スーツケースが入る大きさもある。小700円、中1,000円、大1,200円。<span class="src">（2026年11月3日 富士急コールセンターに電話で確認）</span>周遊バスに乗る前に、大きな荷物はここに預けること。</li>
+</ul>
+<h3 class="newpage">使える日本語のひとこと</h3>
+<table class="keep">
+<thead>
+<tr>
+<th>英語</th>
+<th>日本語（こう言う）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>こんにちは</td>
+<td>こんにちは</td>
+</tr>
+<tr>
+<td>ありがとう</td>
+<td>ありがとうございます</td>
+</tr>
+<tr>
+<td>すみません</td>
+<td>すみません</td>
+</tr>
+<tr>
+<td>トイレはどこですか？</td>
+<td>トイレはどこですか？</td>
+</tr>
+<tr>
+<td>これはいくらですか？</td>
+<td>これはいくらですか？</td>
+</tr>
+<tr>
+<td>河口湖まで1枚ください</td>
+<td>河口湖まで1枚ください</td>
+</tr>
+<tr>
+<td>カードで払えますか？</td>
+<td>カードで払えますか？</td>
+</tr>
+</tbody>
+</table>
+<h3>持ち物チェックリスト</h3>
+<ul>
+<li>☐ 電車かバスの切符（先に予約しておく）</li>
+<li>☐ 現金も少し（現金だけの小さいお店もある）</li>
+<li>☐ ICカード（Suica・PASMO）</li>
+<li>☐ あたたかい上着</li>
+<li>☐ 歩きやすい靴（五重塔は398段）</li>
+<li>☐ スマホの充電器（モバイルバッテリー）</li>
+<li>☐ ゴミを入れる小さい袋</li>
+<li>☐ 傘かレインコート</li>
+</ul><div class="opener nonum"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/fujiq.jpg"></div><div class="shade"></div><div class="lbl">BOOK &amp; NAVIGATE</div><h2>予約とナビ（QRコード）</h2></div><div class="check">【たまさんへ・確認用】リンク先はまだ確認していません。1つずつ読みこんで、正しい公式ページが開くか確かめてください。高速バスの「FUJIYAMA CONNECT」はアドレスがわからなかったので入れていません。</div><div class="keepnext"><h3>チケットの予約・公式サイト</h3><p>スマホのカメラでQRコードを読むと、そのページが開きます。PDFの中の文字をタップしても開けます。</p></div><div class="qrgrid"><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27140%27%20height%3D%27140%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h1m1%200h1m1%200h5m1%200h1m4%200h1m2%200h7m-33%201h1m5%200h1m6%200h2m3%200h2m1%200h1m4%200h1m5%200h1m-33%201h1m1%200h3m1%200h1m2%200h2m3%200h1m1%200h2m1%200h1m1%200h4m1%200h1m1%200h3m1%200h1m-33%201h1m1%200h3m1%200h1m1%200h1m6%200h3m5%200h2m1%200h1m1%200h3m1%200h1m-33%201h1m1%200h3m1%200h1m1%200h2m2%200h2m2%200h8m2%200h1m1%200h3m1%200h1m-33%201h1m5%200h1m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m4%200h1m5%200h1m-33%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-25%201h1m3%200h1m1%200h1m2%200h5m1%200h2m-25%201h1m3%200h1m1%200h5m1%200h1m2%200h3m2%200h3m1%200h6m2%200h1m-33%201h1m1%200h2m4%200h2m1%200h2m1%200h5m4%200h1m1%200h1m3%200h3m-30%201h3m1%200h2m1%200h2m1%200h5m1%200h1m4%200h1m1%200h2m2%200h1m-29%201h1m2%200h2m2%200h1m2%200h1m1%200h1m2%200h1m2%200h4m1%200h1m1%200h1m-27%201h1m5%200h1m2%200h1m1%200h3m1%200h2m3%200h7m1%200h2m2%200h1m-32%201h1m5%200h1m1%200h1m2%200h1m1%200h1m2%200h2m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m-29%201h1m1%200h6m1%200h3m1%200h2m1%200h2m2%200h6m1%200h1m2%200h1m-32%201h1m1%200h3m2%200h1m2%200h1m2%200h1m1%200h7m3%200h3m-28%201h2m1%200h2m1%200h1m1%200h3m6%200h2m1%200h2m2%200h1m1%200h1m1%200h2m1%200h1m-27%201h1m1%200h1m2%200h1m1%200h2m1%200h2m1%200h1m1%200h1m2%200h2m4%200h2m-30%201h2m2%200h2m1%200h1m4%200h3m1%200h1m3%200h7m1%200h1m1%200h1m-32%201h1m3%200h1m3%200h1m3%200h2m3%200h2m1%200h2m2%200h2m1%200h1m3%200h2m-32%201h1m1%200h2m1%200h7m2%200h1m2%200h5m3%200h1m1%200h2m1%200h2m-33%201h1m2%200h1m1%200h1m6%200h2m2%200h2m3%200h3m3%200h1m1%200h3m-29%201h1m1%200h3m3%200h3m2%200h1m1%200h1m1%200h2m1%200h3m2%200h2m1%200h1m-30%201h1m1%200h1m2%200h4m6%200h5m1%200h6m-29%201h2m3%200h3m6%200h2m1%200h1m3%200h2m1%200h6m2%200h1m-25%201h4m3%200h1m1%200h2m4%200h2m3%200h1m1%200h1m-31%201h7m1%200h1m2%200h1m3%200h2m1%200h1m1%200h2m2%200h1m1%200h1m1%200h2m1%200h1m-32%201h1m5%200h1m4%200h1m8%200h3m1%200h1m3%200h1m2%200h1m-32%201h1m1%200h3m1%200h1m1%200h2m2%200h5m2%200h4m1%200h6m1%200h2m-33%201h1m1%200h3m1%200h1m3%200h4m4%200h1m2%200h1m1%200h1m2%200h3m1%200h1m-31%201h1m1%200h3m1%200h1m3%200h1m2%200h1m1%200h1m1%200h2m1%200h1m4%200h6m-31%201h1m5%200h1m2%200h1m1%200h3m1%200h4m2%200h4m-25%201h7m1%200h1m1%200h1m6%200h1m2%200h6m6%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">JR-EAST Train Reservation（英語の予約サイト）</div><div class="d">富士回遊を英語で予約</div><div class="u"><a href="https://www.eki-net.com/en/jreast-train-reservation/">www.eki-net.com/en/jreast-train-reservation/</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27108%27%20height%3D%27108%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h1m2%200h2m3%200h1m1%200h7m-25%201h1m5%200h1m1%200h2m8%200h1m5%200h1m-25%201h1m1%200h3m1%200h1m4%200h5m2%200h1m1%200h3m1%200h1m-25%201h1m1%200h3m1%200h1m1%200h7m3%200h1m1%200h3m1%200h1m-25%201h1m1%200h3m1%200h1m2%200h4m2%200h2m1%200h1m1%200h3m1%200h1m-25%201h1m5%200h1m5%200h3m3%200h1m5%200h1m-25%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-17%201h3m3%200h1m1%200h1m-17%201h1m1%200h2m1%200h3m2%200h1m1%200h1m2%200h2m1%200h1m2%200h1m1%200h2m-25%201h3m1%200h1m4%200h3m1%200h1m3%200h1m1%200h1m3%200h1m-21%201h2m1%200h1m1%200h1m1%200h1m1%200h2m2%200h1m2%200h1m-19%201h1m2%200h1m4%200h2m1%200h2m2%200h3m2%200h2m-22%201h2m1%200h1m1%200h3m1%200h1m1%200h3m2%200h4m1%200h3m-21%201h1m2%200h1m1%200h1m1%200h2m1%200h3m1%200h3m3%200h1m-24%201h1m1%200h1m2%200h1m1%200h2m1%200h1m5%200h1m2%200h1m1%200h2m-24%201h1m1%200h3m3%200h2m1%200h1m2%200h1m2%200h1m1%200h2m3%200h1m-23%201h1m3%200h2m2%200h1m2%200h1m1%200h10m-17%201h1m1%200h1m5%200h1m3%200h1m1%200h1m1%200h1m-25%201h7m1%200h1m3%200h3m1%200h1m1%200h1m1%200h1m1%200h3m-25%201h1m5%200h1m1%200h1m2%200h1m3%200h2m3%200h1m2%200h1m-24%201h1m1%200h3m1%200h1m3%200h1m3%200h1m1%200h6m2%200h1m-25%201h1m1%200h3m1%200h1m1%200h2m2%200h2m4%200h1m1%200h5m-25%201h1m1%200h3m1%200h1m1%200h1m2%200h2m2%200h1m1%200h2m1%200h1m1%200h2m-24%201h1m5%200h1m3%200h5m2%200h2m1%200h1m1%200h1m-23%201h7m1%200h6m5%200h6%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">えきねっと（JR東日本）</div><div class="d">富士回遊を予約（日本語）</div><div class="u"><a href="https://www.eki-net.com/">www.eki-net.com/</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27124%27%20height%3D%27124%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h2m1%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-29%201h1m5%200h1m2%200h8m1%200h1m1%200h1m1%200h1m5%200h1m-29%201h1m1%200h3m1%200h1m1%200h3m1%200h1m2%200h1m1%200h1m1%200h2m1%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m1%200h1m2%200h1m4%200h1m3%200h1m1%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m2%200h3m1%200h1m1%200h1m2%200h1m3%200h1m1%200h3m1%200h1m-29%201h1m5%200h1m1%200h2m2%200h3m4%200h1m2%200h1m5%200h1m-29%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-21%201h1m6%200h1m1%200h1m1%200h2m-20%201h1m1%200h1m1%200h5m1%200h1m2%200h1m1%200h3m2%200h3m1%200h2m1%200h1m-28%201h1m3%200h1m2%200h1m1%200h2m2%200h1m6%200h3m1%200h1m2%200h1m-29%201h4m1%200h2m2%200h4m2%200h1m1%200h1m1%200h1m2%200h2m2%200h2m-27%201h1m1%200h2m2%200h1m1%200h1m3%200h1m2%200h1m2%200h1m1%200h2m3%200h2m-26%201h3m1%200h3m4%200h2m2%200h1m1%200h1m2%200h2m1%200h1m-25%201h2m1%200h1m3%200h2m1%200h1m2%200h1m4%200h3m1%200h1m1%200h1m1%200h1m-28%201h2m2%200h4m1%200h1m3%200h4m3%200h2m5%200h2m-28%201h1m1%200h3m2%200h2m1%200h2m1%200h1m1%200h1m3%200h4m4%200h1m-29%201h1m1%200h2m1%200h4m3%200h1m1%200h1m1%200h1m2%200h3m1%200h1m3%200h1m-23%201h1m2%200h4m3%200h1m1%200h1m3%200h3m1%200h1m1%200h2m-29%201h1m5%200h5m2%200h2m3%200h1m2%200h1m1%200h6m-22%201h6m2%200h3m1%200h2m4%200h1m-26%201h1m1%200h1m1%200h4m1%200h2m1%200h1m3%200h1m2%200h6m1%200h1m-19%201h1m3%200h1m1%200h1m1%200h2m2%200h1m3%200h1m3%200h1m-29%201h7m1%200h1m1%200h2m1%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h4m-28%201h1m5%200h1m1%200h1m4%200h2m1%200h1m1%200h1m1%200h1m3%200h1m1%200h2m-28%201h1m1%200h3m1%200h1m3%200h1m1%200h3m1%200h1m1%200h1m1%200h6m-26%201h1m1%200h3m1%200h1m1%200h5m1%200h2m2%200h5m1%200h1m3%200h1m-29%201h1m1%200h3m1%200h1m3%200h1m2%200h1m1%200h6m3%200h1m1%200h1m1%200h1m-29%201h1m5%200h1m1%200h1m2%200h2m3%200h6m1%200h1m3%200h1m-28%201h7m2%200h1m2%200h1m1%200h2m1%200h1m2%200h3m1%200h1m2%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">ハイウェイバスドットコム</div><div class="d">バスタ新宿からの高速バスを予約</div><div class="u"><a href="https://www.highwaybus.com/">www.highwaybus.com/</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27124%27%20height%3D%27124%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m2%200h1m2%200h5m1%200h2m2%200h7m-29%201h1m5%200h1m1%200h3m1%200h1m1%200h1m1%200h1m1%200h1m3%200h1m5%200h1m-29%201h1m1%200h3m1%200h1m1%200h1m1%200h2m1%200h1m2%200h1m1%200h2m2%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m2%200h2m2%200h1m1%200h1m1%200h4m1%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m2%200h1m2%200h1m1%200h1m4%200h1m2%200h1m1%200h3m1%200h1m-29%201h1m5%200h1m2%200h2m1%200h1m1%200h1m2%200h4m1%200h1m5%200h1m-29%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-19%201h1m1%200h4m1%200h1m1%200h1m-19%201h3m1%200h2m2%200h1m5%200h6m5%200h2m-28%201h1m3%200h2m2%200h1m2%200h1m1%200h2m2%200h8m1%200h1m1%200h1m-28%201h1m1%200h1m2%200h2m2%200h2m1%200h1m1%200h2m1%200h1m3%200h1m2%200h3m-27%201h1m3%200h1m2%200h4m2%200h1m4%200h1m8%200h1m-29%201h4m1%200h8m1%200h1m2%200h1m2%200h2m1%200h1m1%200h4m-29%201h3m1%200h1m3%200h7m1%200h1m2%200h1m2%200h2m1%200h4m-28%201h4m1%200h1m1%200h3m2%200h1m1%200h1m1%200h1m1%200h2m2%200h3m1%200h2m-27%201h3m4%200h5m4%200h3m3%200h2m2%200h1m-28%201h2m1%200h1m1%200h1m2%200h1m2%200h3m3%200h1m1%200h2m1%200h3m2%200h1m-22%201h1m3%200h1m4%200h1m1%200h1m1%200h1m2%200h1m-24%201h1m4%200h4m5%200h2m1%200h1m2%200h1m1%200h1m2%200h1m-24%201h2m1%200h1m4%200h2m1%200h1m3%200h1m1%200h1m1%200h3m2%200h3m-28%201h3m1%200h4m3%200h2m2%200h12m-20%201h3m2%200h1m2%200h1m2%200h2m3%200h2m1%200h2m-29%201h7m3%200h1m1%200h1m1%200h1m2%200h1m1%200h2m1%200h1m1%200h1m1%200h2m-28%201h1m5%200h1m1%200h9m3%200h1m3%200h1m2%200h2m-29%201h1m1%200h3m1%200h1m3%200h2m2%200h1m2%200h2m1%200h9m-29%201h1m1%200h3m1%200h1m1%200h1m2%200h2m1%200h1m2%200h1m1%200h1m4%200h2m1%200h1m-28%201h1m1%200h3m1%200h1m1%200h3m3%200h1m3%200h1m1%200h1m2%200h1m4%200h1m-29%201h1m5%200h1m1%200h1m3%200h2m2%200h1m2%200h2m1%200h1m1%200h2m1%200h1m-28%201h7m3%200h1m1%200h4m2%200h3m2%200h1m1%200h1m1%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">富士急行線</div><div class="d">時刻表・運賃・富士山・富士五湖パスポート</div><div class="u"><a href="https://www.fujikyu-railway.jp/">www.fujikyu-railway.jp/</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27124%27%20height%3D%27124%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h1m1%200h1m5%200h1m2%200h1m2%200h7m-29%201h1m5%200h1m3%200h1m2%200h4m1%200h1m3%200h1m5%200h1m-29%201h1m1%200h3m1%200h1m1%200h4m3%200h1m1%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m1%200h7m1%200h1m3%200h1m1%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m5%200h1m1%200h2m2%200h1m3%200h1m1%200h3m1%200h1m-29%201h1m5%200h1m1%200h3m3%200h1m1%200h1m2%200h1m2%200h1m5%200h1m-29%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-21%201h3m2%200h3m1%200h1m1%200h2m-20%201h1m1%200h1m1%200h7m1%200h2m3%200h1m2%200h3m1%200h2m1%200h1m-24%201h1m1%200h2m2%200h1m3%200h2m3%200h4m1%200h2m1%200h1m-23%201h1m1%200h10m1%200h2m1%200h2m2%200h2m-28%201h4m1%200h1m1%200h1m1%200h1m1%200h1m2%200h1m6%200h2m3%200h2m-27%201h1m4%200h2m1%200h1m1%200h1m1%200h2m1%200h2m1%200h1m2%200h2m1%200h1m-25%201h5m4%200h3m3%200h1m2%200h3m1%200h1m1%200h1m-25%201h2m1%200h3m6%200h2m1%200h1m3%200h2m5%200h2m-29%201h3m1%200h2m1%200h4m2%200h3m1%200h2m1%200h4m4%200h1m-29%201h1m1%200h2m1%200h8m3%200h1m1%200h4m1%200h1m4%200h1m-28%201h1m3%200h1m2%200h1m1%200h1m1%200h2m1%200h1m4%200h4m2%200h3m-29%201h1m2%200h4m3%200h1m1%200h3m2%200h1m3%200h1m1%200h6m-27%201h2m3%200h1m3%200h1m2%200h4m1%200h2m4%200h1m2%200h1m-29%201h1m1%200h1m1%200h1m1%200h1m2%200h2m1%200h3m1%200h1m2%200h6m1%200h2m-20%201h1m1%200h1m1%200h2m2%200h3m1%200h1m3%200h1m2%200h2m-29%201h7m1%200h2m1%200h2m1%200h1m3%200h1m1%200h1m1%200h1m1%200h4m-28%201h1m5%200h1m1%200h2m1%200h2m7%200h1m3%200h1m1%200h1m-27%201h1m1%200h3m1%200h1m2%200h3m3%200h2m1%200h1m1%200h6m-26%201h1m1%200h3m1%200h1m1%200h1m2%200h3m1%200h1m1%200h1m1%200h4m1%200h1m3%200h1m-29%201h1m1%200h3m1%200h1m2%200h1m4%200h4m1%200h2m3%200h1m1%200h1m1%200h1m-29%201h1m5%200h1m1%200h4m2%200h1m1%200h6m1%200h1m3%200h1m-28%201h7m2%200h2m1%200h1m2%200h1m1%200h1m2%200h3m1%200h1m2%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">富士急バス</div><div class="d">周遊バス・時刻表・乗り放題券</div><div class="u"><a href="https://www.fujikyubus.co.jp/">www.fujikyubus.co.jp/</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27108%27%20height%3D%27108%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h1m1%200h1m1%200h2m4%200h7m-25%201h1m5%200h1m1%200h4m1%200h1m2%200h1m1%200h1m5%200h1m-25%201h1m1%200h3m1%200h1m2%200h1m1%200h3m2%200h1m1%200h1m1%200h3m1%200h1m-25%201h1m1%200h3m1%200h1m1%200h1m1%200h1m1%200h5m1%200h1m1%200h3m1%200h1m-25%201h1m1%200h3m1%200h1m3%200h2m1%200h4m1%200h1m1%200h3m1%200h1m-25%201h1m5%200h1m2%200h2m1%200h1m5%200h1m5%200h1m-25%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-17%201h2m4%200h1m-15%201h1m1%200h2m1%200h3m2%200h3m1%200h3m1%200h1m2%200h1m1%200h2m-24%201h1m3%200h1m1%200h1m4%200h1m1%200h1m1%200h2m1%200h1m3%200h1m-21%201h1m1%200h4m1%200h1m3%200h1m4%200h1m-18%201h2m1%200h1m5%200h3m1%200h4m2%200h2m-23%201h3m1%200h3m2%200h3m1%200h1m3%200h4m1%200h3m-24%201h4m3%200h4m1%200h4m1%200h3m3%200h1m-24%201h1m1%200h2m1%200h2m2%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h2m-24%201h1m3%200h1m2%200h1m1%200h2m1%200h1m1%200h4m1%200h2m3%200h1m-23%201h2m2%200h1m4%200h1m2%200h1m1%200h9m-17%201h3m1%200h2m1%200h2m3%200h1m1%200h1m1%200h1m-25%201h7m1%200h5m3%200h1m1%200h1m1%200h1m1%200h3m-25%201h1m5%200h1m1%200h1m3%200h1m1%200h3m3%200h1m-21%201h1m1%200h3m1%200h1m2%200h1m1%200h3m2%200h6m1%200h1m-24%201h1m1%200h3m1%200h1m1%200h1m1%200h1m1%200h2m1%200h2m1%200h1m1%200h5m-25%201h1m1%200h3m1%200h1m1%200h6m1%200h1m1%200h2m1%200h1m1%200h2m-24%201h1m5%200h1m2%200h1m7%200h2m1%200h1m1%200h1m-23%201h7m1%200h1m1%200h1m1%200h1m1%200h1m4%200h6%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">富士急ハイランド</div><div class="d">乗り放題パスと営業カレンダー</div><div class="u"><a href="https://www.fujiq.jp/">www.fujiq.jp/</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27124%27%20height%3D%27124%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m4%200h4m1%200h4m2%200h7m-29%201h1m5%200h1m2%200h1m2%200h5m3%200h1m1%200h1m5%200h1m-29%201h1m1%200h3m1%200h1m2%200h1m3%200h1m2%200h2m2%200h1m1%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m2%200h1m1%200h1m1%200h3m2%200h3m1%200h1m1%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m2%200h1m3%200h2m2%200h2m3%200h1m1%200h3m1%200h1m-29%201h1m5%200h1m1%200h2m1%200h1m1%200h7m2%200h1m5%200h1m-29%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-20%201h3m2%200h1m2%200h3m-20%201h1m2%200h1m1%200h2m1%200h1m6%200h2m1%200h1m1%200h2m1%200h1m-23%201h1m1%200h3m2%200h1m1%200h2m2%200h1m5%200h3m2%200h1m2%200h1m-29%201h2m2%200h1m1%200h1m1%200h3m8%200h1m1%200h1m3%200h3m-28%201h2m1%200h1m1%200h1m3%200h4m1%200h2m2%200h1m2%200h4m1%200h2m-28%201h3m3%200h3m1%200h1m1%200h1m4%200h1m1%200h4m2%200h1m1%200h2m-26%201h3m2%200h3m1%200h1m4%200h4m2%200h1m-22%201h1m1%200h3m1%200h1m2%200h2m3%200h1m1%200h1m2%200h2m2%200h4m-29%201h1m1%200h1m6%200h3m1%200h2m2%200h1m1%200h2m4%200h1m1%200h1m-25%201h1m1%200h2m2%200h2m1%200h4m1%200h1m1%200h1m1%200h1m1%200h1m3%200h1m-27%201h2m2%200h1m3%200h3m4%200h1m4%200h3m1%200h1m2%200h1m-29%201h1m1%200h1m3%200h8m2%200h1m6%200h1m3%200h2m-25%201h1m3%200h1m2%200h3m3%200h5m5%200h2m-29%201h1m1%200h1m2%200h3m6%200h3m2%200h6m1%200h1m-19%201h1m4%200h1m3%200h4m3%200h1m1%200h3m-29%201h7m2%200h1m2%200h3m2%200h2m1%200h1m1%200h1m1%200h1m2%200h1m-28%201h1m5%200h1m1%200h1m2%200h3m1%200h2m1%200h1m1%200h1m3%200h3m1%200h1m-29%201h1m1%200h3m1%200h1m4%200h1m2%200h1m2%200h1m2%200h5m3%200h1m-29%201h1m1%200h3m1%200h1m1%200h3m1%200h1m1%200h1m4%200h1m2%200h1m1%200h4m-28%201h1m1%200h3m1%200h1m2%200h1m3%200h2m1%200h1m2%200h2m3%200h3m1%200h1m-29%201h1m5%200h1m3%200h1m1%200h1m1%200h1m2%200h6m1%200h1m2%200h1m-28%201h7m1%200h3m2%200h2m1%200h2m2%200h2m1%200h2m2%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">富士本栖湖リゾート</div><div class="d">ライブカメラと富士芝桜まつり</div><div class="u"><a href="https://www.fujimotosuko-resort.jp/">www.fujimotosuko-resort.jp/</a></div></div></div></div><p class="src">高速バスの予約はFUJIYAMA CONNECTでもできます（「FUJIYAMA CONNECT」で検索）。</p><h3 class="newpage">ナビ：今いる場所から行き方を見る</h3><p>Googleマップが開き、今いる場所から電車・バスでの行き方が表示されます。</p><div class="qrgrid"><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27172%27%20height%3D%27172%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h4m5%200h1m2%200h1m1%200h1m1%200h1m1%200h2m1%200h1m2%200h1m1%200h7m-41%201h1m5%200h1m1%200h1m2%200h2m1%200h2m1%200h3m2%200h1m1%200h2m2%200h1m2%200h1m2%200h1m5%200h1m-41%201h1m1%200h3m1%200h1m1%200h3m2%200h4m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h3m1%200h1m1%200h3m1%200h1m-41%201h1m1%200h3m1%200h1m2%200h1m5%200h3m1%200h1m1%200h1m2%200h2m2%200h2m2%200h1m1%200h1m1%200h3m1%200h1m-41%201h1m1%200h3m1%200h1m1%200h4m3%200h1m2%200h3m1%200h1m2%200h2m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-41%201h1m5%200h1m3%200h1m1%200h2m2%200h2m3%200h1m1%200h4m1%200h1m5%200h1m5%200h1m-41%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-31%201h2m1%200h2m1%200h1m6%200h1m1%200h1m2%200h1m2%200h2m-33%201h1m2%200h6m6%200h1m1%200h1m5%200h2m1%200h4m1%200h3m2%200h1m1%200h3m-40%201h1m2%200h1m2%200h3m3%200h1m3%200h3m2%200h3m1%200h2m1%200h1m1%200h1m2%200h3m-37%201h1m1%200h2m1%200h2m1%200h2m4%200h4m3%200h1m1%200h1m3%200h4m5%200h1m1%200h2m-36%201h1m3%200h3m1%200h2m3%200h1m1%200h2m2%200h1m2%200h2m1%200h1m1%200h4m1%200h2m1%200h2m-41%201h1m4%200h3m2%200h2m2%200h2m2%200h1m4%200h1m3%200h2m1%200h1m2%200h3m3%200h1m-40%201h1m1%200h1m4%200h1m2%200h1m1%200h2m1%200h2m1%200h1m3%200h4m1%200h2m4%200h2m1%200h1m3%200h1m-41%201h1m2%200h1m2%200h1m2%200h1m1%200h1m1%200h3m1%200h1m1%200h1m1%200h1m3%200h1m1%200h1m3%200h1m1%200h2m3%200h3m-36%201h1m3%200h3m1%200h4m1%200h2m11%200h1m1%200h1m2%200h3m-38%201h1m4%200h1m1%200h1m1%200h3m2%200h1m2%200h2m1%200h3m1%200h3m2%200h1m1%200h2m-31%201h1m1%200h1m3%200h1m1%200h2m2%200h2m1%200h2m2%200h1m1%200h7m1%200h2m2%200h2m-38%201h1m1%200h2m2%200h1m1%200h1m3%200h1m1%200h6m1%200h1m1%200h1m1%200h1m1%200h2m1%200h2m3%200h2m1%200h3m-39%201h4m1%200h3m1%200h2m2%200h1m3%200h1m5%200h1m1%200h2m1%200h2m1%200h2m1%200h1m1%200h3m-40%201h2m2%200h5m1%200h3m1%200h3m1%200h1m4%200h1m1%200h4m1%200h4m2%200h1m1%200h2m-40%201h1m2%200h2m1%200h2m1%200h1m4%200h1m3%200h1m3%200h1m1%200h3m2%200h2m1%200h1m2%200h3m-39%201h1m2%200h1m2%200h4m5%200h1m1%200h2m4%200h1m1%200h1m1%200h1m5%200h1m3%200h2m-35%201h1m3%200h2m2%200h2m2%200h2m1%200h2m2%200h2m1%200h2m1%200h1m6%200h2m-38%201h2m1%200h1m2%200h1m3%200h1m1%200h1m2%200h2m3%200h1m3%200h1m2%200h2m2%200h5m1%200h3m-39%201h1m3%200h1m2%200h3m1%200h1m7%200h1m2%200h1m1%200h5m2%200h3m1%200h1m1%200h3m-40%201h2m1%200h4m1%200h2m1%200h2m2%200h1m2%200h3m2%200h1m2%200h2m2%200h3m3%200h1m1%200h2m-41%201h4m1%200h1m2%200h3m3%200h2m6%200h1m4%200h1m3%200h1m2%200h1m1%200h5m-39%201h8m3%200h3m1%200h1m1%200h2m1%200h1m1%200h2m4%200h4m3%200h1m-38%201h3m1%200h2m3%200h2m1%200h9m1%200h1m3%200h2m1%200h1m1%200h1m1%200h1m2%200h2m1%200h1m-40%201h2m1%200h1m1%200h4m1%200h1m2%200h5m1%200h1m2%200h3m1%200h4m1%200h1m1%200h1m2%200h5m-41%201h2m1%200h2m2%200h1m1%200h2m1%200h1m1%200h2m3%200h2m4%200h1m1%200h2m2%200h1m2%200h1m3%200h2m-40%201h2m1%200h1m1%200h2m1%200h2m2%200h3m1%200h1m2%200h1m2%200h1m1%200h1m2%200h12m1%200h1m-33%201h1m1%200h1m2%200h1m1%200h2m1%200h3m4%200h2m5%200h1m3%200h1m1%200h2m-40%201h7m1%200h3m2%200h1m1%200h1m1%200h1m5%200h1m1%200h1m1%200h1m1%200h4m1%200h1m1%200h1m-37%201h1m5%200h1m1%200h3m2%200h1m2%200h3m3%200h2m2%200h1m1%200h2m2%200h1m3%200h1m3%200h1m-41%201h1m1%200h3m1%200h1m1%200h2m2%200h3m1%200h3m1%200h1m2%200h2m3%200h1m2%200h6m2%200h2m-41%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h2m1%200h3m2%200h1m1%200h1m1%200h3m7%200h1m1%200h2m1%200h1m-41%201h1m1%200h3m1%200h1m2%200h2m2%200h1m4%200h3m3%200h1m1%200h2m1%200h1m1%200h1m1%200h1m1%200h2m3%200h1m-41%201h1m5%200h1m2%200h3m2%200h1m2%200h2m1%200h1m7%200h1m4%200h1m2%200h1m1%200h1m1%200h1m-41%201h7m1%200h2m1%200h1m2%200h1m4%200h2m1%200h4m1%200h1m2%200h3m1%200h1m1%200h2%27%2F%3E%3C%2Fsvg%3E"><div><div class="n"> 河口湖駅</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E6%B2%B3%E5%8F%A3%E6%B9%96%E9%A7%85&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27188%27%20height%3D%27188%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m2%200h1m4%200h1m4%200h2m1%200h2m1%200h3m2%200h1m5%200h1m1%200h7m-45%201h1m5%200h1m1%200h2m2%200h1m1%200h1m1%200h4m1%200h1m1%200h2m1%200h2m3%200h2m2%200h1m2%200h1m5%200h1m-45%201h1m1%200h3m1%200h1m1%200h3m5%200h3m1%200h2m1%200h4m1%200h2m2%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-45%201h1m1%200h3m1%200h1m1%200h3m1%200h2m2%200h1m1%200h1m2%200h1m1%200h1m4%200h1m2%200h3m1%200h2m1%200h1m1%200h3m1%200h1m-45%201h1m1%200h3m1%200h1m2%200h2m3%200h1m4%200h7m1%200h4m3%200h3m1%200h1m1%200h3m1%200h1m-45%201h1m5%200h1m4%200h2m1%200h1m2%200h1m2%200h1m3%200h5m2%200h1m6%200h1m5%200h1m-45%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-37%201h1m1%200h2m2%200h3m2%200h2m3%200h1m3%200h3m1%200h2m1%200h2m-37%201h1m5%200h1m1%200h1m3%200h1m1%200h1m1%200h2m1%200h8m2%200h2m3%200h1m1%200h3m2%200h3m-43%201h1m1%200h3m1%200h3m2%200h2m4%200h2m2%200h1m1%200h3m2%200h2m2%200h4m1%200h2m1%200h1m1%200h1m-42%201h1m1%200h1m1%200h2m1%200h3m4%200h4m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m3%200h6m1%200h1m1%200h1m-44%201h3m2%200h1m1%200h2m1%200h1m1%200h1m2%200h1m2%200h1m5%200h3m1%200h3m1%200h2m1%200h2m1%200h3m1%200h1m-43%201h2m1%200h1m2%200h1m2%200h1m2%200h1m1%200h3m1%200h1m1%200h1m2%200h2m1%200h1m1%200h1m1%200h1m1%200h4m2%200h1m1%200h1m2%200h1m-42%201h1m5%200h1m4%200h2m6%200h2m1%200h1m2%200h1m2%200h2m1%200h1m1%200h2m3%200h1m1%200h1m1%200h1m-44%201h2m3%200h1m2%200h1m1%200h2m1%200h1m1%200h1m1%200h7m1%200h2m1%200h1m2%200h3m2%200h2m2%200h1m-42%201h2m1%200h1m3%200h2m2%200h1m1%200h1m1%200h1m2%200h1m1%200h2m1%200h5m1%200h1m3%200h6m3%200h3m-45%201h2m4%200h1m2%200h3m1%200h2m3%200h2m1%200h1m1%200h3m1%200h1m1%200h1m1%200h1m3%200h1m1%200h1m1%200h1m3%200h1m-43%201h5m2%200h1m3%200h2m1%200h2m2%200h1m7%200h1m1%200h4m2%200h3m2%200h5m-44%201h2m1%200h3m2%200h1m2%200h1m1%200h1m3%200h1m3%200h3m3%200h2m2%200h1m4%200h4m1%200h3m-44%201h2m1%200h2m1%200h2m1%200h1m1%200h1m1%200h1m2%200h2m2%200h1m1%200h1m4%200h1m1%200h1m1%200h2m1%200h1m1%200h1m2%200h4m-44%201h1m2%200h8m1%200h2m2%200h11m2%200h3m3%200h6m1%200h2m-43%201h1m2%200h1m3%200h2m3%200h3m2%200h1m1%200h1m3%200h4m1%200h3m1%200h4m3%200h3m-43%201h1m2%200h2m1%200h1m1%200h3m1%200h1m1%200h1m1%200h1m1%200h3m1%200h1m1%200h1m1%200h1m1%200h2m1%200h6m1%200h1m1%200h1m1%200h1m-43%201h1m3%200h1m3%200h1m1%200h3m1%200h1m1%200h3m1%200h1m3%200h3m1%200h1m1%200h4m2%200h1m3%200h3m1%200h1m-41%201h5m1%200h2m5%200h8m2%200h3m1%200h2m3%200h5m2%200h2m-45%201h1m1%200h3m3%200h1m3%200h3m2%200h3m1%200h2m1%200h2m1%200h1m1%200h2m2%200h1m2%200h1m2%200h1m1%200h1m2%200h1m-45%201h1m4%200h5m1%200h1m1%200h1m1%200h2m3%200h3m3%200h1m3%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m-43%201h2m1%200h2m1%200h1m3%200h1m1%200h2m2%200h4m1%200h5m2%200h1m3%200h5m2%200h4m-43%201h2m1%200h1m1%200h4m1%200h2m1%200h3m4%200h1m1%200h1m1%200h1m3%200h3m6%200h1m1%200h1m-41%201h2m1%200h1m4%200h2m1%200h1m2%200h1m2%200h2m1%200h4m1%200h1m2%200h3m2%200h1m2%200h1m1%200h2m1%200h2m-43%201h3m1%200h3m3%200h1m3%200h1m5%200h9m3%200h1m3%200h5m1%200h1m1%200h1m-44%201h3m4%200h1m2%200h2m2%200h1m1%200h1m1%200h2m3%200h1m1%200h1m2%200h2m1%200h1m2%200h2m1%200h1m3%200h2m-42%201h1m3%200h1m4%200h2m3%200h2m1%200h1m1%200h1m2%200h2m3%200h1m1%200h1m2%200h1m2%200h5m-41%201h3m3%200h4m1%200h3m1%200h3m4%200h2m1%200h5m3%200h1m1%200h3m1%200h1m1%200h1m1%200h1m-41%201h1m1%200h3m2%200h1m3%200h1m1%200h1m2%200h2m3%200h2m4%200h4m1%200h1m2%200h2m2%200h1m-43%201h4m3%200h2m4%200h5m1%200h2m2%200h1m1%200h1m1%200h3m1%200h8m1%200h3m-44%201h1m2%200h2m1%200h2m1%200h1m5%200h1m1%200h8m1%200h1m1%200h3m1%200h11m1%200h1m-37%201h3m2%200h1m2%200h1m1%200h1m1%200h1m3%200h2m1%200h1m1%200h3m1%200h1m1%200h2m3%200h5m-45%201h7m3%200h1m3%200h1m3%200h3m1%200h1m1%200h5m2%200h6m1%200h1m1%200h1m1%200h2m-44%201h1m5%200h1m2%200h4m7%200h1m3%200h2m3%200h3m1%200h4m3%200h5m-45%201h1m1%200h3m1%200h1m3%200h4m2%200h3m1%200h6m8%200h8m2%200h1m-45%201h1m1%200h3m1%200h1m3%200h1m3%200h1m1%200h1m2%200h2m9%200h2m7%200h2m1%200h3m-45%201h1m1%200h3m1%200h1m3%200h2m3%200h6m1%200h1m1%200h2m3%200h1m2%200h2m2%200h2m1%200h2m1%200h1m1%200h1m-45%201h1m5%200h1m4%200h2m1%200h2m2%200h3m2%200h1m1%200h1m1%200h6m8%200h2m-43%201h7m1%200h2m1%200h1m3%200h3m1%200h1m1%200h1m2%200h2m4%200h2m2%200h1m1%200h6m1%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n"> バスタ新宿（高速バス）</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E3%83%90%E3%82%B9%E3%82%BF%E6%96%B0%E5%AE%BF&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m3%200h1m1%200h1m6%200h2m1%200h2m1%200h1m2%200h1m1%200h1m1%200h3m2%200h2m2%200h2m3%200h7m-53%201h1m5%200h1m2%200h1m1%200h1m2%200h3m1%200h2m3%200h2m1%200h1m1%200h3m2%200h1m2%200h1m1%200h3m1%200h2m2%200h1m5%200h1m-53%201h1m1%200h3m1%200h1m2%200h1m2%200h4m3%200h3m3%200h6m1%200h7m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m6%200h1m6%200h1m3%200h2m4%200h1m4%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m6%200h3m1%200h1m4%200h1m1%200h5m1%200h1m1%200h1m3%200h1m1%200h2m1%200h2m3%200h1m1%200h3m1%200h1m-53%201h1m5%200h1m1%200h5m1%200h1m4%200h4m1%200h1m3%200h1m1%200h1m3%200h2m1%200h1m4%200h1m3%200h1m5%200h1m-53%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-42%201h5m1%200h1m4%200h1m1%200h1m3%200h2m1%200h1m2%200h5m4%200h2m-45%201h1m2%200h1m1%200h2m1%200h2m2%200h4m1%200h3m2%200h7m4%200h4m1%200h1m1%200h1m2%200h3m1%200h1m-48%201h1m3%200h2m2%200h1m3%200h2m2%200h1m1%200h2m1%200h3m4%200h2m3%200h1m1%200h1m1%200h1m5%200h1m1%200h1m2%200h1m1%200h1m1%200h1m-53%201h1m1%200h1m1%200h3m3%200h4m1%200h1m2%200h1m5%200h3m4%200h4m1%200h1m2%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h2m-44%201h2m3%200h6m1%200h1m1%200h2m2%200h1m2%200h4m3%200h2m1%200h6m3%200h4m-52%201h1m1%200h2m2%200h2m3%200h1m3%200h1m1%200h4m1%200h3m2%200h2m2%200h4m1%200h1m1%200h3m2%200h1m1%200h5m-48%201h1m4%200h1m2%200h2m3%200h1m2%200h1m2%200h1m1%200h1m2%200h1m3%200h2m2%200h1m11%200h4m-50%201h4m2%200h3m1%200h2m1%200h3m2%200h2m2%200h1m5%200h3m1%200h1m1%200h2m1%200h3m1%200h1m1%200h1m1%200h1m2%200h2m1%200h2m-53%201h2m1%200h3m2%200h2m4%200h4m5%200h1m1%200h1m3%200h1m2%200h2m1%200h3m1%200h2m4%200h1m2%200h1m2%200h2m-53%201h1m1%200h5m2%200h2m1%200h2m1%200h2m3%200h1m3%200h1m2%200h1m1%200h4m3%200h2m1%200h1m3%200h1m2%200h1m1%200h4m-52%201h2m1%200h1m3%200h3m1%200h4m1%200h7m1%200h2m1%200h3m2%200h2m2%200h1m1%200h1m1%200h1m3%200h2m1%200h1m2%200h3m-52%201h3m2%200h1m1%200h1m1%200h1m3%200h1m2%200h1m1%200h2m1%200h2m2%200h4m4%200h3m1%200h3m2%200h3m1%200h4m1%200h1m-52%201h2m1%200h1m2%200h1m3%200h1m1%200h2m3%200h3m1%200h2m7%200h6m4%200h1m2%200h2m1%200h1m4%200h1m-52%201h3m1%200h2m1%200h1m1%200h1m1%200h1m2%200h1m1%200h3m2%200h1m2%200h3m2%200h1m2%200h1m1%200h3m1%200h8m1%200h5m-52%201h1m1%200h1m1%200h1m9%200h1m2%200h3m3%200h1m6%200h2m6%200h1m1%200h1m3%200h1m5%200h2m-53%201h7m3%200h2m1%200h1m6%200h1m2%200h2m1%200h1m3%200h3m1%200h4m1%200h1m5%200h6m-51%201h1m1%200h2m1%200h1m1%200h1m3%200h1m4%200h1m1%200h1m6%200h2m2%200h1m1%200h1m1%200h4m2%200h3m6%200h1m1%200h1m-48%201h8m2%200h1m2%200h2m2%200h18m2%200h1m1%200h1m1%200h6m1%200h2m-51%201h1m1%200h1m3%200h1m1%200h1m2%200h3m1%200h1m1%200h2m2%200h2m3%200h1m2%200h4m2%200h1m2%200h1m2%200h2m3%200h2m-47%201h2m1%200h1m1%200h1m2%200h2m2%200h1m1%200h1m2%200h5m1%200h1m1%200h6m1%200h1m2%200h4m1%200h2m1%200h1m1%200h1m3%200h1m-53%201h1m3%200h1m3%200h1m2%200h1m2%200h6m3%200h2m3%200h1m2%200h1m1%200h2m1%200h1m1%200h3m2%200h2m3%200h1m-49%201h2m1%200h8m1%200h2m7%200h1m2%200h7m2%200h1m2%200h1m1%200h1m2%200h1m2%200h5m3%200h1m-52%201h2m6%200h3m1%200h1m3%200h1m1%200h1m1%200h1m2%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h2m2%200h1m1%200h1m3%200h1m1%200h4m-52%201h1m1%200h2m1%200h1m1%200h2m1%200h1m3%200h1m1%200h3m1%200h2m3%200h1m2%200h1m1%200h1m1%200h1m2%200h1m2%200h3m1%200h1m1%200h2m1%200h5m-52%201h1m1%200h1m1%200h1m3%200h1m1%200h2m1%200h3m1%200h1m3%200h4m1%200h3m1%200h2m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m-45%201h3m1%200h4m12%200h4m2%200h2m1%200h1m2%200h5m1%200h2m1%200h1m1%200h1m5%200h1m1%200h1m-53%201h1m1%200h1m8%200h1m1%200h2m1%200h1m3%200h2m1%200h2m2%200h1m1%200h1m3%200h1m3%200h1m5%200h4m2%200h1m1%200h2m-53%201h2m1%200h5m1%200h1m1%200h1m1%200h1m3%200h2m2%200h1m3%200h1m2%200h3m1%200h6m2%200h2m1%200h2m3%200h2m-47%201h3m2%200h2m1%200h1m2%200h1m5%200h1m3%200h1m1%200h2m6%200h3m1%200h4m1%200h1m1%200h2m2%200h3m-50%201h1m2%200h3m1%200h2m2%200h1m3%200h2m3%200h1m2%200h4m1%200h1m1%200h1m3%200h1m2%200h4m3%200h2m1%200h1m1%200h2m-45%201h1m1%200h5m1%200h1m2%200h1m5%200h2m1%200h1m2%200h1m7%200h1m4%200h1m5%200h1m-51%201h1m4%200h5m1%200h2m1%200h2m2%200h2m1%200h1m1%200h1m7%200h1m2%200h1m1%200h1m1%200h2m1%200h2m2%200h2m1%200h2m2%200h1m-51%201h1m2%200h1m1%200h3m3%200h1m1%200h1m1%200h1m2%200h6m1%200h1m3%200h1m2%200h3m1%200h1m1%200h1m3%200h1m1%200h2m-48%201h3m3%200h4m2%200h1m1%200h1m1%200h7m1%200h4m1%200h2m1%200h6m1%200h1m1%200h4m4%200h3m-50%201h2m3%200h1m2%200h1m2%200h2m5%200h2m1%200h1m1%200h1m6%200h1m5%200h1m2%200h1m1%200h1m5%200h2m1%200h1m-53%201h2m1%200h5m1%200h3m1%200h2m2%200h1m1%200h1m4%200h3m2%200h1m1%200h2m2%200h1m1%200h1m1%200h1m2%200h1m1%200h1m1%200h2m4%200h1m-52%201h2m5%200h6m2%200h1m1%200h1m1%200h1m1%200h1m2%200h1m1%200h2m3%200h1m1%200h4m5%200h1m1%200h1m1%200h1m1%200h1m2%200h1m-50%201h1m2%200h1m1%200h5m4%200h3m2%200h7m1%200h1m5%200h3m1%200h1m1%200h1m1%200h5m1%200h3m-45%201h1m1%200h2m1%200h1m3%200h2m1%200h1m1%200h3m3%200h2m3%200h1m2%200h1m4%200h1m2%200h1m3%200h1m2%200h2m-53%201h7m3%200h2m1%200h4m1%200h2m4%200h1m1%200h1m1%200h2m4%200h1m1%200h2m1%200h1m1%200h1m2%200h1m1%200h1m1%200h4m-52%201h1m5%200h1m1%200h1m2%200h1m1%200h1m2%200h2m1%200h2m2%200h2m3%200h1m1%200h1m1%200h1m5%200h1m1%200h2m2%200h1m3%200h1m1%200h2m-52%201h1m1%200h3m1%200h1m3%200h1m3%200h2m1%200h1m4%200h7m1%200h1m1%200h1m2%200h4m1%200h2m1%200h7m2%200h1m-53%201h1m1%200h3m1%200h1m1%200h2m1%200h1m3%200h1m1%200h2m3%200h3m6%200h1m1%200h2m2%200h1m1%200h1m1%200h1m2%200h6m1%200h1m-52%201h1m1%200h3m1%200h1m2%200h6m1%200h7m3%200h1m1%200h3m5%200h1m3%200h2m1%200h1m3%200h2m1%200h1m-51%201h1m5%200h1m2%200h1m1%200h1m3%200h1m4%200h1m1%200h3m2%200h1m2%200h6m3%200h2m2%200h1m1%200h1m5%200h1m-52%201h7m1%200h6m1%200h3m3%200h1m2%200h1m1%200h3m2%200h3m1%200h2m1%200h2m2%200h1m3%200h1m1%200h2m1%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">① 五重塔（新倉山浅間公園）</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E5%80%89%E5%B1%B1%E6%B5%85%E9%96%93%E5%85%AC%E5%9C%92%20%E5%BF%A0%E9%9C%8A%E5%A1%94&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27236%27%20height%3D%27236%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m2%200h2m6%200h3m4%200h1m1%200h2m2%200h1m3%200h1m2%200h1m4%200h1m1%200h1m1%200h2m2%200h7m-57%201h1m5%200h1m4%200h3m3%200h1m1%200h2m5%200h5m2%200h1m7%200h3m3%200h1m2%200h1m5%200h1m-57%201h1m1%200h3m1%200h1m3%200h1m1%200h1m9%200h4m3%200h1m1%200h1m1%200h2m5%200h1m1%200h1m1%200h1m1%200h2m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m2%200h1m1%200h1m2%200h2m1%200h1m5%200h1m5%200h1m1%200h1m3%200h1m2%200h1m8%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m2%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h1m1%200h9m1%200h2m4%200h2m1%200h2m2%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m5%200h1m1%200h1m1%200h1m5%200h2m1%200h1m1%200h1m1%200h1m1%200h2m3%200h4m3%200h1m8%200h1m3%200h1m5%200h1m-57%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-47%201h2m1%200h1m2%200h1m1%200h1m3%200h5m3%200h1m1%200h1m3%200h2m1%200h1m1%200h2m3%200h3m-49%201h1m2%200h1m1%200h2m1%200h1m1%200h1m1%200h4m4%200h1m1%200h2m1%200h6m5%200h3m1%200h1m1%200h4m3%200h1m1%200h1m-52%201h2m1%200h2m2%200h2m4%200h2m1%200h1m1%200h3m6%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h2m2%200h2m2%200h1m5%200h4m-56%201h2m3%200h1m2%200h4m1%200h1m1%200h2m1%200h4m1%200h3m2%200h1m2%200h1m3%200h2m1%200h1m2%200h1m2%200h7m1%200h2m1%200h1m-57%201h1m1%200h2m6%200h1m1%200h1m1%200h1m1%200h1m1%200h2m1%200h3m2%200h1m2%200h1m3%200h1m1%200h1m2%200h1m1%200h1m6%200h1m1%200h4m2%200h2m-57%201h1m2%200h5m5%200h1m5%200h1m1%200h1m2%200h2m2%200h1m3%200h1m1%200h1m1%200h3m1%200h3m1%200h3m1%200h1m3%200h2m1%200h2m-55%201h1m5%200h1m3%200h1m6%200h4m1%200h3m1%200h2m1%200h1m2%200h1m2%200h1m2%200h2m1%200h1m2%200h1m2%200h1m1%200h2m3%200h1m-55%201h2m1%200h2m1%200h2m1%200h1m5%200h1m1%200h2m2%200h1m2%200h1m1%200h2m2%200h2m1%200h2m2%200h2m1%200h2m2%200h1m1%200h1m1%200h1m1%200h1m2%200h1m-56%201h1m4%200h1m2%200h1m1%200h1m3%200h1m1%200h2m1%200h2m3%200h1m1%200h1m1%200h1m3%200h2m1%200h3m1%200h2m1%200h4m3%200h1m1%200h3m-54%201h2m1%200h4m1%200h1m1%200h3m3%200h1m1%200h1m1%200h2m3%200h3m1%200h6m1%200h2m1%200h1m1%200h1m1%200h2m1%200h1m4%200h1m4%200h1m-55%201h1m1%200h2m4%200h1m1%200h1m1%200h2m1%200h1m1%200h2m2%200h1m1%200h1m1%200h3m2%200h2m2%200h6m3%200h1m3%200h3m1%200h1m1%200h1m-55%201h1m2%200h3m1%200h1m2%200h3m2%200h2m2%200h2m1%200h6m1%200h3m3%200h2m1%200h1m4%200h2m1%200h3m1%200h2m1%200h3m-57%201h1m1%200h2m4%200h1m1%200h1m2%200h2m3%200h1m8%200h1m2%200h3m1%200h1m1%200h1m3%200h1m2%200h2m1%200h1m1%200h1m1%200h1m4%200h2m-56%201h2m1%200h5m2%200h1m1%200h1m3%200h1m1%200h1m1%200h6m1%200h2m1%200h1m1%200h5m2%200h1m1%200h1m2%200h1m3%200h1m1%200h3m1%200h2m-55%201h2m1%200h1m1%200h3m1%200h1m2%200h2m11%200h1m2%200h1m6%200h1m7%200h1m5%200h1m1%200h2m1%200h1m-57%201h7m3%200h1m1%200h1m3%200h3m2%200h1m1%200h2m1%200h1m1%200h1m1%200h2m3%200h2m1%200h1m3%200h3m1%200h2m1%200h1m4%200h3m-57%201h1m1%200h4m1%200h2m1%200h1m2%200h1m1%200h1m1%200h1m2%200h1m5%200h2m1%200h4m6%200h3m1%200h1m3%200h2m1%200h1m1%200h2m2%200h1m-57%201h1m3%200h1m1%200h4m2%200h1m1%200h1m1%200h1m1%200h2m2%200h2m2%200h4m1%200h1m1%200h5m2%200h5m1%200h1m2%200h5m1%200h2m-57%201h3m4%200h2m1%200h2m1%200h1m6%200h4m2%200h1m1%200h2m2%200h3m2%200h1m1%200h1m1%200h1m1%200h4m2%200h1m1%200h6m-55%201h1m1%200h9m1%200h2m6%200h1m1%200h1m1%200h8m2%200h1m1%200h3m2%200h1m2%200h1m1%200h5m1%200h1m-51%201h1m3%200h1m2%200h1m4%200h4m1%200h2m2%200h2m3%200h1m1%200h2m1%200h2m2%200h1m8%200h1m3%200h1m-49%201h1m1%200h1m1%200h2m2%200h2m2%200h2m7%200h2m1%200h1m1%200h4m1%200h2m1%200h2m3%200h4m1%200h1m1%200h1m1%200h1m3%200h1m-57%201h3m1%200h1m3%200h2m5%200h1m3%200h5m1%200h2m3%200h1m1%200h2m1%200h1m1%200h3m4%200h1m3%200h1m3%200h1m-53%201h1m3%200h7m2%200h1m1%200h4m1%200h2m3%200h6m1%200h4m1%200h1m6%200h2m2%200h5m2%200h2m-55%201h2m4%200h2m5%200h3m2%200h1m1%200h1m3%200h3m1%200h6m3%200h2m1%200h1m1%200h1m1%200h3m3%200h2m1%200h2m-56%201h2m1%200h7m1%200h2m3%200h3m4%200h2m1%200h1m2%200h1m2%200h1m3%200h1m1%200h3m3%200h3m5%200h1m-54%201h1m1%200h1m2%200h1m2%200h2m2%200h4m1%200h1m2%200h2m1%200h1m1%200h1m7%200h1m1%200h3m4%200h2m1%200h1m1%200h5m4%200h1m-57%201h2m1%200h1m2%200h2m1%200h2m2%200h1m3%200h1m1%200h3m1%200h2m2%200h1m2%200h1m1%200h1m1%200h2m3%200h1m2%200h1m1%200h3m1%200h3m2%200h3m-56%201h1m4%200h1m1%200h2m1%200h1m3%200h3m4%200h2m2%200h3m2%200h2m6%200h4m3%200h1m1%200h1m7%200h2m-54%201h2m1%200h4m1%200h1m3%200h1m1%200h1m1%200h3m4%200h1m1%200h3m1%200h5m1%200h1m1%200h2m2%200h1m3%200h1m1%200h2m1%200h1m2%200h1m-55%201h1m4%200h2m1%200h1m1%200h2m1%200h1m2%200h2m1%200h2m3%200h1m4%200h1m2%200h3m3%200h1m3%200h3m1%200h2m1%200h2m3%200h1m-57%201h3m2%200h5m2%200h1m2%200h4m1%200h2m1%200h1m6%200h2m2%200h3m1%200h4m5%200h1m1%200h1m4%200h2m-55%201h1m1%200h2m3%200h2m3%200h1m1%200h3m2%200h1m5%200h1m1%200h2m1%200h3m1%200h1m2%200h2m1%200h1m1%200h1m5%200h3m1%200h1m-54%201h1m3%200h1m1%200h2m2%200h1m1%200h3m3%200h4m2%200h2m2%200h1m1%200h1m1%200h1m1%200h4m1%200h4m1%200h2m2%200h2m1%200h3m-52%201h1m1%200h1m3%200h1m2%200h1m3%200h1m2%200h2m2%200h2m1%200h1m1%200h1m1%200h1m1%200h3m1%200h1m3%200h2m3%200h2m1%200h3m3%200h1m1%200h2m-57%201h2m1%200h1m2%200h2m1%200h3m6%200h1m1%200h1m2%200h4m1%200h1m1%200h4m1%200h2m1%200h2m1%200h1m1%200h3m1%200h2m1%200h3m1%200h3m-57%201h2m1%200h1m1%200h1m4%200h1m1%200h1m1%200h1m2%200h4m1%200h1m3%200h2m2%200h2m1%200h1m1%200h4m5%200h3m3%200h3m2%200h1m-53%201h2m1%200h1m3%200h2m7%200h1m1%200h1m1%200h1m2%200h2m1%200h2m2%200h5m2%200h1m1%200h2m2%200h2m1%200h3m3%200h1m-55%201h1m1%200h1m3%200h2m1%200h1m2%200h1m1%200h1m3%200h1m3%200h1m1%200h3m5%200h1m1%200h3m3%200h1m1%200h3m2%200h1m1%200h1m3%200h3m-57%201h1m1%200h1m2%200h4m4%200h3m1%200h1m1%200h1m1%200h4m1%200h2m2%200h3m1%200h4m1%200h1m7%200h1m2%200h1m4%200h2m-57%201h5m4%200h3m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m3%200h1m1%200h2m1%200h1m1%200h2m2%200h2m1%200h2m2%200h3m3%200h1m-48%201h1m1%200h1m4%200h2m3%200h1m1%200h1m4%200h8m2%200h4m1%200h4m1%200h1m2%200h5m3%200h1m-49%201h3m5%200h2m1%200h3m1%200h1m1%200h2m3%200h2m4%200h2m2%200h1m3%200h5m3%200h1m2%200h2m-57%201h7m2%200h2m1%200h1m1%200h3m3%200h2m2%200h3m1%200h1m1%200h2m2%200h1m4%200h6m3%200h1m1%200h1m1%200h1m1%200h2m-56%201h1m5%200h1m1%200h1m2%200h3m2%200h4m1%200h3m1%200h2m3%200h3m1%200h1m2%200h1m1%200h3m2%200h1m3%200h1m3%200h2m-54%201h1m1%200h3m1%200h1m4%200h2m1%200h1m1%200h3m3%200h1m1%200h11m1%200h1m4%200h5m1%200h7m2%200h1m-57%201h1m1%200h3m1%200h1m1%200h2m1%200h1m3%200h2m6%200h3m1%200h1m1%200h2m1%200h1m2%200h1m1%200h2m1%200h1m3%200h2m2%200h1m1%200h1m1%200h1m1%200h3m-57%201h1m1%200h3m1%200h1m4%200h3m2%200h1m1%200h5m3%200h4m6%200h1m2%200h4m5%200h5m1%200h1m1%200h1m-57%201h1m5%200h1m3%200h2m4%200h1m2%200h4m1%200h2m2%200h1m2%200h2m1%200h2m1%200h1m1%200h1m2%200h1m3%200h3m3%200h2m-54%201h7m1%200h1m2%200h2m4%200h3m1%200h1m3%200h1m1%200h3m3%200h2m1%200h2m1%200h5m1%200h2m1%200h4m3%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">② 大石公園</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E5%A4%A7%E7%9F%B3%E5%85%AC%E5%9C%92%20%E6%B2%B3%E5%8F%A3%E6%B9%96%E8%87%AA%E7%84%B6%E7%94%9F%E6%B4%BB%E9%A4%A8&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27172%27%20height%3D%27172%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h1m1%200h1m1%200h1m2%200h5m2%200h1m1%200h1m3%200h2m2%200h1m1%200h7m-41%201h1m5%200h1m1%200h2m3%200h1m2%200h4m2%200h1m2%200h1m2%200h1m2%200h1m2%200h1m5%200h1m-41%201h1m1%200h3m1%200h1m1%200h1m6%200h1m3%200h1m1%200h1m3%200h1m1%200h1m2%200h3m1%200h1m1%200h3m1%200h1m-41%201h1m1%200h3m1%200h1m3%200h1m4%200h3m3%200h1m2%200h2m2%200h2m2%200h1m1%200h1m1%200h3m1%200h1m-41%201h1m1%200h3m1%200h1m1%200h2m1%200h1m3%200h1m2%200h3m1%200h1m2%200h2m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-41%201h1m5%200h1m3%200h1m1%200h2m2%200h2m3%200h1m1%200h4m1%200h1m5%200h1m5%200h1m-41%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-31%201h2m1%200h2m1%200h1m6%200h1m1%200h1m2%200h1m2%200h2m-33%201h1m2%200h6m6%200h1m1%200h1m5%200h2m1%200h4m1%200h3m2%200h1m1%200h3m-41%201h1m1%200h1m2%200h1m3%200h1m3%200h1m3%200h3m2%200h3m1%200h2m1%200h1m1%200h1m1%200h1m2%200h1m-36%201h4m1%200h2m1%200h1m4%200h4m3%200h1m1%200h1m3%200h4m5%200h1m1%200h2m-40%201h1m6%200h1m1%200h2m1%200h2m3%200h1m1%200h2m2%200h1m2%200h2m1%200h1m1%200h4m1%200h2m-34%201h3m3%200h3m1%200h3m1%200h1m4%200h1m3%200h2m1%200h1m3%200h2m4%200h1m-41%201h1m1%200h1m4%200h1m1%200h2m7%200h1m3%200h3m2%200h3m6%200h1m3%200h1m-41%201h1m2%200h1m2%200h1m7%200h1m2%200h3m1%200h1m3%200h1m1%200h1m2%200h2m1%200h2m3%200h3m-36%201h1m3%200h4m5%200h2m6%200h1m4%200h1m1%200h1m2%200h5m-40%201h1m4%200h1m1%200h1m1%200h1m1%200h2m1%200h2m1%200h3m2%200h1m3%200h1m2%200h1m1%200h2m-31%201h1m1%200h1m8%200h2m2%200h1m1%200h1m3%200h2m1%200h4m1%200h2m2%200h2m-38%201h1m1%200h2m2%200h1m1%200h1m2%200h1m1%200h7m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m3%200h2m1%200h3m-39%201h4m1%200h2m2%200h1m1%200h4m2%200h1m5%200h1m1%200h2m1%200h2m1%200h2m1%200h1m1%200h3m-40%201h3m1%200h4m2%200h3m2%200h2m1%200h1m4%200h1m1%200h4m1%200h4m2%200h1m1%200h2m-41%201h2m3%200h1m2%200h1m1%200h1m3%200h2m3%200h1m3%200h1m1%200h3m2%200h2m1%200h1m2%200h3m-38%201h2m1%200h3m2%200h1m5%200h1m1%200h2m4%200h1m1%200h1m1%200h1m5%200h2m1%200h3m-39%201h2m3%200h1m1%200h1m1%200h1m2%200h2m2%200h2m1%200h2m2%200h2m1%200h2m1%200h1m4%200h1m1%200h2m-38%201h1m1%200h1m3%200h1m1%200h1m1%200h1m1%200h1m2%200h2m3%200h1m3%200h1m2%200h2m2%200h2m1%200h2m1%200h3m-37%201h3m2%200h3m1%200h1m7%200h1m2%200h1m1%200h5m2%200h1m3%200h1m1%200h3m-41%201h3m1%200h1m1%200h1m2%200h2m1%200h2m2%200h1m2%200h3m2%200h1m2%200h2m2%200h4m2%200h1m1%200h2m-41%201h3m2%200h1m3%200h2m3%200h2m6%200h1m4%200h1m3%200h1m3%200h6m-40%201h1m1%200h2m1%200h4m3%200h3m1%200h1m1%200h2m1%200h1m1%200h2m4%200h4m3%200h1m-38%201h1m1%200h1m1%200h2m4%200h3m1%200h1m1%200h7m3%200h2m1%200h1m1%200h1m1%200h1m2%200h2m1%200h1m-40%201h2m1%200h1m1%200h4m1%200h1m4%200h3m1%200h1m1%200h5m1%200h3m1%200h1m1%200h1m2%200h5m-41%201h2m1%200h2m2%200h1m1%200h2m2%200h2m4%200h2m4%200h1m1%200h2m5%200h1m3%200h2m-40%201h2m1%200h1m1%200h2m1%200h2m1%200h2m3%200h1m2%200h1m2%200h1m1%200h1m2%200h1m1%200h10m1%200h1m-33%201h3m4%200h1m2%200h3m4%200h4m3%200h1m3%200h1m1%200h2m-40%201h7m1%200h1m1%200h2m2%200h2m1%200h1m5%200h1m1%200h1m1%200h1m1%200h4m1%200h1m1%200h1m-37%201h1m5%200h1m1%200h1m1%200h3m1%200h5m1%200h1m1%200h2m2%200h1m1%200h2m2%200h1m3%200h2m2%200h1m-41%201h1m1%200h3m1%200h1m1%200h1m2%200h4m1%200h5m2%200h2m3%200h1m2%200h10m-41%201h1m1%200h3m1%200h1m1%200h4m1%200h2m1%200h3m2%200h1m1%200h1m1%200h3m3%200h2m2%200h1m1%200h2m1%200h1m-41%201h1m1%200h3m1%200h1m2%200h2m2%200h1m4%200h3m3%200h1m1%200h2m1%200h1m3%200h1m1%200h4m1%200h1m-41%201h1m5%200h1m2%200h3m2%200h1m2%200h2m1%200h1m7%200h1m4%200h1m2%200h1m1%200h1m1%200h1m-41%201h7m1%200h2m1%200h1m2%200h1m4%200h2m1%200h4m1%200h1m2%200h3m1%200h1m1%200h2%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">③ 忍野八海</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E5%BF%8D%E9%87%8E%E5%85%AB%E6%B5%B7&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27236%27%20height%3D%27236%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h2m3%200h1m1%200h1m1%200h2m3%200h1m1%200h4m2%200h2m3%200h1m4%200h1m1%200h2m2%200h2m2%200h7m-57%201h1m5%200h1m5%200h1m3%200h1m4%200h1m1%200h1m1%200h1m5%200h2m1%200h1m1%200h5m3%200h2m1%200h1m2%200h1m5%200h1m-57%201h1m1%200h3m1%200h1m4%200h3m2%200h1m3%200h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m3%200h2m3%200h4m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m1%200h1m1%200h5m1%200h2m4%200h1m1%200h2m2%200h3m3%200h1m2%200h2m1%200h1m2%200h1m3%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m1%200h3m1%200h1m1%200h2m1%200h2m1%200h1m1%200h1m2%200h4m1%200h7m1%200h1m2%200h2m1%200h2m2%200h1m2%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-57%201h1m5%200h1m1%200h2m1%200h2m3%200h4m4%200h1m1%200h1m3%200h5m1%200h2m1%200h1m1%200h1m3%200h2m3%200h1m5%200h1m-57%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-49%201h1m4%200h7m2%200h3m1%200h1m3%200h1m1%200h1m3%200h2m1%200h1m4%200h1m1%200h1m1%200h1m-49%201h1m3%200h1m1%200h3m2%200h3m3%200h3m5%200h8m1%200h3m1%200h1m2%200h2m1%200h4m1%200h5m2%200h1m-56%201h2m2%200h1m5%200h3m1%200h2m1%200h1m2%200h1m1%200h3m4%200h1m2%200h7m2%200h1m2%200h1m2%200h1m1%200h2m3%200h1m-52%201h1m1%200h3m4%200h5m2%200h1m2%200h1m3%200h2m1%200h2m1%200h3m2%200h2m2%200h1m4%200h1m4%200h1m2%200h1m-56%201h4m3%200h1m2%200h1m3%200h1m1%200h2m1%200h1m1%200h1m6%200h2m1%200h4m2%200h1m3%200h2m3%200h6m1%200h1m-53%201h3m2%200h3m1%200h1m1%200h1m3%200h2m3%200h2m1%200h1m4%200h1m1%200h2m3%200h1m1%200h1m2%200h2m1%200h2m1%200h1m2%200h1m2%200h1m2%200h1m-57%201h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h4m5%200h1m2%200h1m3%200h1m2%200h1m1%200h2m1%200h2m1%200h2m1%200h2m1%200h2m2%200h1m1%200h3m1%200h2m-55%201h1m2%200h3m4%200h2m1%200h3m1%200h2m1%200h1m1%200h2m1%200h6m3%200h1m4%200h1m1%200h2m1%200h2m3%200h3m1%200h2m-55%201h1m7%200h1m1%200h2m3%200h2m3%200h2m1%200h3m6%200h4m2%200h1m2%200h1m1%200h2m5%200h1m1%200h1m1%200h2m-56%201h3m1%200h3m2%200h2m4%200h2m2%200h2m3%200h2m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h2m6%200h1m3%200h1m-56%201h1m1%200h1m5%200h2m1%200h1m5%200h2m1%200h1m1%200h1m1%200h2m1%200h1m1%200h2m1%200h1m2%200h1m1%200h2m1%200h3m2%200h1m2%200h3m3%200h2m-56%201h2m3%200h5m1%200h3m1%200h2m1%200h1m3%200h2m1%200h1m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m2%200h2m2%200h2m2%200h2m1%200h1m2%200h1m-56%201h1m1%200h1m2%200h1m1%200h6m4%200h4m1%200h1m4%200h1m2%200h3m1%200h1m1%200h1m3%200h1m4%200h2m1%200h1m1%200h1m5%200h1m-56%201h2m3%200h1m4%200h1m2%200h1m1%200h2m2%200h2m1%200h1m8%200h2m2%200h1m1%200h1m2%200h2m1%200h4m2%200h2m1%200h1m1%200h2m-55%201h4m3%200h3m2%200h2m3%200h4m1%200h1m1%200h4m2%200h1m3%200h4m2%200h1m1%200h1m2%200h2m1%200h1m-50%201h2m1%200h1m1%200h3m1%200h1m4%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h3m2%200h1m2%200h3m1%200h2m1%200h1m2%200h1m2%200h1m1%200h4m-54%201h2m1%200h2m3%200h2m1%200h1m1%200h1m1%200h2m2%200h2m1%200h1m2%200h1m4%200h1m2%200h1m1%200h1m1%200h3m1%200h2m1%200h1m1%200h1m1%200h2m1%200h1m-50%201h1m1%200h3m1%200h1m1%200h3m1%200h1m2%200h2m1%200h1m1%200h2m1%200h2m2%200h1m5%200h2m5%200h1m1%200h1m2%200h1m2%200h2m1%200h1m1%200h1m-54%201h1m2%200h1m2%200h1m1%200h1m1%200h1m1%200h5m1%200h1m1%200h1m1%200h3m1%200h1m1%200h2m3%200h2m1%200h1m1%200h1m1%200h1m2%200h1m2%200h3m-51%201h2m2%200h6m1%200h2m1%200h4m1%200h4m3%200h7m5%200h3m1%200h2m4%200h5m-53%201h1m1%200h3m3%200h2m6%200h1m3%200h2m3%200h2m3%200h8m3%200h1m1%200h2m1%200h3m3%200h1m2%200h1m-54%201h3m1%200h1m1%200h3m2%200h1m1%200h2m2%200h4m2%200h2m1%200h1m1%200h4m1%200h2m1%200h1m2%200h1m2%200h5m1%200h1m1%200h1m3%200h1m-55%201h3m3%200h1m1%200h5m1%200h2m2%200h1m2%200h2m1%200h1m3%200h1m1%200h1m2%200h2m1%200h2m2%200h2m1%200h1m2%200h1m3%200h1m1%200h1m-55%201h1m1%200h1m1%200h5m1%200h1m4%200h2m4%200h4m1%200h5m3%200h1m1%200h1m2%200h6m3%200h5m2%200h1m-55%201h4m2%200h1m1%200h1m1%200h1m1%200h1m1%200h2m3%200h2m5%200h2m1%200h1m2%200h3m1%200h1m1%200h2m3%200h1m1%200h1m2%200h2m2%200h1m1%200h2m-56%201h7m1%200h2m2%200h1m3%200h2m1%200h2m1%200h2m1%200h3m1%200h1m1%200h4m2%200h2m2%200h4m4%200h1m1%200h1m2%200h2m-56%201h1m2%200h1m2%200h1m2%200h2m2%200h1m1%200h1m3%200h3m1%200h4m1%200h2m1%200h1m4%200h3m2%200h1m7%200h1m2%200h2m-55%201h2m4%200h1m1%200h1m1%200h2m1%200h1m1%200h4m1%200h1m4%200h1m2%200h2m1%200h1m1%200h1m2%200h3m1%200h2m1%200h1m3%200h1m8%200h1m-57%201h2m2%200h1m2%200h1m3%200h1m2%200h1m2%200h2m1%200h2m1%200h1m3%200h4m1%200h1m1%200h1m1%200h2m1%200h1m3%200h2m1%200h1m2%200h4m-53%201h1m2%200h2m1%200h1m2%200h1m1%200h3m1%200h2m1%200h1m1%200h1m1%200h2m1%200h2m2%200h5m2%200h2m3%200h1m1%200h3m5%200h2m1%200h3m-55%201h4m1%200h7m3%200h1m1%200h1m1%200h1m2%200h2m1%200h4m1%200h2m1%200h5m1%200h2m1%200h1m2%200h2m4%200h2m-49%201h5m1%200h2m2%200h4m7%200h1m1%200h1m1%200h1m1%200h2m3%200h1m1%200h4m1%200h1m1%200h3m2%200h4m-56%201h6m2%200h1m1%200h1m5%200h1m1%200h1m1%200h4m1%200h2m3%200h1m1%200h2m2%200h7m3%200h1m3%200h1m1%200h1m-53%201h2m1%200h1m1%200h2m4%200h3m1%200h1m1%200h1m3%200h2m1%200h2m2%200h3m1%200h2m2%200h2m1%200h2m1%200h1m1%200h2m2%200h2m1%200h2m3%200h1m-57%201h3m1%200h1m2%200h1m1%200h1m3%200h1m1%200h2m1%200h1m1%200h1m1%200h4m3%200h5m1%200h2m3%200h3m1%200h1m2%200h1m1%200h1m1%200h1m1%200h2m-53%201h1m1%200h1m1%200h1m1%200h2m2%200h3m1%200h4m1%200h2m2%200h1m3%200h1m1%200h1m1%200h2m6%200h1m1%200h1m8%200h2m-54%201h1m3%200h2m6%200h3m1%200h3m7%200h3m1%200h2m1%200h6m2%200h1m2%200h3m3%200h3m2%200h1m-55%201h2m2%200h4m1%200h2m1%200h1m2%200h2m1%200h1m5%200h1m1%200h2m1%200h3m1%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h1m4%200h3m2%200h1m-57%201h1m3%200h2m2%200h3m2%200h2m1%200h2m2%200h3m1%200h2m3%200h2m1%200h1m2%200h1m1%200h2m3%200h2m1%200h1m1%200h1m3%200h1m1%200h1m1%200h1m-56%201h1m1%200h1m2%200h2m1%200h1m1%200h2m2%200h1m1%200h1m1%200h3m3%200h2m1%200h3m3%200h1m1%200h1m2%200h2m1%200h5m3%200h1m1%200h4m-55%201h5m2%200h3m3%200h1m1%200h5m2%200h2m2%200h2m7%200h2m2%200h2m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m-51%201h5m1%200h3m1%200h3m2%200h1m4%200h5m1%200h1m1%200h3m1%200h2m1%200h2m1%200h3m1%200h5m2%200h2m-49%201h4m1%200h2m2%200h2m1%200h1m3%200h3m3%200h1m1%200h4m1%200h3m2%200h1m1%200h1m3%200h1m3%200h3m-55%201h7m1%200h1m2%200h2m2%200h8m3%200h1m1%200h1m1%200h2m1%200h2m1%200h3m1%200h1m1%200h1m2%200h1m1%200h2m1%200h1m1%200h1m2%200h1m-56%201h1m5%200h1m4%200h1m1%200h5m1%200h1m3%200h1m2%200h1m3%200h1m1%200h1m6%200h1m1%200h1m1%200h2m1%200h1m1%200h1m3%200h1m2%200h1m-56%201h1m1%200h3m1%200h1m1%200h1m2%200h1m1%200h5m1%200h2m3%200h11m1%200h1m5%200h4m2%200h5m1%200h1m1%200h1m-57%201h1m1%200h3m1%200h1m2%200h5m1%200h2m2%200h5m1%200h1m3%200h1m2%200h2m1%200h6m1%200h1m1%200h1m4%200h1m2%200h1m1%200h3m-57%201h1m1%200h3m1%200h1m4%200h1m1%200h2m1%200h1m1%200h2m1%200h1m1%200h3m2%200h1m1%200h2m1%200h1m1%200h1m2%200h4m2%200h2m1%200h1m4%200h3m-55%201h1m5%200h1m3%200h1m1%200h1m4%200h4m3%200h2m2%200h1m2%200h2m1%200h2m1%200h1m1%200h1m2%200h1m3%200h1m1%200h1m3%200h1m-53%201h7m1%200h2m1%200h1m1%200h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h2m3%200h3m1%200h2m1%200h2m2%200h1m1%200h2m2%200h1m2%200h1m2%200h1m1%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">④ 富士山パノラマロープウェイ</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27204%27%20height%3D%27204%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h3m4%200h2m3%200h2m1%200h1m1%200h1m1%200h1m1%200h3m3%200h3m2%200h1m1%200h7m-49%201h1m5%200h1m1%200h2m1%200h1m2%200h9m1%200h1m2%200h1m2%200h1m1%200h1m4%200h4m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m5%200h1m2%200h2m3%200h3m1%200h1m1%200h1m1%200h4m1%200h5m1%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h3m1%200h2m6%200h4m2%200h3m2%200h1m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m2%200h1m1%200h1m6%200h1m1%200h1m1%200h6m1%200h1m1%200h3m3%200h1m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m5%200h1m1%200h3m1%200h2m1%200h2m3%200h3m1%200h1m4%200h1m2%200h1m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h4m1%200h1m3%200h1m2%200h1m1%200h1m3%200h3m3%200h1m1%200h1m1%200h1m2%200h1m-40%201h1m1%200h2m1%200h3m2%200h6m2%200h2m2%200h5m1%200h1m1%200h1m3%200h1m5%200h1m1%200h1m2%200h1m1%200h2m-49%201h1m3%200h2m1%200h2m1%200h1m3%200h1m2%200h3m1%200h2m2%200h1m1%200h2m1%200h1m1%200h2m1%200h3m4%200h1m2%200h2m-47%201h2m2%200h1m1%200h2m1%200h1m1%200h2m2%200h4m1%200h2m1%200h1m5%200h2m1%200h1m1%200h1m4%200h1m1%200h2m1%200h1m-45%201h1m1%200h1m1%200h1m3%200h2m1%200h1m2%200h3m1%200h3m1%200h5m2%200h1m1%200h2m3%200h5m1%200h3m1%200h1m1%200h1m-47%201h5m1%200h2m1%200h1m1%200h2m2%200h1m3%200h2m1%200h2m1%200h1m1%200h3m1%200h1m1%200h2m3%200h1m5%200h3m-49%201h2m3%200h1m4%200h8m2%200h1m5%200h4m1%200h1m4%200h1m1%200h1m2%200h1m1%200h1m1%200h1m2%200h1m-49%201h2m3%200h2m2%200h1m1%200h3m3%200h1m1%200h1m1%200h3m1%200h2m1%200h3m1%200h2m1%200h2m1%200h3m1%200h2m1%200h3m-47%201h1m6%200h2m3%200h1m1%200h2m1%200h2m7%200h4m1%200h2m3%200h1m6%200h2m2%200h1m-45%201h1m1%200h3m3%200h1m1%200h2m1%200h1m1%200h1m2%200h2m1%200h3m1%200h4m1%200h2m1%200h2m1%200h1m2%200h6m-46%201h3m2%200h1m1%200h1m2%200h2m1%200h1m1%200h2m1%200h1m2%200h1m2%200h1m1%200h1m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m1%200h2m-46%201h2m2%200h3m3%200h1m1%200h1m1%200h3m1%200h1m2%200h3m3%200h1m5%200h1m1%200h4m3%200h1m1%200h1m1%200h2m-49%201h1m1%200h2m5%200h1m1%200h2m1%200h3m1%200h4m1%200h4m1%200h1m1%200h1m2%200h7m3%200h1m1%200h1m-43%201h1m2%200h1m3%200h2m5%200h2m1%200h1m7%200h4m2%200h1m3%200h2m1%200h1m1%200h1m1%200h1m1%200h1m-41%201h1m1%200h1m3%200h3m2%200h1m10%200h4m2%200h1m6%200h3m2%200h1m-48%201h1m1%200h1m1%200h6m1%200h2m1%200h3m3%200h1m1%200h5m2%200h4m1%200h2m3%200h6m2%200h1m-48%201h1m3%200h1m3%200h1m3%200h2m1%200h2m1%200h5m3%200h1m1%200h2m1%200h1m1%200h2m3%200h3m3%200h4m-47%201h1m2%200h1m1%200h1m1%200h2m1%200h1m3%200h3m1%200h4m1%200h1m1%200h1m2%200h3m3%200h4m1%200h1m1%200h1m1%200h5m-47%201h3m3%200h1m1%200h1m1%200h1m1%200h1m2%200h2m1%200h1m1%200h1m3%200h2m3%200h3m3%200h2m1%200h1m3%200h2m1%200h2m-49%201h2m1%200h8m1%200h1m4%200h2m2%200h8m5%200h2m1%200h2m1%200h5m1%200h1m-43%201h2m1%200h1m1%200h1m3%200h3m2%200h1m1%200h3m1%200h3m1%200h1m1%200h1m1%200h2m3%200h1m3%200h1m3%200h1m1%200h2m-49%201h1m1%200h3m1%200h1m1%200h1m1%200h2m2%200h2m3%200h1m2%200h1m1%200h4m2%200h4m4%200h1m1%200h1m2%200h1m2%200h2m-47%201h3m5%200h1m1%200h1m2%200h2m7%200h1m1%200h1m2%200h1m3%200h1m1%200h4m2%200h2m1%200h1m1%200h2m1%200h1m-48%201h1m2%200h1m1%200h2m2%200h1m1%200h1m1%200h3m1%200h2m4%200h2m1%200h1m5%200h3m2%200h1m2%200h3m1%200h4m-49%201h1m1%200h3m5%200h2m1%200h2m2%200h2m2%200h2m5%200h1m2%200h1m1%200h1m2%200h4m1%200h1m2%200h1m3%200h1m-46%201h1m2%200h2m1%200h1m1%200h1m1%200h1m3%200h5m5%200h3m4%200h1m5%200h3m1%200h1m2%200h1m-48%201h4m3%200h1m1%200h2m2%200h2m1%200h3m2%200h1m1%200h3m3%200h2m2%200h1m1%200h2m4%200h1m-42%201h1m2%200h1m2%200h3m5%200h3m2%200h1m1%200h2m3%200h7m1%200h2m4%200h2m1%200h2m2%200h1m-48%201h1m2%200h3m1%200h1m1%200h2m2%200h4m6%200h1m2%200h2m1%200h2m1%200h5m1%200h2m2%200h1m2%200h4m-49%201h3m2%200h2m4%200h3m1%200h1m1%200h5m1%200h1m1%200h1m1%200h1m1%200h2m5%200h1m1%200h4m1%200h2m1%200h1m1%200h1m-48%201h1m3%200h1m1%200h4m2%200h2m2%200h1m2%200h1m1%200h2m1%200h2m4%200h2m4%200h2m2%200h5m1%200h2m-48%201h1m3%200h3m1%200h3m1%200h5m3%200h1m1%200h1m1%200h1m4%200h3m2%200h1m1%200h2m2%200h1m2%200h3m-46%201h3m5%200h1m1%200h1m1%200h1m1%200h1m1%200h3m1%200h2m3%200h5m1%200h2m3%200h2m1%200h1m6%200h2m-49%201h3m3%200h2m1%200h1m2%200h1m1%200h2m2%200h1m3%200h5m5%200h2m1%200h1m4%200h8m-40%201h1m2%200h2m1%200h3m4%200h2m3%200h1m7%200h2m1%200h1m1%200h2m3%200h5m-49%201h7m1%200h2m1%200h4m2%200h1m4%200h1m1%200h1m1%200h1m2%200h1m1%200h1m2%200h2m1%200h2m1%200h1m1%200h1m1%200h1m3%200h1m-49%201h1m5%200h1m1%200h1m1%200h2m1%200h2m5%200h1m1%200h1m3%200h3m4%200h1m1%200h6m3%200h2m-46%201h1m1%200h3m1%200h1m2%200h1m1%200h1m2%200h2m3%200h2m1%200h8m3%200h3m3%200h6m1%200h3m-49%201h1m1%200h3m1%200h1m1%200h1m1%200h3m1%200h1m1%200h4m1%200h3m1%200h2m3%200h1m1%200h2m1%200h1m1%200h1m2%200h1m2%200h2m2%200h2m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m3%200h3m2%200h1m2%200h2m3%200h2m1%200h2m3%200h1m2%200h1m1%200h3m1%200h2m-49%201h1m5%200h1m2%200h1m2%200h1m1%200h3m1%200h2m2%200h2m5%200h2m1%200h3m8%200h1m1%200h2m-47%201h7m1%200h4m1%200h1m2%200h2m1%200h3m3%200h2m3%200h2m1%200h5m1%200h1m1%200h1m3%200h1m1%200h2%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">⑤ 西湖いやしの里根場</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E8%A5%BF%E6%B9%96%E3%81%84%E3%82%84%E3%81%97%E3%81%AE%E9%87%8C%E6%A0%B9%E5%A0%B4&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m3%200h2m2%200h2m1%200h2m1%200h2m1%200h1m1%200h2m1%200h1m1%200h3m4%200h1m3%200h2m3%200h7m-53%201h1m5%200h1m4%200h1m3%200h3m1%200h2m1%200h1m3%200h2m5%200h3m2%200h1m1%200h1m1%200h2m2%200h1m5%200h1m-53%201h1m1%200h3m1%200h1m1%200h3m2%200h1m2%200h1m3%200h1m1%200h2m1%200h2m3%200h1m1%200h1m2%200h1m1%200h3m3%200h1m2%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m1%200h1m1%200h6m2%200h3m2%200h1m7%200h1m3%200h4m2%200h2m1%200h1m1%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m3%200h1m3%200h2m1%200h5m1%200h2m4%200h2m3%200h2m3%200h1m1%200h3m1%200h1m-53%201h1m5%200h1m1%200h2m2%200h1m2%200h2m2%200h1m1%200h1m2%200h1m3%200h1m2%200h3m1%200h2m1%200h1m3%200h1m3%200h1m5%200h1m-53%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-45%201h1m1%200h1m4%200h2m4%200h2m1%200h1m3%200h5m4%200h2m1%200h3m-43%201h1m1%200h5m2%200h2m2%200h2m2%200h1m3%200h1m2%200h5m1%200h2m4%200h1m1%200h2m1%200h1m1%200h2m1%200h5m-49%201h4m1%200h16m2%200h1m2%200h1m1%200h2m1%200h1m2%200h1m4%200h2m2%200h1m1%200h1m1%200h2m1%200h1m-53%201h7m1%200h1m3%200h2m3%200h1m3%200h3m3%200h1m4%200h1m1%200h5m2%200h1m1%200h1m2%200h1m1%200h2m-50%201h2m1%200h1m3%200h1m3%200h2m2%200h4m5%200h2m3%200h4m5%200h4m1%200h1m4%200h1m2%200h1m-52%201h2m3%200h2m1%200h3m1%200h1m3%200h2m3%200h1m1%200h2m1%200h1m3%200h1m5%200h2m5%200h2m2%200h6m-53%201h1m1%200h3m3%200h1m1%200h1m2%200h3m1%200h2m1%200h3m1%200h1m2%200h1m2%200h2m3%200h1m4%200h3m4%200h3m2%200h1m-53%201h1m1%200h5m1%200h1m1%200h4m3%200h1m3%200h2m1%200h2m4%200h1m1%200h2m2%200h3m1%200h1m2%200h1m2%200h1m1%200h2m1%200h1m-45%201h1m1%200h1m1%200h2m3%200h1m1%200h4m1%200h2m5%200h1m2%200h1m5%200h2m1%200h2m1%200h1m2%200h1m-45%201h3m1%200h1m1%200h3m1%200h3m2%200h1m1%200h1m1%200h4m2%200h3m1%200h2m1%200h1m1%200h1m2%200h1m2%200h7m-50%201h1m1%200h2m4%200h4m3%200h1m2%200h1m1%200h2m1%200h1m1%200h6m3%200h2m3%200h1m1%200h2m1%200h1m1%200h3m1%200h2m-52%201h1m1%200h2m1%200h1m1%200h1m2%200h2m1%200h2m1%200h1m1%200h3m1%200h1m5%200h1m3%200h6m4%200h1m2%200h4m1%200h1m-50%201h3m2%200h2m1%200h1m2%200h1m1%200h2m1%200h1m5%200h1m3%200h3m2%200h1m3%200h4m1%200h1m1%200h2m2%200h1m3%200h1m-52%201h1m2%200h3m1%200h1m2%200h2m1%200h1m2%200h1m1%200h3m1%200h1m1%200h2m1%200h4m2%200h1m1%200h3m2%200h1m1%200h2m2%200h5m-51%201h3m5%200h1m2%200h2m1%200h1m4%200h1m2%200h1m2%200h1m2%200h2m4%200h3m1%200h1m2%200h2m1%200h1m1%200h2m1%200h3m-53%201h3m3%200h2m12%200h2m1%200h3m1%200h1m2%200h1m1%200h5m1%200h1m1%200h1m2%200h2m1%200h4m1%200h1m-51%201h2m4%200h1m1%200h1m1%200h1m2%200h1m2%200h1m2%200h1m3%200h1m4%200h2m1%200h2m1%200h1m1%200h4m1%200h3m4%200h1m2%200h1m-51%201h1m1%200h6m3%200h1m1%200h2m1%200h3m2%200h9m3%200h5m1%200h8m2%200h1m-50%201h1m1%200h1m3%200h1m1%200h1m2%200h1m1%200h1m4%200h1m1%200h1m1%200h1m3%200h5m2%200h3m2%200h5m3%200h2m2%200h1m-53%201h5m1%200h1m1%200h1m1%200h1m1%200h2m1%200h4m5%200h1m1%200h1m1%200h1m1%200h4m1%200h1m2%200h2m1%200h1m1%200h2m1%200h1m1%200h1m2%200h1m-48%201h1m3%200h1m1%200h1m1%200h1m2%200h3m2%200h1m3%200h1m3%200h3m1%200h4m1%200h6m1%200h1m3%200h2m-50%201h9m4%200h2m2%200h1m2%200h1m2%200h9m1%200h1m2%200h2m1%200h1m1%200h1m2%200h9m-53%201h2m2%200h1m2%200h2m5%200h1m3%200h4m1%200h5m1%200h5m1%200h2m3%200h3m1%200h1m2%200h2m2%200h2m-53%201h1m3%200h6m5%200h1m1%200h3m7%200h2m1%200h1m3%200h3m1%200h2m1%200h1m3%200h1m2%200h2m-50%201h1m2%200h3m3%200h2m2%200h3m3%200h1m5%200h1m1%200h1m2%200h4m1%200h1m3%200h2m1%200h1m1%200h5m-49%201h1m1%200h1m1%200h4m1%200h4m1%200h5m5%200h1m5%200h1m2%200h2m1%200h1m4%200h2m1%200h4m2%200h3m-53%201h1m1%200h4m1%200h2m2%200h4m4%200h1m1%200h1m3%200h1m4%200h2m3%200h2m4%200h2m1%200h5m1%200h3m-53%201h1m1%200h1m3%200h1m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m5%200h3m1%200h2m1%200h1m1%200h2m1%200h4m3%200h1m2%200h1m2%200h1m-51%201h1m1%200h1m1%200h1m2%200h1m2%200h2m2%200h2m1%200h2m5%200h1m1%200h1m2%200h1m2%200h1m1%200h1m3%200h4m1%200h3m1%200h1m3%200h1m-51%201h1m1%200h3m2%200h2m2%200h1m1%200h1m1%200h1m6%200h2m2%200h1m1%200h2m4%200h3m2%200h2m1%200h2m2%200h3m-51%201h1m1%200h3m2%200h2m2%200h1m5%200h3m1%200h1m3%200h3m1%200h3m3%200h2m2%200h2m1%200h1m1%200h1m1%200h3m1%200h1m1%200h1m-52%201h1m1%200h2m1%200h2m2%200h2m1%200h1m2%200h2m4%200h1m4%200h3m1%200h1m1%200h4m1%200h1m1%200h2m5%200h2m2%200h1m-52%201h3m1%200h1m2%200h1m1%200h1m1%200h1m3%200h1m1%200h3m1%200h2m2%200h3m1%200h4m1%200h1m2%200h1m1%200h6m1%200h3m-48%201h1m3%200h2m1%200h1m2%200h3m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m4%200h2m3%200h3m4%200h2m2%200h2m2%200h2m-51%201h2m1%200h1m1%200h1m1%200h4m4%200h1m2%200h1m1%200h2m1%200h2m1%200h1m3%200h2m4%200h2m4%200h1m1%200h1m3%200h1m3%200h1m-53%201h2m1%200h4m1%200h1m7%200h1m1%200h1m1%200h1m3%200h1m2%200h3m1%200h1m1%200h3m2%200h1m2%200h1m3%200h1m4%200h2m-51%201h2m4%200h1m3%200h3m6%200h1m2%200h5m1%200h2m1%200h1m2%200h1m1%200h1m2%200h4m1%200h2m1%200h1m-46%201h1m2%200h1m1%200h2m2%200h1m3%200h1m1%200h4m2%200h7m2%200h2m1%200h4m4%200h5m1%200h1m-43%201h2m2%200h2m5%200h1m2%200h1m1%200h1m3%200h1m1%200h2m1%200h1m1%200h3m1%200h1m1%200h4m3%200h2m1%200h2m-53%201h7m2%200h2m2%200h1m1%200h2m1%200h1m2%200h1m2%200h1m1%200h1m1%200h2m1%200h6m1%200h3m2%200h2m1%200h1m1%200h1m-49%201h1m5%200h1m1%200h1m1%200h1m2%200h1m1%200h2m2%200h2m2%200h2m3%200h6m2%200h2m2%200h5m3%200h2m1%200h1m-52%201h1m1%200h3m1%200h1m1%200h5m1%200h1m1%200h1m1%200h1m2%200h1m1%200h9m2%200h4m1%200h1m1%200h1m1%200h9m-52%201h1m1%200h3m1%200h1m1%200h2m1%200h3m4%200h1m9%200h1m1%200h1m1%200h2m1%200h3m1%200h1m2%200h3m4%200h1m1%200h2m-53%201h1m1%200h3m1%200h1m1%200h4m2%200h1m1%200h8m2%200h2m1%200h1m1%200h6m2%200h2m2%200h1m1%200h1m2%200h1m1%200h3m-53%201h1m5%200h1m2%200h1m3%200h1m2%200h2m9%200h1m1%200h1m2%200h2m2%200h2m1%200h4m1%200h2m3%200h1m1%200h1m-52%201h7m1%200h5m1%200h2m2%200h1m3%200h1m1%200h1m3%200h1m6%200h3m4%200h2m1%200h2m1%200h1m1%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">⑥ 富士スバルライン五合目</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%8C%E5%A3%AB%E3%82%B9%E3%83%90%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%B3%E4%BA%94%E5%90%88%E7%9B%AE&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27204%27%20height%3D%27204%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h4m2%200h1m1%200h1m1%200h3m2%200h1m1%200h2m2%200h5m2%200h1m3%200h1m1%200h7m-49%201h1m5%200h1m2%200h1m1%200h4m1%200h1m3%200h4m1%200h3m1%200h1m2%200h1m1%200h2m2%200h3m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m3%200h1m4%200h1m1%200h1m1%200h1m2%200h2m1%200h4m1%200h1m3%200h1m1%200h1m2%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m2%200h2m1%200h4m3%200h1m1%200h3m1%200h1m2%200h1m3%200h1m1%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m2%200h3m3%200h6m2%200h1m1%200h2m1%200h2m5%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m1%200h1m1%200h2m1%200h2m3%200h2m1%200h2m3%200h2m4%200h1m1%200h3m1%200h1m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h5m1%200h1m1%200h7m3%200h1m2%200h1m4%200h1m1%200h1m1%200h1m1%200h1m-41%201h1m3%200h1m1%200h3m1%200h2m1%200h2m7%200h5m2%200h1m2%200h2m2%200h1m1%200h8m2%200h1m-48%201h1m1%200h3m1%200h3m1%200h1m1%200h4m2%200h2m5%200h2m2%200h3m2%200h2m1%200h2m2%200h1m-43%201h2m4%200h3m3%200h1m1%200h1m1%200h1m3%200h1m3%200h1m1%200h5m1%200h2m4%200h2m1%200h2m3%200h1m-47%201h1m1%200h2m3%200h2m1%200h5m1%200h3m2%200h2m1%200h1m2%200h1m4%200h2m1%200h2m1%200h1m1%200h3m1%200h5m-49%201h2m1%200h1m1%200h3m2%200h1m2%200h4m1%200h1m1%200h1m1%200h1m1%200h1m4%200h2m1%200h1m2%200h6m2%200h6m-49%201h3m4%200h1m1%200h4m1%200h4m1%200h2m2%200h6m1%200h1m4%200h1m2%200h1m3%200h1m2%200h1m1%200h1m-46%201h3m1%200h1m1%200h1m2%200h1m1%200h1m5%200h1m2%200h1m3%200h3m1%200h3m3%200h1m3%200h3m3%200h1m-47%201h1m3%200h2m1%200h2m2%200h2m3%200h1m1%200h1m2%200h4m4%200h1m1%200h2m2%200h3m2%200h3m1%200h4m-48%201h1m1%200h5m1%200h3m1%200h1m1%200h1m1%200h6m2%200h1m1%200h2m4%200h2m1%200h4m1%200h3m1%200h3m-47%201h1m1%200h2m1%200h1m1%200h3m2%200h4m1%200h1m2%200h3m2%200h3m1%200h2m1%200h2m1%200h2m1%200h2m1%200h5m2%200h1m-49%201h3m1%200h3m3%200h2m2%200h2m1%200h1m1%200h1m3%200h1m1%200h3m1%200h5m3%200h7m1%200h2m-47%201h3m1%200h2m1%200h1m1%200h1m1%200h1m5%200h3m2%200h3m2%200h1m2%200h1m1%200h1m2%200h3m2%200h1m2%200h2m1%200h1m-47%201h2m2%200h3m1%200h1m2%200h1m5%200h2m3%200h1m1%200h3m2%200h1m1%200h2m3%200h1m2%200h10m-48%201h2m1%200h2m2%200h7m1%200h1m1%200h4m3%200h9m1%200h1m1%200h3m2%200h1m2%200h1m2%200h1m-48%201h1m1%200h8m1%200h3m1%200h2m3%200h11m1%200h1m1%200h1m2%200h1m1%200h7m-46%201h4m3%200h1m1%200h2m3%200h1m4%200h1m1%200h1m3%200h3m2%200h2m1%200h2m1%200h2m1%200h1m3%200h1m1%200h1m-47%201h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h3m1%200h2m5%200h1m1%200h1m1%200h2m1%200h5m1%200h2m2%200h2m1%200h1m1%200h1m1%200h3m-48%201h2m1%200h1m3%200h1m1%200h1m1%200h2m1%200h1m2%200h3m1%200h1m3%200h2m1%200h2m1%200h2m1%200h2m1%200h1m1%200h1m3%200h2m-46%201h1m2%200h8m1%200h5m1%200h2m2%200h5m1%200h2m1%200h1m1%200h2m3%200h7m1%200h2m-48%201h1m4%200h1m2%200h1m1%200h1m5%200h1m1%200h1m1%200h2m1%200h1m5%200h1m2%200h6m2%200h1m1%200h1m2%200h2m-46%201h1m2%200h6m2%200h1m1%200h1m3%200h3m1%200h3m1%200h2m1%200h1m2%200h1m1%200h4m2%200h3m3%200h1m1%200h1m-49%201h1m1%200h3m2%200h3m1%200h1m2%200h2m6%200h1m1%200h3m3%200h1m4%200h1m1%200h2m2%200h4m-45%201h1m1%200h1m1%200h1m1%200h1m7%200h2m2%200h1m1%200h1m1%200h1m2%200h1m1%200h4m2%200h1m2%200h1m1%200h1m1%200h2m-42%201h1m1%200h2m1%200h1m3%200h1m1%200h1m3%200h6m2%200h1m2%200h2m1%200h1m1%200h2m2%200h2m3%200h1m1%200h1m1%200h5m-49%201h2m1%200h1m1%200h2m1%200h2m1%200h3m1%200h3m1%200h1m1%200h2m1%200h1m1%200h2m1%200h9m2%200h2m4%200h2m-43%201h1m2%200h3m1%200h1m1%200h1m3%200h4m1%200h2m1%200h5m1%200h2m4%200h2m1%200h1m1%200h3m-42%201h3m2%200h1m2%200h1m2%200h2m1%200h4m3%200h1m1%200h5m1%200h1m4%200h2m1%200h1m1%200h1m1%200h3m-47%201h2m2%200h1m1%200h1m2%200h1m2%200h2m1%200h2m3%200h2m7%200h3m1%200h1m1%200h3m2%200h3m2%200h1m1%200h1m-48%201h6m2%200h2m1%200h3m1%200h1m1%200h1m5%200h2m3%200h5m2%200h2m2%200h2m3%200h2m1%200h1m-48%201h1m2%200h2m1%200h1m1%200h2m4%200h6m1%200h3m1%200h1m2%200h2m1%200h1m2%200h2m1%200h1m5%200h2m-45%201h1m3%200h2m5%200h5m1%200h2m7%200h1m1%200h2m2%200h1m4%200h2m3%200h2m1%200h2m-47%201h3m3%200h2m2%200h2m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m4%200h7m2%200h2m3%200h2m-48%201h3m3%200h6m1%200h1m2%200h1m2%200h1m1%200h6m2%200h5m2%200h2m2%200h7m1%200h1m-41%201h1m3%200h1m3%200h1m3%200h3m3%200h2m2%200h2m1%200h1m1%200h6m3%200h2m1%200h1m-48%201h7m1%200h1m2%200h2m3%200h3m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m1%200h2m1%200h3m1%200h1m1%200h1m1%200h1m1%200h2m-48%201h1m5%200h1m2%200h1m1%200h4m1%200h2m3%200h2m3%200h1m5%200h1m1%200h4m2%200h1m3%200h1m1%200h1m-47%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m2%200h1m1%200h6m1%200h2m1%200h2m1%200h2m1%200h7m2%200h1m-48%201h1m1%200h3m1%200h1m3%200h3m4%200h1m1%200h2m1%200h2m3%200h1m2%200h2m1%200h1m1%200h1m2%200h3m4%200h1m2%200h1m-49%201h1m1%200h3m1%200h1m2%200h1m1%200h1m2%200h2m3%200h1m1%200h1m4%200h3m1%200h5m4%200h3m1%200h1m2%200h3m-49%201h1m5%200h1m2%200h1m4%200h1m2%200h2m2%200h2m2%200h2m3%200h1m1%200h1m1%200h1m1%200h1m2%200h3m3%200h3m-48%201h7m1%200h2m3%200h1m3%200h1m7%200h3m4%200h1m2%200h2m1%200h1m1%200h2m1%200h6%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">⑦ 富士急ハイランド</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%8C%E5%A3%AB%E6%80%A5%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27204%27%20height%3D%27204%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m2%200h1m1%200h2m2%200h2m2%200h1m1%200h1m1%200h1m6%200h2m1%200h1m1%200h3m2%200h1m1%200h7m-49%201h1m5%200h1m2%200h1m1%200h1m2%200h2m6%200h2m1%200h1m1%200h1m1%200h2m5%200h5m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m6%200h1m2%200h2m3%200h4m1%200h2m6%200h1m2%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m4%200h1m2%200h2m1%200h1m4%200h4m1%200h3m2%200h4m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h4m1%200h2m3%200h6m3%200h2m3%200h3m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m1%200h2m3%200h2m1%200h1m1%200h2m2%200h1m3%200h1m4%200h1m1%200h6m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h1m1%200h1m1%200h2m1%200h1m5%200h2m3%200h1m1%200h1m1%200h1m4%200h1m2%200h1m-39%201h1m1%200h5m2%200h1m1%200h1m3%200h3m2%200h8m1%200h1m1%200h1m1%200h2m1%200h2m2%200h1m1%200h5m-46%201h2m1%200h2m2%200h1m4%200h1m1%200h2m1%200h2m1%200h5m4%200h2m1%200h1m1%200h3m3%200h3m1%200h2m-47%201h1m1%200h2m2%200h2m2%200h1m2%200h2m5%200h2m2%200h1m1%200h2m5%200h4m1%200h4m1%200h2m2%200h2m-49%201h1m6%200h1m2%200h1m1%200h2m2%200h2m1%200h1m1%200h1m1%200h1m3%200h2m1%200h1m1%200h1m7%200h1m3%200h2m-45%201h4m1%200h1m1%200h2m1%200h1m2%200h2m1%200h2m2%200h2m1%200h1m2%200h1m3%200h1m3%200h2m1%200h2m6%200h3m-46%201h1m4%200h3m8%200h2m1%200h3m3%200h1m1%200h4m1%200h1m6%200h1m3%200h2m-48%201h2m1%200h2m1%200h3m2%200h3m1%200h1m2%200h1m1%200h3m3%200h2m1%200h1m1%200h2m1%200h2m1%200h2m8%200h2m-49%201h1m2%200h3m1%200h3m1%200h2m1%200h2m3%200h2m1%200h1m3%200h2m1%200h1m4%200h1m1%200h1m7%200h1m3%200h1m-49%201h1m3%200h1m1%200h2m1%200h2m1%200h2m1%200h3m1%200h3m2%200h1m3%200h1m2%200h5m1%200h7m1%200h2m-45%201h3m2%200h6m1%200h3m1%200h2m2%200h1m2%200h1m1%200h3m2%200h1m1%200h1m2%200h1m3%200h2m-40%201h1m1%200h6m1%200h3m1%200h4m2%200h3m3%200h1m1%200h4m1%200h1m2%200h2m3%200h1m1%200h1m1%200h2m-48%201h1m1%200h2m2%200h5m1%200h1m2%200h1m1%200h1m6%200h5m2%200h1m1%200h1m2%200h1m3%200h4m3%200h1m-48%201h1m2%200h5m4%200h4m2%200h4m1%200h1m1%200h2m1%200h1m3%200h1m2%200h3m1%200h3m3%200h2m-46%201h2m1%200h1m4%200h1m1%200h1m4%200h2m6%200h3m1%200h3m3%200h2m4%200h4m2%200h1m-48%201h1m1%200h1m1%200h9m3%200h1m1%200h1m1%200h9m4%200h2m3%200h1m1%200h6m2%200h1m-47%201h1m1%200h1m3%200h2m3%200h2m1%200h1m5%200h1m3%200h2m1%200h2m5%200h3m1%200h1m3%200h1m2%200h2m-48%201h4m1%200h1m1%200h2m3%200h3m1%200h1m1%200h4m1%200h1m1%200h1m2%200h3m3%200h4m1%200h1m1%200h1m1%200h5m-49%201h1m2%200h2m3%200h5m1%200h2m5%200h2m3%200h1m2%200h3m1%200h1m1%200h3m1%200h2m3%200h1m-45%201h1m1%200h7m2%200h1m1%200h1m1%200h1m2%200h2m2%200h5m3%200h2m2%200h3m1%200h9m1%200h1m-49%201h2m1%200h1m1%200h1m1%200h1m5%200h1m3%200h1m2%200h3m1%200h1m3%200h3m1%200h1m4%200h1m2%200h1m1%200h1m2%200h1m1%200h2m-49%201h1m1%200h1m2%200h8m2%200h2m1%200h2m2%200h1m1%200h2m3%200h3m3%200h3m1%200h8m1%200h1m-48%201h3m1%200h1m1%200h1m1%200h1m5%200h1m5%200h1m1%200h1m3%200h1m2%200h4m1%200h1m3%200h1m2%200h1m3%200h1m-46%201h4m1%200h2m3%200h4m2%200h3m2%200h1m2%200h1m1%200h1m5%200h3m2%200h2m1%200h3m2%200h3m-49%201h1m1%200h2m8%200h1m3%200h2m3%200h3m2%200h1m3%200h2m1%200h1m2%200h1m1%200h1m2%200h1m1%200h1m3%200h1m-48%201h1m2%200h1m2%200h1m1%200h1m3%200h1m2%200h1m1%200h1m2%200h2m1%200h1m1%200h1m1%200h1m1%200h2m5%200h2m1%200h1m1%200h1m1%200h5m-45%201h2m2%200h3m1%200h2m2%200h3m1%200h1m1%200h2m1%200h2m4%200h2m1%200h1m2%200h2m2%200h2m-42%201h1m5%200h1m1%200h1m3%200h1m1%200h1m1%200h3m1%200h2m1%200h2m2%200h1m1%200h2m5%200h5m1%200h1m1%200h2m1%200h2m-49%201h2m1%200h3m4%200h1m4%200h2m4%200h6m1%200h2m5%200h1m1%200h2m1%200h1m6%200h2m-49%201h3m1%200h1m1%200h3m1%200h2m1%200h1m7%200h1m1%200h1m1%200h1m1%200h1m1%200h3m4%200h1m1%200h4m1%200h2m1%200h3m-49%201h2m1%200h2m2%200h1m1%200h1m6%200h2m1%200h1m1%200h2m1%200h1m4%200h2m1%200h2m1%200h3m1%200h1m3%200h1m-43%201h1m3%200h4m2%200h1m4%200h4m2%200h3m8%200h2m1%200h1m1%200h7m3%200h1m-48%201h3m3%200h1m1%200h3m1%200h3m1%200h1m1%200h1m1%200h2m3%200h5m1%200h3m2%200h2m1%200h1m6%200h2m-49%201h3m3%200h1m1%200h1m1%200h2m3%200h1m2%200h1m1%200h1m1%200h6m1%200h2m5%200h1m1%200h7m1%200h1m-39%201h1m3%200h1m1%200h1m1%200h1m2%200h1m2%200h1m3%200h3m1%200h3m2%200h2m3%200h1m3%200h1m2%200h1m-48%201h7m2%200h1m2%200h1m1%200h2m1%200h2m2%200h2m1%200h1m1%200h1m2%200h1m3%200h1m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m3%200h1m-49%201h1m5%200h1m1%200h3m1%200h1m1%200h1m3%200h1m2%200h2m3%200h1m1%200h3m1%200h1m4%200h1m2%200h1m3%200h2m1%200h2m-49%201h1m1%200h3m1%200h1m1%200h2m2%200h1m5%200h1m2%200h6m2%200h3m3%200h3m2%200h5m1%200h2m-48%201h1m1%200h3m1%200h1m1%200h1m2%200h1m1%200h2m1%200h1m2%200h5m5%200h2m1%200h1m2%200h1m1%200h1m1%200h6m2%200h1m-48%201h1m1%200h3m1%200h1m1%200h3m1%200h2m2%200h2m2%200h1m2%200h3m1%200h1m2%200h4m1%200h2m4%200h3m1%200h1m1%200h2m-49%201h1m5%200h1m2%200h3m2%200h1m1%200h6m1%200h2m2%200h1m1%200h1m4%200h1m1%200h2m1%200h2m1%200h1m5%200h1m-49%201h7m1%200h1m4%200h1m3%200h1m1%200h2m4%200h1m2%200h1m2%200h4m1%200h1m2%200h1m1%200h1m3%200h4%27%2F%3E%3C%2Fsvg%3E"><div><div class="n">⑧ 本栖湖（浩庵荘の近く）</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E6%9C%AC%E6%A0%96%E6%B9%96%20%E6%B5%A9%E5%BA%B5%E8%8D%98&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m3%200h4m1%200h8m1%200h1m1%200h1m1%200h1m1%200h1m1%200h3m2%200h3m2%200h1m3%200h7m-53%201h1m5%200h1m1%200h2m1%200h2m1%200h1m1%200h2m2%200h1m1%200h1m6%200h2m2%200h2m1%200h4m2%200h2m2%200h1m5%200h1m-53%201h1m1%200h3m1%200h1m2%200h3m1%200h1m1%200h1m3%200h1m1%200h1m2%200h1m1%200h3m1%200h1m2%200h5m2%200h1m2%200h1m2%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m2%200h2m1%200h4m1%200h1m2%200h1m3%200h1m4%200h2m4%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m1%200h2m4%200h2m2%200h1m1%200h1m3%200h5m1%200h3m1%200h9m3%200h1m1%200h3m1%200h1m-53%201h1m5%200h1m4%200h2m1%200h3m1%200h3m2%200h2m3%200h3m1%200h1m1%200h2m1%200h2m3%200h1m3%200h1m5%200h1m-53%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-44%201h1m3%200h1m3%200h1m1%200h3m2%200h1m3%200h2m1%200h1m3%200h2m1%200h2m4%200h1m-45%201h1m1%200h1m1%200h1m1%200h1m3%200h1m1%200h1m1%200h5m3%200h1m1%200h6m1%200h1m1%200h2m1%200h1m2%200h3m1%200h1m4%200h1m2%200h1m-52%201h1m1%200h1m4%200h1m1%200h1m2%200h1m1%200h2m4%200h5m3%200h2m1%200h3m3%200h1m5%200h1m1%200h1m2%200h1m1%200h1m1%200h1m-52%201h2m1%200h1m1%200h3m1%200h1m1%200h2m1%200h4m2%200h3m2%200h1m1%200h1m2%200h1m1%200h1m1%200h3m1%200h3m1%200h3m2%200h5m-51%201h2m1%200h1m2%200h1m3%200h1m2%200h5m1%200h3m5%200h1m2%200h1m2%200h3m1%200h2m1%200h1m4%200h3m1%200h1m-51%201h1m2%200h1m1%200h1m3%200h6m4%200h1m1%200h1m1%200h1m2%200h4m1%200h3m1%200h5m2%200h1m1%200h5m-46%201h2m1%200h1m1%200h1m2%200h3m1%200h3m2%200h6m1%200h2m3%200h1m2%200h1m3%200h1m2%200h1m8%200h1m-53%201h2m1%200h5m2%200h1m4%200h4m2%200h3m2%200h1m1%200h3m1%200h2m2%200h1m1%200h2m3%200h3m1%200h1m1%200h4m-52%201h2m1%200h1m2%200h3m1%200h1m2%200h1m2%200h1m2%200h4m1%200h1m3%200h1m1%200h1m2%200h4m1%200h3m3%200h1m1%200h1m1%200h1m-48%201h1m3%200h3m1%200h1m4%200h2m1%200h1m3%200h4m1%200h6m3%200h1m2%200h3m3%200h5m2%200h1m-51%201h1m4%200h2m1%200h2m9%200h3m1%200h4m5%200h1m1%200h2m2%200h2m3%200h1m5%200h2m-53%201h1m1%200h9m2%200h2m1%200h3m1%200h2m1%200h1m2%200h4m4%200h1m1%200h2m1%200h2m2%200h3m1%200h4m1%200h1m-52%201h1m1%200h1m7%200h6m1%200h6m1%200h1m2%200h1m2%200h1m1%200h1m1%200h4m1%200h1m2%200h3m1%200h1m1%200h1m2%200h1m-53%201h2m1%200h1m2%200h1m1%200h3m1%200h3m1%200h2m3%200h1m1%200h1m1%200h1m1%200h1m1%200h5m2%200h5m2%200h1m1%200h5m2%200h1m-52%201h1m1%200h3m2%200h1m2%200h2m1%200h3m3%200h2m2%200h2m1%200h1m11%200h3m9%200h2m-53%201h2m3%200h2m2%200h3m4%200h4m2%200h1m1%200h1m2%200h1m2%200h1m1%200h1m2%200h3m1%200h1m3%200h1m2%200h3m3%200h1m-52%201h1m1%200h3m1%200h7m1%200h2m1%200h1m1%200h1m3%200h2m1%200h2m2%200h5m2%200h3m3%200h1m1%200h3m3%200h1m-51%201h8m2%200h4m3%200h4m1%200h9m1%200h2m1%200h1m2%200h1m1%200h7m3%200h1m-53%201h5m3%200h1m1%200h4m1%200h3m2%200h1m1%200h1m1%200h1m3%200h1m3%200h2m1%200h2m2%200h2m3%200h1m3%200h1m3%200h1m-52%201h1m1%200h2m1%200h1m1%200h1m1%200h2m1%200h5m2%200h5m1%200h1m1%200h1m1%200h2m1%200h1m1%200h1m4%200h2m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m-53%201h3m1%200h1m3%200h1m1%200h2m1%200h1m4%200h3m3%200h1m3%200h1m4%200h2m1%200h1m1%200h3m2%200h2m3%200h1m-49%201h1m3%200h5m1%200h1m1%200h1m1%200h1m1%200h3m1%200h11m1%200h1m1%200h1m1%200h3m1%200h2m1%200h7m-50%201h1m2%200h1m1%200h1m4%200h1m4%200h2m2%200h1m1%200h1m4%200h1m1%200h1m4%200h1m3%200h1m2%200h1m2%200h2m1%200h1m2%200h1m1%200h2m-52%201h1m3%200h7m1%200h1m1%200h1m1%200h1m1%200h4m2%200h1m4%200h1m1%200h2m1%200h2m3%200h2m2%200h3m1%200h5m-52%201h2m1%200h1m5%200h1m2%200h1m2%200h5m2%200h5m2%200h2m1%200h2m1%200h2m1%200h3m1%200h4m2%200h1m1%200h1m-49%201h1m2%200h1m2%200h1m4%200h1m1%200h1m1%200h1m1%200h3m2%200h1m5%200h2m1%200h1m1%200h1m2%200h4m4%200h1m4%200h1m-53%201h2m1%200h1m1%200h1m4%200h1m4%200h1m2%200h4m3%200h1m4%200h1m6%200h1m5%200h4m2%200h4m-53%201h1m1%200h6m10%200h2m1%200h2m7%200h3m1%200h3m4%200h1m2%200h1m1%200h1m1%200h1m1%200h3m-51%201h4m2%200h1m2%200h1m1%200h1m2%200h1m1%200h1m2%200h4m2%200h1m1%200h1m2%200h2m2%200h2m1%200h2m2%200h5m1%200h1m1%200h2m-51%201h1m2%200h3m3%200h4m3%200h5m1%200h4m2%200h1m1%200h3m1%200h2m1%200h4m3%200h1m2%200h1m2%200h1m-52%201h1m2%200h1m2%200h4m1%200h1m2%200h1m2%200h2m2%200h3m1%200h2m5%200h1m3%200h1m1%200h3m1%200h2m1%200h1m2%200h2m1%200h1m-52%201h1m2%200h1m1%200h3m3%200h1m1%200h1m1%200h1m1%200h3m1%200h1m3%200h1m2%200h1m1%200h6m2%200h1m1%200h1m2%200h3m1%200h1m1%200h1m1%200h1m-53%201h2m1%200h1m3%200h1m2%200h2m2%200h1m1%200h2m5%200h5m3%200h1m2%200h3m2%200h2m3%200h1m1%200h1m1%200h2m-50%201h3m3%200h2m1%200h1m3%200h1m3%200h1m2%200h1m1%200h1m1%200h1m1%200h2m1%200h5m1%200h2m1%200h5m1%200h3m2%200h1m1%200h2m-53%201h1m3%200h1m7%200h2m4%200h3m4%200h3m1%200h1m5%200h1m1%200h1m5%200h3m1%200h1m4%200h1m-53%201h2m1%200h4m3%200h1m2%200h1m1%200h2m1%200h2m1%200h2m1%200h1m1%200h1m2%200h1m1%200h2m2%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h2m1%200h2m1%200h1m-52%201h2m5%200h1m1%200h1m1%200h2m3%200h2m1%200h2m4%200h2m3%200h3m1%200h1m4%200h2m3%200h3m-45%201h1m2%200h1m1%200h1m1%200h1m3%200h1m4%200h1m1%200h2m1%200h7m1%200h2m2%200h2m2%200h1m3%200h5m2%200h2m-45%201h1m1%200h3m2%200h1m3%200h1m2%200h1m1%200h1m3%200h2m3%200h1m1%200h1m3%200h2m3%200h1m3%200h1m2%200h2m-53%201h7m7%200h2m1%200h1m1%200h1m1%200h1m2%200h1m1%200h1m1%200h2m1%200h1m4%200h1m3%200h1m2%200h2m1%200h1m1%200h1m1%200h3m-53%201h1m5%200h1m2%200h6m1%200h9m3%200h1m2%200h1m1%200h1m1%200h1m4%200h1m3%200h1m3%200h1m2%200h1m-52%201h1m1%200h3m1%200h1m1%200h2m3%200h2m3%200h1m2%200h1m2%200h8m1%200h1m1%200h4m1%200h2m1%200h7m2%200h1m-53%201h1m1%200h3m1%200h1m2%200h3m5%200h1m1%200h3m3%200h1m2%200h2m1%200h3m5%200h1m1%200h1m1%200h3m1%200h2m2%200h2m-53%201h1m1%200h3m1%200h1m1%200h3m1%200h1m2%200h2m1%200h1m2%200h1m2%200h1m3%200h2m1%200h1m3%200h2m1%200h1m4%200h2m3%200h1m-49%201h1m5%200h1m2%200h1m5%200h2m1%200h2m3%200h4m2%200h1m1%200h2m2%200h1m3%200h2m2%200h1m1%200h1m2%200h1m2%200h1m-52%201h7m1%200h2m3%200h1m3%200h6m1%200h3m1%200h3m1%200h1m2%200h6m1%200h3m3%200h1m2%200h2%27%2F%3E%3C%2Fsvg%3E"><div><div class="n"> ロイヤルホテル河口湖（タトゥーOK）</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB%E6%B2%B3%E5%8F%A3%E6%B9%96&travelmode=transit">Googleマップで開く</a></div></div></div><div class="qr"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27220%27%20height%3D%27220%27%20class%3D%27segno%27%3E%3Cpath%20transform%3D%27scale%284%29%27%20class%3D%27qrline%27%20stroke%3D%27%2326231f%27%20d%3D%27M1%201.5h7m1%200h1m1%200h3m1%200h3m4%200h1m2%200h5m1%200h1m2%200h1m6%200h1m1%200h1m3%200h7m-53%201h1m5%200h1m2%200h1m1%200h1m1%200h2m1%200h2m1%200h1m1%200h4m1%200h2m3%200h2m1%200h2m1%200h7m2%200h1m5%200h1m-53%201h1m1%200h3m1%200h1m2%200h1m1%200h3m3%200h2m4%200h1m3%200h1m4%200h1m1%200h1m2%200h2m2%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m1%200h1m2%200h5m2%200h3m1%200h4m2%200h1m2%200h1m2%200h2m1%200h4m1%200h1m1%200h1m1%200h1m1%200h3m1%200h1m-53%201h1m1%200h3m1%200h1m1%200h1m2%200h3m2%200h2m1%200h1m2%200h7m1%200h1m1%200h2m1%200h2m1%200h2m1%200h2m3%200h1m1%200h3m1%200h1m-53%201h1m5%200h1m1%200h8m2%200h1m1%200h1m3%200h1m3%200h1m7%200h2m1%200h1m1%200h2m3%200h1m5%200h1m-53%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-45%201h3m1%200h1m4%200h2m1%200h2m1%200h2m3%200h2m4%200h5m5%200h1m-45%201h1m3%200h1m1%200h3m1%200h1m4%200h6m2%200h6m4%200h1m2%200h2m3%200h1m3%200h5m2%200h1m-52%201h1m2%200h2m3%200h3m3%200h1m1%200h2m3%200h3m1%200h1m3%200h2m3%200h5m1%200h4m2%200h1m3%200h2m-51%201h2m2%200h1m1%200h2m2%200h1m1%200h3m1%200h1m3%200h2m4%200h5m2%200h4m1%200h1m1%200h1m4%200h1m1%200h1m2%200h1m-53%201h2m1%200h1m5%200h1m1%200h1m1%200h1m1%200h2m4%200h1m3%200h1m2%200h2m1%200h2m1%200h3m1%200h2m2%200h1m1%200h1m1%200h3m2%200h2m-52%201h4m1%200h1m3%200h1m2%200h1m1%200h3m1%200h1m3%200h3m1%200h1m1%200h5m2%200h1m1%200h2m5%200h1m1%200h2m3%200h1m-53%201h1m2%200h3m3%200h1m1%200h2m4%200h2m1%200h1m1%200h1m1%200h3m3%200h4m1%200h1m2%200h8m4%200h1m1%200h1m-53%201h3m2%200h2m1%200h1m2%200h2m3%200h1m1%200h2m2%200h2m1%200h1m2%200h1m3%200h4m5%200h3m3%200h1m1%200h1m2%200h1m-52%201h2m2%200h1m1%200h2m2%200h4m2%200h1m4%200h1m5%200h2m5%200h2m1%200h2m3%200h1m1%200h2m1%200h1m2%200h2m-53%201h4m1%200h2m3%200h3m5%200h2m1%200h1m1%200h2m2%200h1m1%200h2m1%200h1m1%200h1m1%200h4m3%200h1m2%200h1m1%200h1m2%200h1m-52%201h1m2%200h1m5%200h8m1%200h3m1%200h1m1%200h3m1%200h3m1%200h9m1%200h1m1%200h2m1%200h2m1%200h1m1%200h1m-53%201h1m3%200h1m1%200h1m3%200h1m2%200h1m3%200h2m1%200h1m3%200h1m1%200h1m1%200h1m1%200h1m2%200h2m2%200h2m1%200h4m1%200h2m2%200h1m1%200h2m-53%201h1m1%200h1m2%200h1m5%200h3m1%200h1m1%200h2m2%200h1m1%200h1m9%200h4m3%200h1m3%200h2m1%200h1m1%200h1m1%200h2m-47%201h1m4%200h1m1%200h2m2%200h2m1%200h4m3%200h4m1%200h3m1%200h1m1%200h1m8%200h4m-48%201h1m6%200h1m1%200h3m2%200h1m2%200h1m2%200h1m2%200h1m2%200h5m1%200h5m2%200h1m1%200h1m2%200h2m1%200h1m1%200h1m-51%201h1m1%200h1m1%200h3m1%200h1m2%200h2m1%200h4m1%200h3m5%200h1m2%200h2m3%200h1m1%200h6m4%200h1m1%200h2m-53%201h3m2%200h1m3%200h4m2%200h3m4%200h1m1%200h2m1%200h1m4%200h4m1%200h3m3%200h6m-48%201h1m1%200h6m2%200h1m2%200h1m1%200h1m2%200h1m1%200h1m2%200h7m1%200h2m1%200h1m6%200h7m2%200h1m-51%201h1m2%200h1m3%200h4m6%200h2m1%200h4m3%200h3m2%200h1m4%200h3m1%200h1m1%200h1m3%200h1m1%200h3m-52%201h1m2%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h2m1%200h4m1%200h1m1%200h4m1%200h2m1%200h1m1%200h1m2%200h2m-53%201h1m2%200h2m3%200h1m1%200h1m1%200h1m2%200h1m2%200h3m1%200h1m1%200h1m3%200h1m2%200h1m1%200h1m2%200h4m4%200h1m3%200h2m2%200h1m-53%201h1m3%200h5m1%200h1m1%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h10m3%200h1m1%200h1m2%200h1m2%200h5m3%200h1m-53%201h1m1%200h4m5%200h3m2%200h1m1%200h1m4%200h1m3%200h2m1%200h1m1%200h1m3%200h7m1%200h2m1%200h4m1%200h1m-53%201h2m4%200h1m1%200h7m1%200h1m2%200h1m2%200h6m2%200h1m4%200h2m1%200h3m1%200h1m1%200h1m1%200h2m1%200h1m2%200h1m-53%201h1m2%200h2m2%200h4m3%200h6m2%200h2m2%200h3m1%200h3m1%200h1m1%200h1m2%200h1m1%200h1m1%200h1m1%200h1m5%200h1m-52%201h1m3%200h3m1%200h2m1%200h2m1%200h1m1%200h4m4%200h1m2%200h1m3%200h3m2%200h2m1%200h1m1%200h3m2%200h2m1%200h1m2%200h1m-49%201h2m3%200h1m2%200h2m1%200h1m3%200h4m2%200h2m2%200h1m2%200h1m2%200h5m1%200h3m2%200h4m2%200h1m-53%201h1m1%200h1m1%200h3m3%200h1m1%200h3m8%200h2m1%200h2m1%200h1m1%200h1m6%200h2m2%200h1m2%200h3m1%200h1m2%200h1m-53%201h2m2%200h1m3%200h2m3%200h1m1%200h1m1%200h1m2%200h6m1%200h3m3%200h2m1%200h1m2%200h1m4%200h2m1%200h1m1%200h1m-49%201h7m7%200h4m2%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h2m2%200h2m1%200h1m1%200h3m3%200h1m1%200h4m-48%201h1m1%200h5m2%200h1m3%200h1m1%200h1m1%200h1m4%200h1m1%200h2m1%200h1m2%200h4m1%200h1m1%200h2m1%200h4m1%200h3m-52%201h1m1%200h1m2%200h3m3%200h1m4%200h8m2%200h1m2%200h2m2%200h1m3%200h1m3%200h1m3%200h2m1%200h1m1%200h2m-52%201h2m4%200h2m1%200h1m1%200h2m1%200h1m1%200h1m1%200h1m2%200h7m2%200h2m2%200h6m2%200h2m6%200h1m-51%201h2m2%200h5m1%200h5m2%200h1m5%200h4m1%200h9m1%200h6m-45%201h1m2%200h1m3%200h1m2%200h3m1%200h1m6%200h1m1%200h3m1%200h1m2%200h1m1%200h2m2%200h1m3%200h4m1%200h1m2%200h1m2%200h2m-53%201h2m1%200h5m2%200h3m1%200h1m1%200h3m1%200h1m2%200h1m2%200h2m2%200h2m1%200h1m2%200h1m4%200h1m3%200h2m1%200h2m1%200h2m-52%201h2m7%200h5m2%200h1m1%200h2m1%200h1m2%200h1m1%200h2m3%200h1m1%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h1m-50%201h1m2%200h1m7%200h1m3%200h4m2%200h9m1%200h1m1%200h1m5%200h7m2%200h1m-44%201h1m3%200h8m2%200h3m3%200h1m1%200h1m1%200h1m2%200h2m1%200h2m2%200h1m1%200h1m3%200h1m1%200h1m1%200h1m-53%201h7m1%200h2m1%200h1m1%200h1m1%200h3m1%200h2m2%200h2m1%200h1m1%200h1m1%200h4m1%200h1m2%200h1m1%200h2m1%200h2m1%200h1m1%200h1m3%200h1m-53%201h1m5%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h3m1%200h2m3%200h3m2%200h2m1%200h2m1%200h2m2%200h2m3%200h2m1%200h2m-53%201h1m1%200h3m1%200h1m1%200h1m2%200h3m1%200h1m2%200h5m1%200h5m1%200h1m2%200h1m2%200h1m1%200h2m1%200h1m2%200h5m-49%201h1m1%200h3m1%200h1m4%200h2m1%200h2m2%200h3m2%200h9m3%200h2m1%200h2m2%200h1m7%200h2m-52%201h1m1%200h3m1%200h1m4%200h3m5%200h3m1%200h1m2%200h4m1%200h3m5%200h1m1%200h3m1%200h1m1%200h1m2%200h2m-52%201h1m5%200h1m2%200h1m3%200h4m1%200h1m3%200h3m3%200h2m2%200h4m1%200h1m1%200h1m4%200h3m1%200h2m1%200h2m-53%201h7m1%200h3m1%200h1m5%200h1m2%200h5m3%200h8m1%200h2m2%200h1m3%200h1m1%200h2m1%200h1%27%2F%3E%3C%2Fsvg%3E"><div><div class="n"> 富士眺望の湯 ゆらり</div><div class="u"><a href="https://www.google.com/maps/dir/?api=1&destination=%E5%AF%8C%E5%A3%AB%E7%9C%BA%E6%9C%9B%E3%81%AE%E6%B9%AF%20%E3%82%86%E3%82%89%E3%82%8A&travelmode=transit">Googleマップで開く</a></div></div></div></div><div class="opener nonum"><div class="ph"><img src="file:///home/user/kanbe2/guides/mt-fuji/photos/lake-spring.jpg"></div><div class="shade"></div><div class="lbl">BONUS · QUICK MAP</div><h2>乗り換え案内図</h2></div><svg viewBox="0 0 560 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><line x1="280" y1="225" x2="120" y2="62" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/><line x1="280" y1="225" x2="120" y2="172" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/><line x1="280" y1="225" x2="120" y2="282" stroke="#3f8f5b" stroke-width="6" stroke-linecap="round"/><line x1="280" y1="225" x2="120" y2="392" stroke="#2f6db5" stroke-width="6" stroke-linecap="round"/><line x1="280" y1="225" x2="440" y2="62" stroke="#e08a2c" stroke-width="6" stroke-linecap="round"/><line x1="280" y1="225" x2="440" y2="172" stroke="#e08a2c" stroke-width="6" stroke-linecap="round"/><line x1="280" y1="225" x2="440" y2="282" stroke="#8c8c8c" stroke-width="6" stroke-linecap="round"/><line x1="280" y1="225" x2="440" y2="392" stroke="#26231f" stroke-width="6" stroke-linecap="round"/><rect x="20" y="30" width="200" height="66" rx="10" fill="#fffdf8" stroke="#c0392b" stroke-width="2.5"/><text x="30" y="47" font-size="10" fill="#c0392b" font-weight="700">レッドライン</text><text x="30" y="67" font-size="13.5" font-weight="700" fill="#26231f">④ ロープウェイ</text><text x="30" y="85" font-size="10" fill="#7d7466">約11分（徒歩なら約15分）</text><rect x="20" y="140" width="200" height="66" rx="10" fill="#fffdf8" stroke="#c0392b" stroke-width="2.5"/><text x="30" y="157" font-size="10" fill="#c0392b" font-weight="700">レッドライン</text><text x="30" y="177" font-size="13.5" font-weight="700" fill="#26231f">② 大石公園</text><text x="30" y="195" font-size="10" fill="#7d7466">約27分</text><rect x="20" y="250" width="200" height="66" rx="10" fill="#fffdf8" stroke="#3f8f5b" stroke-width="2.5"/><text x="30" y="267" font-size="10" fill="#3f8f5b" font-weight="700">グリーンライン</text><text x="30" y="287" font-size="13.5" font-weight="700" fill="#26231f">⑤ いやしの里根場</text><text x="30" y="305" font-size="10" fill="#7d7466">約40分</text><rect x="20" y="360" width="200" height="66" rx="10" fill="#fffdf8" stroke="#2f6db5" stroke-width="2.5"/><text x="30" y="377" font-size="10" fill="#2f6db5" font-weight="700">ブルーライン</text><text x="30" y="397" font-size="13.5" font-weight="700" fill="#26231f">⑧ 本栖湖</text><text x="30" y="415" font-size="10" fill="#7d7466">約1時間＋徒歩約1時間</text><rect x="340" y="30" width="200" height="66" rx="10" fill="#fffdf8" stroke="#e08a2c" stroke-width="2.5"/><text x="350" y="47" font-size="10" fill="#e08a2c" font-weight="700">富士急行線</text><text x="350" y="67" font-size="13.5" font-weight="700" fill="#26231f">⑦ 富士急ハイランド</text><text x="350" y="85" font-size="10" fill="#7d7466">1駅</text><rect x="340" y="140" width="200" height="66" rx="10" fill="#fffdf8" stroke="#e08a2c" stroke-width="2.5"/><text x="350" y="157" font-size="10" fill="#e08a2c" font-weight="700">富士急行線</text><text x="350" y="177" font-size="13.5" font-weight="700" fill="#26231f">① 五重塔</text><text x="350" y="195" font-size="10" fill="#7d7466">下吉田駅＋徒歩25分</text><rect x="340" y="250" width="200" height="66" rx="10" fill="#fffdf8" stroke="#8c8c8c" stroke-width="2.5"/><text x="350" y="267" font-size="10" fill="#8c8c8c" font-weight="700">路線バス</text><text x="350" y="287" font-size="13.5" font-weight="700" fill="#26231f">③ 忍野八海</text><text x="350" y="305" font-size="10" fill="#7d7466">御殿場行きか山中湖平野行き</text><rect x="340" y="360" width="200" height="66" rx="10" fill="#fffdf8" stroke="#26231f" stroke-width="2.5"/><text x="350" y="377" font-size="10" fill="#26231f" font-weight="700">直行バス</text><text x="350" y="397" font-size="13.5" font-weight="700" fill="#26231f">⑥ 五合目</text><text x="350" y="415" font-size="10" fill="#7d7466">約1時間</text><circle cx="280" cy="225" r="50" fill="#26231f"/><text x="280" y="230.0" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">河口湖駅</text><text x="280" y="455" font-size="11" fill="#7d7466" text-anchor="middle">東京（新宿）へ：富士回遊・高速バス（第2章）</text></svg><p class="src">位置や距離は正確ではありません。時間は第2章・第3章の確認済みの情報です。</p></section><section class="credits"><p class="eyebrow">Credits</p><h3 style="font-size:15pt;margin-top:2px">Photo credits</h3><p>Photos from Wikimedia Commons, used under the licences shown (CC0 = no rights reserved; CC BY / CC BY-SA: creativecommons.org/licenses). Some photos are cropped to fit the page.</p><table class="keep"><thead><tr><th>Used for</th><th>Photographer</th><th>Licence</th></tr></thead><tbody><tr><td>Cover</td><td>Dang Son</td><td>CC0</td></tr><tr><td>Place 1 · Course B</td><td>Supanut Arunoprayote</td><td>CC BY 4.0</td></tr><tr><td>Chapter 1 · Place 2</td><td>lumoplank</td><td>CC0</td></tr><tr><td>Chapter 3 · Quick map</td><td>Midori</td><td>CC BY 3.0</td></tr><tr><td>Place 3</td><td>lumoplank</td><td>CC0</td></tr><tr><td>Course finder · Place 4 · Course A</td><td>sergejf</td><td>CC BY 2.0</td></tr><tr><td>Place 5</td><td>sergejf</td><td>CC BY 2.0</td></tr><tr><td>Place 6</td><td>Fabio Achilli</td><td>CC BY 2.0</td></tr><tr><td>Place 7 · Book & navigate</td><td>663highland</td><td>CC BY-SA 4.0</td></tr><tr><td>Know before you go · Place 8</td><td>Supanut Arunoprayote</td><td>CC BY 4.0</td></tr><tr><td>Chapter 2</td><td>MaedaAkihiko</td><td>CC0</td></tr><tr><td>Chapter 2 · Highway bus</td><td>Cassiopeia sweet</td><td>Public domain</td></tr><tr><td>Chapter 6</td><td>Seloloving</td><td>CC BY 4.0</td></tr><tr><td>Chapter 5</td><td>GiveMeMollusks</td><td>CC0</td></tr><tr><td>Chapter 5</td><td>Ocdp</td><td>CC0</td></tr><tr><td>Chapter 4 · Course C</td><td>江戸村のとくぞう</td><td>CC BY-SA 4.0</td></tr><tr><td>Course C</td><td>江戸村のとくぞう</td><td>CC BY-SA 4.0</td></tr></tbody></table><p class="foot">This is an independent travel guide. It is not connected with any company or place in it. Prices, times and opening hours were checked in November 2026. Please check the official websites before you go.</p></section></body></html>
